@@ -1,0 +1,41 @@
+{
+  "success": true,
+  "message": "Trip Types Data",
+  "data": [
+    {
+      "id": 11,
+      "name": "Activities ",
+      "imageUrl": "images/triptypes/5d6e116f-94fa-4fc3-9e72-15ca239de4d8.webp"
+    },
+    {
+      "id": 6,
+      "name": "Culture excursions",
+      "imageUrl": "images/triptypes/09ac94f5-00c5-4481-be53-41e8d7bdd57b.webp"
+    },
+    {
+      "id": 10,
+      "name": "diving ",
+      "imageUrl": "images/triptypes/58f65aa7-5fee-46d2-9de6-3f326cfe9e21.webp"
+    },
+    {
+      "id": 9,
+      "name": "Horse riding ",
+      "imageUrl": "images/triptypes/e8902493-10b0-4a1c-8f19-e050d48491d0.webp"
+    },
+    {
+      "id": 5,
+      "name": "Safari excursions",
+      "imageUrl": "images/triptypes/0a776ff1-311e-4537-a67d-7838165e91e5.webp"
+    },
+    {
+      "id": 4,
+      "name": "Snorkelling",
+      "imageUrl": "images/triptypes/074626e5-b51c-4a5b-9cfe-0f5a67dbf9d3.webp"
+    },
+    {
+      "id": 12,
+      "name": "Water Sports",
+      "imageUrl": "images/triptypes/e4d4da63-4aa1-4f80-8b1f-d45eb2426727.webp"
+    }
+  ]
+}

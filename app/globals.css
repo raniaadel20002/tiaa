@@ -1,0 +1,312 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+:root {
+  --background: #fdfcf9;
+  --foreground: #123739;
+  --ink: #123739;
+  --teal: #075c61;
+  --deep: #063e42;
+  --muted: #607476;
+  --sand: #f6f2e9;
+  --orange: #efa153;
+  --line: #dfe9e6;
+  --bg-sage: #f0f6f3;
+  --bg-journal: #f7f4ee;
+  --footer-bg: #063438;
+
+  /* Mapped compatibility tokens */
+  --color-brand-orange: #efa153;
+  --color-brand-orange-hover: #e5903c;
+  --color-brand-dark: #123739;
+  --color-brand-text: #123739;
+  --color-brand-muted: #607476;
+  --color-whatsapp: #25d366;
+  --color-deep-ocean: #063e42;
+  --color-ocean: #075c61;
+  --color-ocean-hover: #08484d;
+  --color-muted: #607476;
+  --color-footer-title: #ffffff;
+  --color-footer-text: #c3dad6;
+  --color-footer-bg: #063438;
+  --color-faq-accent: #075c61;
+  --color-faq-box: #f0f6f3;
+  --color-hero-accent: #efa153;
+  --font-dm-sans: "DM Sans", sans-serif;
+  --font-sora: "Sora", sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-orange: var(--color-brand-orange);
+  --color-brand-orange-hover: var(--color-brand-orange-hover);
+  --color-brand-dark: var(--color-brand-dark);
+  --color-brand-text: var(--color-brand-text);
+  --color-brand-muted: var(--color-brand-muted);
+  --color-whatsapp: var(--color-whatsapp);
+  --color-teal-primary: var(--teal);
+  --color-teal-deep: var(--deep);
+  --color-sand-warm: var(--sand);
+  --color-gold-accent: var(--orange);
+  --font-sans: var(--font-dm-sans);
+  --font-heading: var(--font-sora);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--background);
+  overflow-x: clip;
+  scroll-behavior: smooth;
+  scroll-padding-top: 95px;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-dm-sans), Arial, Helvetica, sans-serif;
+  overflow-x: clip;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+input,
+textarea,
+select,
+[contenteditable="true"] {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+h1,
+h2,
+h3,
+.font-heading {
+  font-family: var(--font-sora), Arial, Helvetica, sans-serif;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-drag: none;
+}
+
+img,
+svg {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+  -khtml-user-drag: none;
+  -moz-user-drag: none;
+  -o-user-drag: none;
+}
+
+/* FAQ Section - Native Details/Summary Styling */
+.faqitems summary::-webkit-details-marker {
+  display: none;
+}
+
+.faqitems details[open] .toggle-icon {
+  transform: rotate(45deg);
+}
+
+.faqitems summary {
+  outline: none;
+}
+
+.faqitems summary:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+/* V3 Design Base Styles */
+.wrap {
+  max-width: 1392px;
+  margin: 0 auto;
+  padding-inline: 48px;
+}
+
+.section {
+  padding: 112px 0;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 42px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 800;
+  color: var(--teal);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.eyebrow:before {
+  content: '';
+  width: 17px;
+  height: 2px;
+  background: var(--orange);
+  border-radius: 8px;
+}
+
+.sub {
+  color: var(--muted);
+  max-width: 580px;
+  margin-top: 15px;
+  font-size: 17px;
+}
+
+.btn {
+  border: 0;
+  border-radius: 999px;
+  background: var(--teal);
+  color: white;
+  font-weight: 700;
+  padding: 14px 25px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 52px;
+  transition: background 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #08484d;
+  transform: translateY(-1px);
+}
+
+.btn.gold {
+  background: var(--orange);
+  color: #123739;
+}
+
+.btn.gold:hover {
+  background: #ffc080;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 1px solid #bccdcb;
+  color: var(--teal);
+}
+
+.btn.outline:hover {
+  background: #edf6f4;
+}
+
+.btn.small {
+  padding: 11px 18px;
+  min-height: 44px;
+  font-size: 14px;
+}
+
+/* Reviews Section Styling */
+.reviews {
+  background: #fff;
+}
+
+.reviewgrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.review {
+  padding: 32px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  min-height: 244px;
+  background: #fff;
+}
+
+.review .quote {
+  font-size: 42px;
+  line-height: 1;
+  color: #b4d3ce;
+}
+
+.review h3 {
+  font-size: 18px;
+  margin: 12px 0;
+  color: var(--ink);
+}
+
+.review p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.review small {
+  display: block;
+  margin-top: 22px;
+  color: var(--teal);
+  font-weight: 700;
+}
+
+@media (max-width: 1100px) {
+  .wrap {
+    padding-inline: 30px;
+  }
+}
+
+@media (max-width: 850px) {
+  .section {
+    padding: 76px 0;
+  }
+  
+  .heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .reviewgrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .wrap {
+    padding-inline: 18px;
+  }
+  
+  .section {
+    padding: 64px 0;
+  }
+  
+  .heading {
+    margin-bottom: 28px;
+  }
+  
+  .reviewgrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .review {
+    padding: 24px;
+  }
+}

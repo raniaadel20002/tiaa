@@ -1,0 +1,86 @@
+[
+  {
+    "key": "site.brand.name",
+    "value": "Zabargad"
+  },
+  {
+    "key": "site.brand.tagline",
+    "value": "Hurghada Tours"
+  },
+  {
+    "key": "site.contact.whatsappNumber",
+    "value": "201000000000"
+  },
+  {
+    "key": "site.contact.phones.primary",
+    "value": "+201000000000"
+  },
+  {
+    "key": "site.contact.phones.primaryDisplay",
+    "value": "+20 100 000 0000"
+  },
+  {
+    "key": "site.contact.phones.secondary",
+    "value": "+201111111111"
+  },
+  {
+    "key": "site.contact.phones.secondaryDisplay",
+    "value": "+20 111 111 1111"
+  },
+  {
+    "key": "site.contact.emails.primary",
+    "value": "info@zabaragedae.com"
+  },
+  {
+    "key": "site.contact.emails.secondary",
+    "value": "bookings@zabaragedae.com"
+  },
+  {
+    "key": "site.contact.address.street",
+    "value": "El Kawthar"
+  },
+  {
+    "key": "site.contact.address.city",
+    "value": "Hurghada"
+  },
+  {
+    "key": "site.contact.address.region",
+    "value": "Red Sea"
+  },
+  {
+    "key": "site.contact.address.country",
+    "value": "Egypt"
+  },
+  {
+    "key": "site.contact.address.countryCode",
+    "value": "EG"
+  },
+  {
+    "key": "site.contact.address.full",
+    "value": "Hurghada, El Kawthar, Egypt"
+  },
+  {
+    "key": "site.contact.mapsUrl",
+    "value": "https://www.google.com/maps/search/?api=1&query=Hurghada%20El%20Kawthar%2C%20Egypt"
+  },
+  {
+    "key": "site.contact.geo.latitude",
+    "value": "27.2579"
+  },
+  {
+    "key": "site.contact.geo.longitude",
+    "value": "33.8116"
+  },
+  {
+    "key": "site.social.facebookUrl",
+    "value": "https://facebook.com"
+  },
+  {
+    "key": "site.social.instagramUrl",
+    "value": "https://instagram.com"
+  },
+  {
+    "key": "site.social.tripAdvisorUrl",
+    "value": "https://www.tripadvisor.com"
+  }
+]
