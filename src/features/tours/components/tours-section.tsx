@@ -25,17 +25,18 @@ export function ToursSection() {
   return (
     <section
       id="tours"
-      className="relative overflow-hidden bg-[#075664] py-[56px] sm:py-[72px] lg:py-[96px]"
+      className="relative overflow-hidden bg-[#087D89] py-[56px] sm:py-[72px] lg:py-[96px]"
     >
-      <div className="relative mx-auto w-full max-w-[1392px]">
-        {/* Top-Left Decorative Map SVG (Desktop) */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src="/Home/BestSelling/Frame%20(1).svg"
           alt=""
           aria-hidden="true"
-          className="pointer-events-none hidden lg:block absolute left-12 top-0 w-[160px] h-auto select-none"
+          className="pointer-events-none absolute left-0 sm:left-0 bottom-0 sm:-bottom-0 lg:bottom-10 w-[160px] h-auto select-none"
         />
+      <div className="relative mx-auto w-full max-w-[1392px]">
+        {/* Top-Left Decorative Map SVG (Desktop) */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+
 
         {/* Top-Right Decorative Mountain & Sun SVG */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -43,23 +44,23 @@ export function ToursSection() {
           src="/Home/BestSelling/Frame.svg"
           alt=""
           aria-hidden="true"
-          className="pointer-events-none absolute right-2 sm:right-8 lg:right-12 -top-4 sm:top-0 w-[96px] sm:w-[130px] lg:w-[155px] h-auto select-none"
+          className="pointer-events-none absolute right-2 sm:right-8 lg:right-12 -top-15 sm:top-0 w-[96px] sm:w-[130px] lg:w-[155px] h-auto select-none"
         />
 
         {/* Centered Heading Block */}
-        <div className="relative z-10 mx-auto max-w-[660px] px-5 sm:px-8 lg:px-12 text-center">
-          <h2 className="font-heading text-[32px] sm:text-[40px] lg:text-[46px] font-bold leading-[1.15] tracking-[-0.02em] text-white">
+        <div className="relative z-10 mx-auto px-5 sm:px-8 lg:px-12 text-center">
+          <h2 className="font-heading text-[24.08px] sm:text-[36px] lg:text-[38px] font-bold leading-[1.15] tracking-[-0.02em] text-white">
             {t("title")}
           </h2>
 
-          <p className="mx-auto mt-3 max-w-[560px] text-[15px] sm:text-[17px] leading-[1.55] text-white/90">
+          <p className="font-sans mx-auto mt-3 text-[12.5px] sm:text-[17px] leading-[1.55] text-white">
             {t("subtitle")}
           </p>
         </div>
 
         {/* Filter Pills Row (Horizontal scroll on mobile, centered wrap on desktop) */}
         <div
-          className="mt-8 sm:mt-10 flex items-center gap-3 overflow-x-auto no-scrollbar px-5 sm:px-8 lg:px-12 lg:flex-wrap lg:justify-center"
+          className="w-full mt-8 sm:mt-10 flex items-center gap-3 overflow-x-auto no-scrollbar px-5 sm:px-8 lg:px-12 lg:flex-wrap lg:justify-start"
           aria-label="Filter tours"
         >
           <button
@@ -67,8 +68,8 @@ export function ToursSection() {
             onClick={() => setSelectedTypeId(undefined)}
             className={`shrink-0 rounded-full px-6 py-2.5 text-[14px] font-semibold transition-colors whitespace-nowrap cursor-pointer ${
               selectedTypeId === undefined
-                ? "bg-[#063E42] text-white"
-                : "bg-white text-[#075664] hover:bg-white/90"
+                ? "bg-[#075664] text-white"
+                : "bg-white text-[#075664] hover:bg-white border border-[#8ED5D6]"
             }`}
           >
             {t("allTrips")}
@@ -101,7 +102,7 @@ export function ToursSection() {
               {[0, 1, 2, 3, 4, 5].map((i) => (
                 <div
                   key={i}
-                  className="h-[420px] rounded-[22px] bg-white/15 animate-pulse"
+                  className="h-[420px] rounded-[24px] bg-white animate-pulse"
                 />
               ))}
             </div>
@@ -136,7 +137,7 @@ export function ToursSection() {
         <div className="mt-10 sm:mt-12 flex justify-center px-5">
           <Link
             href={selectedTypeId ? `/trips?typeId=${selectedTypeId}` : "/trips"}
-            className="inline-flex items-center justify-center rounded-full border border-white/80 bg-[#063E42]/40 px-12 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-white hover:text-[#075664]"
+            className="inline-flex items-center justify-center rounded-full border border-white px-12 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-white hover:text-[#075664]"
           >
             {t("viewMore")}
           </Link>

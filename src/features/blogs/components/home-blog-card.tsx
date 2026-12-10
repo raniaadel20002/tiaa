@@ -18,7 +18,7 @@ export function HomeBlogCard({ blog }: HomeBlogCardProps) {
 
   return (
     <Link href={blogUrl} className="group block h-full">
-      <article className="relative h-[370px] sm:h-[395px] lg:h-[410px] w-full overflow-hidden rounded-[22px] bg-[#075664] select-none">
+      <article className="relative h-[370px] sm:h-[395px] lg:h-[410px] w-full overflow-hidden rounded-[24px] bg-[#087D89] select-none">
         {/* Background Blog Image */}
         <AppImage
           src={blog.imageUrl}
@@ -40,7 +40,7 @@ export function HomeBlogCard({ blog }: HomeBlogCardProps) {
         </h3>
 
         {/* Bottom-Right Cutout Notch + White Read More Pill */}
-        <div className="absolute bottom-0 right-0 z-10 rounded-tl-[24px] bg-[#075664] pl-3 pt-3">
+        <div className="absolute bottom-0 right-0 z-10 rounded-tl-[24px] bg-[#087D89] pl-3 pt-3">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-5 py-2.5 text-[13px] sm:text-[14px] font-semibold text-[#075664] transition-colors group-hover:bg-[#F2B632]">
             <span>{t("readMore")}</span>
             <ArrowRight

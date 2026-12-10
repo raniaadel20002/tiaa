@@ -275,7 +275,7 @@
                },
     "DestinationsPage":  {
                              "hero":  {
-                                          "subtitle":  "From turquoise island escapes in Hurghada to the ancient wonders of Luxor, Cairo, and Aswan — choose the kind of day you want to remember with Zabargad.",
+                                          "subtitle":  "From turquoise island escapes in Hurghada to the ancient wonders of Luxor, Cairo, and Aswan — choose the kind of day you want to remember with Tiaa.",
                                           "title":  "Experiences Across the Red Sea & Egypt",
                                           "imageAlt":  "Red Sea boat excursion in Hurghada"
                                       },
@@ -358,6 +358,7 @@
                                            "fromPerPerson":  "From {price} / person",
                                            "contactUs":  "Contact us",
                                            "selectDepartureDate":  "Select departure date",
+                                          "selectDatePlaceholder":  "Select a date",
                                            "selectTravelers":  "Select travelers",
                                            "maxGuests":  "Max {count} guests",
                                            "adults":  "Adults",
@@ -395,7 +396,7 @@
                      "single":  {
                                     "metadata":  {
                                                      "fallbackTitle":  "Hurghada Excursion",
-                                                     "fallbackDescription":  "Explore tours and excursions from Hurghada with Zabargad.",
+                                                     "fallbackDescription":  "Explore tours and excursions from Hurghada with Tiaa.",
                                                      "notFoundTitle":  "Trip Not Found",
                                                      "notFoundDescription":  "This tour could not be found."
                                                  },
@@ -604,14 +605,14 @@
                   },
     "AboutPage":  {
                       "metadata":  {
-                                       "title":  "About Zabargad",
-                                       "description":  "Learn about Zabargad and our tours and excursions from Hurghada across the Red Sea and Egypt."
+                                       "title":  "About Tiaa",
+                                       "description":  "Learn about Tiaa and our tours and excursions from Hurghada across the Red Sea and Egypt."
                                    },
                       "hero":  {
                                    "subtitle":  "About Us",
                                    "title":  "Crafting Meaningful Journeys in Egypt",
                                    "description":  "We\u0027re a team of local travel lovers dedicated to turning Egypt\u0027s wonders into genuine, memorable journeys.",
-                                   "imageAlt":  "About Zabargad"
+                                   "imageAlt":  "About Tiaa"
                                },
                       "breadcrumb":  {
                                          "home":  "Home",
@@ -689,13 +690,13 @@
     "ContactPage":  {
                         "metadata":  {
                                          "title":  "Contact Us",
-                                         "description":  "Contact Zabargad to plan a desert safari, Red Sea excursion, diving trip, or day tour from Hurghada."
+                                         "description":  "Contact Tiaa to plan a desert safari, Red Sea excursion, diving trip, or day tour from Hurghada."
                                      },
                         "hero":  {
                                      "subtitle":  "Contact Us",
                                      "title":  "We\u0027re Here to Help You Explore",
                                      "description":  "From custom itineraries to quick inquiries, drop us a message and let\u0027s start the conversation.",
-                                     "imageAlt":  "Contact Zabargad"
+                                     "imageAlt":  "Contact Tiaa"
                                  },
                         "breadcrumb":  {
                                            "home":  "Home",
@@ -745,7 +746,7 @@
                                     "title":  "Find Us on the Map",
                                     "description":  "Visit us in Hurghada for face-to-face service, booking or any help.",
                                     "location":  "Hurghada, El Kawthar, Egypt",
-                                    "photoAlt":  "Zabargad office and travel lounge in Hurghada"
+                                    "photoAlt":  "Tiaa office and travel lounge in Hurghada"
                                 },
                         "social":  {
                                        "title":  "Follow Us",
@@ -910,7 +911,7 @@
                                    "intro":  "Introduction"
                                },
                        "share":  {
-                                     "title":  "Share this article",
+                                     "title":  "Share",
                                      "copyLink":  "Copy link",
                                      "copied":  "Copied!",
                                      "backToBlogs":  "Back to all articles"

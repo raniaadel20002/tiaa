@@ -14,7 +14,7 @@ import { useCartStore } from "@/src/store/use-cart-store";
 import { AvailabilityModal } from "@/src/features/tours/components/single/availability-modal";
 import type { AppLocale } from "@/src/i18n/locales";
 
-const emptySubscribe = () => () => {};
+const emptySubscribe = () => () => { };
 
 interface TourCardProps {
   trip: Trip;
@@ -72,11 +72,10 @@ export function TourCard({ trip, variant = "default" }: TourCardProps) {
     return (
       <>
         <article
-          className={`group relative flex h-full w-full flex-col overflow-hidden bg-white p-3.5 sm:p-4 transition-transform duration-200 hover:-translate-y-1 ${
-            isTrips
-              ? "rounded-[24px] border border-[#dfe9e6] shadow-[0_8px_24px_rgba(7,86,100,0.06)]"
-              : "rounded-[22px] shadow-[0_10px_28px_rgba(0,0,0,0.12)]"
-          }`}
+          className={`group relative flex h-full w-full flex-col overflow-hidden bg-white p-3.5 sm:p-4 transition-transform duration-200 hover:-translate-y-1 ${isTrips
+            ? "rounded-[24px] border border-[#dfe9e6]"
+            : "rounded-[24px]"
+            }`}
         >
           <Link
             href={tripUrl}
@@ -87,18 +86,20 @@ export function TourCard({ trip, variant = "default" }: TourCardProps) {
           />
 
           {/* Rounded Inner Image */}
-          <div className="relative h-[205px] sm:h-[215px] w-full shrink-0 overflow-hidden rounded-[16px] bg-[#c6dfd9]">
+          <div className="relative -mx-3.5 -mt-3.5 sm:-mx-4 sm:-mt-4 mb-4 h-[205px] sm:h-[215px] shrink-0 overflow-hidden rounded-t-[16px] bg-[#c6dfd9]">
             <AppImage
               src={primaryImage?.imageUrl}
               alt={trip.name}
               fill
-              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+              sizes="100vw"
               className="object-cover transition-transform duration-500 group-hover:scale-105"
             />
 
+
+
             {/* Top-left Destination Badge */}
             <div className="pointer-events-none absolute top-3 left-3 z-10">
-              <span className="inline-flex items-center rounded-full bg-white px-3.5 py-1 text-[12px] font-semibold text-[#075664] shadow-xs">
+              <span className="font-sans inline-flex items-center rounded-full bg-white px-3.5 py-1 text-[12px] font-semibold text-[#075664] shadow-xs">
                 {trip.destinationInfo?.name?.trim() || "Hurghada"}
               </span>
             </div>
@@ -120,7 +121,7 @@ export function TourCard({ trip, variant = "default" }: TourCardProps) {
 
             {/* Price Block */}
             <div className="mt-auto pt-4">
-              <span className="block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#888888]">
+              <span className="block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#087D89]">
                 {t("from")}
               </span>
               <div className="mt-1 flex items-baseline gap-1">
@@ -129,7 +130,7 @@ export function TourCard({ trip, variant = "default" }: TourCardProps) {
                     <strong className="font-heading text-[24px] font-bold leading-none text-[#075664]">
                       {formattedPrice}
                     </strong>
-                    <span className="text-[13px] font-normal text-[#888888]">
+                    <span className="text-[13px] font-normal text-[#000000]">
                       / {t("perPerson")}
                     </span>
                   </>
@@ -147,11 +148,10 @@ export function TourCard({ trip, variant = "default" }: TourCardProps) {
                 type="button"
                 onClick={handleCartClick}
                 aria-label={t("checkAvailability")}
-                className={`inline-flex items-center justify-center gap-1.5 rounded-full border px-3 py-2.5 text-[13px] sm:text-[14px] font-semibold transition-colors cursor-pointer ${
-                  isInCart
-                    ? "border-[#087D89] bg-[#f0f6f3] text-[#075664]"
-                    : "border-[#075664] bg-white text-[#075664] hover:bg-[#075664]/5"
-                }`}
+                className={`inline-flex items-center justify-center gap-1.5 rounded-full border px-3 py-2.5 text-[13px] sm:text-[14px] font-semibold transition-colors cursor-pointer ${isInCart
+                  ? "border-[#087D89] bg-[#f0f6f3] text-[#075664]"
+                  : "border-[#075664] bg-white text-[#075664] hover:bg-[#075664]/5"
+                  }`}
               >
                 <ShoppingCart size={15} strokeWidth={1.8} aria-hidden="true" />
                 <span className="truncate">{t("addToCart")}</span>
@@ -161,13 +161,13 @@ export function TourCard({ trip, variant = "default" }: TourCardProps) {
                 href={tripUrl}
                 onClick={seedTripCache}
                 onMouseEnter={seedTripCache}
-                className="inline-flex items-center justify-center rounded-full bg-[#F2B632] px-3 py-2.5 text-[13px] sm:text-[14px] font-bold text-[#075664] transition-colors hover:bg-[#e5a825]"
+                className="inline-flex items-center justify-center rounded-full bg-[#F2B632] px-3 py-2.5 text-[13px] sm:text-[14px] font-semibold text-[#000000] transition-colors hover:bg-[#e5a825]"
               >
                 {t("bookNow")}
               </Link>
             </div>
           </div>
-        </article>
+        </article >
 
         <AvailabilityModal
           trip={trip}
@@ -216,11 +216,10 @@ export function TourCard({ trip, variant = "default" }: TourCardProps) {
             className="absolute top-4 right-4 z-20 size-9 rounded-full bg-black/25 backdrop-blur-[2px] flex items-center justify-center text-white transition-all hover:bg-black/45 hover:scale-110 active:scale-95 cursor-pointer"
           >
             <Heart
-              className={`size-[18px] transition-colors ${
-                mounted && isSaved
-                  ? "fill-red-500 text-red-500"
-                  : "text-white fill-none stroke-[2.1]"
-              }`}
+              className={`size-[18px] transition-colors ${mounted && isSaved
+                ? "fill-red-500 text-red-500"
+                : "text-white fill-none stroke-[2.1]"
+                }`}
             />
           </button>
         </div>
@@ -284,11 +283,10 @@ export function TourCard({ trip, variant = "default" }: TourCardProps) {
                 onClick={handleCartClick}
                 aria-label={t("checkAvailability")}
                 title={t("checkAvailability")}
-                className={`relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full border transition-all duration-200 cursor-pointer active:scale-95 ${
-                  isInCart
-                    ? "border-[#075c61] bg-[#f0f6f3] text-[#075c61]"
-                    : "border-[#dfe9e6] bg-white text-[#123739] hover:border-[#075c61] hover:text-[#075c61] hover:bg-[#f0f6f3]"
-                }`}
+                className={`relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full border transition-all duration-200 cursor-pointer active:scale-95 ${isInCart
+                  ? "border-[#075c61] bg-[#f0f6f3] text-[#075c61]"
+                  : "border-[#dfe9e6] bg-white text-[#123739] hover:border-[#075c61] hover:text-[#075c61] hover:bg-[#f0f6f3]"
+                  }`}
               >
                 <ShoppingCart size={17} />
                 {isInCart && (

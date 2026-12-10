@@ -132,12 +132,12 @@ export function CategoriesSection() {
           src="/Home/Categories/Frame.svg"
           alt=""
           aria-hidden="true"
-          className="pointer-events-none absolute left-2 sm:left-8 lg:left-12 -top-4 sm:top-0 w-[86px] sm:w-[116px] lg:w-[140px] h-auto select-none"
+          className="pointer-events-none absolute left-2 sm:left-8 lg:left-12 -top-9 sm:top-0 w-[86px] sm:w-[116px] lg:w-[140px] h-auto select-none"
         />
 
         {/* Centered Heading Block */}
-        <div className="relative z-10 mx-auto max-w-[640px] px-5 sm:px-8 lg:px-12 text-center">
-          <div className="flex items-center justify-center gap-3 text-[13px] sm:text-[14px] font-bold uppercase tracking-[0.08em] text-[#075664]">
+        <div className="relative z-10 mx-auto px-5 sm:px-8 lg:px-12 text-center">
+          <div className="flex items-center justify-center gap-3 text-[14px] sm:text-[15px] font-sans font-bold uppercase tracking-[0.08em] text-[#075664]">
             <span
               aria-hidden="true"
               className="h-[2px] w-8 sm:w-10 rounded-full bg-[#F2B632]"
@@ -149,11 +149,11 @@ export function CategoriesSection() {
             />
           </div>
 
-          <h2 className="font-heading mt-3 text-[32px] sm:text-[40px] lg:text-[46px] font-bold leading-[1.15] tracking-[-0.02em] text-[#075664]">
+          <h2 className="font-heading mt-3 text-[30px] sm:text-[44px] lg:text-[46px] font-bold leading-[1.15] tracking-[-0.02em] text-[#075664]">
             {t("title")}
           </h2>
 
-          <p className="mx-auto mt-3 max-w-[560px] text-[15px] sm:text-[17px] leading-[1.55] text-[#000000]">
+          <p className="font-sans mx-auto mt-3 text-[14px] sm:text-[17px] leading-[1.55] text-[#000000]">
             {t("description")}
           </p>
         </div>

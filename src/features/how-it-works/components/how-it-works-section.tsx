@@ -116,9 +116,8 @@ export function HowItWorksSection() {
                   fill="none"
                   preserveAspectRatio="none"
                   aria-hidden="true"
-                  className={`pointer-events-none absolute inset-0 h-full w-full ${
-                    isLeft ? "" : "rotate-180"
-                  }`}
+                  className={`pointer-events-none absolute inset-0 h-full w-full ${isLeft ? "" : "rotate-180"
+                    }`}
                 >
                   <path
                     d="M243.25 1.25H39.25C13.9167 1.25 1.25 13.9167 1.25 39.25V159.25C1.25 184.583 13.9167 197.25 39.25 197.25H489.25C522.25 197.25 549.25 170.25 549.25 137.25C549.25 104.25 522.25 77.25 489.25 77.25C456.25 77.25 429.25 104.25 429.25 137.25"
@@ -135,42 +134,39 @@ export function HowItWorksSection() {
                   aria-hidden="true"
                   className={
                     isLeft
-                      ? "pointer-events-none absolute top-[1px] left-[45%] right-[19%] border-t-[2.5px] border-dotted border-[#087D89]/65"
-                      : "pointer-events-none absolute bottom-[1px] left-[19%] right-[45%] border-b-[2.5px] border-dotted border-[#087D89]/65"
+                      ? "pointer-events-none absolute top-[1px] left-[45%] right-[19%] h-[2.5px] bg-[radial-gradient(circle,#087D89_1px,transparent_1.5px)] bg-[length:8px_2.5px] bg-repeat-x"
+                      : "pointer-events-none absolute bottom-[1px] left-[19%] right-[45%] h-[2.5px] bg-[radial-gradient(circle,#087D89_1px,transparent_1.5px)] bg-[length:8px_2.5px] bg-repeat-x"
                   }
                 />
 
                 {/* Outlined Step Number */}
                 <span
                   aria-hidden="true"
-                  style={{ WebkitTextStroke: "1.5px #075664" }}
-                  className={`font-heading pointer-events-none absolute select-none bg-white px-2 text-[32px] sm:text-[36px] font-bold leading-none text-transparent ${
-                    isLeft
+                  style={{ WebkitTextStroke: "1px #075664" }}
+                  className={`font-heading pointer-events-none absolute select-none bg-white px-2 text-[32px] sm:text-[36px] font-semibold leading-none text-transparent ${isLeft
                       ? "-top-4 right-[6%] sm:right-[7%]"
                       : "-bottom-4 left-[6%] sm:left-[7%]"
-                  }`}
+                    }`}
                 >
                   {step.number}
                 </span>
 
                 {/* Circular Icon Centered Inside Open Loop */}
                 <div
-                  className={`pointer-events-none absolute -translate-x-1/2 -translate-y-1/2 flex size-[52px] sm:size-[62px] items-center justify-center rounded-full bg-[#8ED5D6] ${
-                    isLeft
+                  className={`pointer-events-none absolute -translate-x-1/2 -translate-y-1/2 flex size-[52px] sm:size-[62px] items-center justify-center rounded-full bg-[#8ED5D6] ${isLeft
                       ? "left-[88.8%] top-[69%]"
                       : "left-[11.2%] top-[31%]"
-                  }`}
+                    }`}
                 >
                   <StepIcon stepKey={step.key} />
                 </div>
 
                 {/* Step Content */}
                 <div
-                  className={`relative z-10 flex h-full flex-col justify-center py-8 sm:py-10 ${
-                    isLeft
+                  className={`relative z-10 flex h-full flex-col justify-center py-8 sm:py-10 ${isLeft
                       ? "pl-6 sm:pl-9 pr-[24%] sm:pr-[23%] text-left"
                       : "pr-6 sm:pr-9 pl-[24%] sm:pl-[23%] text-right"
-                  }`}
+                    }`}
                 >
                   <h3 className="font-heading text-[20px] sm:text-[23px] font-bold leading-[1.25] text-[#075664]">
                     {t(`steps.${step.key}.title`)}

@@ -113,7 +113,7 @@ export function BlogsGrid() {
           }}
           placeholder={t("search.placeholder")}
           aria-label={t("search.placeholder")}
-          className="h-[46px] w-full rounded-full border border-[#888888]/50 bg-white pl-11 pr-10 text-[14px] text-[#075664] outline-none transition-colors placeholder:text-[#888888] focus:border-[#075664]"
+          className="h-[46px] w-full rounded-full border border-[#8ED5D6] bg-white pl-11 pr-10 text-[14px] text-[#8ED5D6] outline-none transition-colors placeholder:text-[#000000] focus:border-[#075664]"
         />
         {searchQuery && (
           <button

@@ -46,14 +46,14 @@ export function BlogDetailHero({ title, imageUrl }: BlogDetailHeroProps) {
         >
           <Link
             href="/"
-            className="text-[#888888] transition-colors hover:text-[#075664]"
+            className="text-[#000000] transition-colors hover:text-[#075664]"
           >
             {t("breadcrumb.home")}
           </Link>
           <ChevronRight size={14} className="text-[#888888]" />
           <Link
             href="/blogs"
-            className="text-[#888888] transition-colors hover:text-[#075664]"
+            className="text-[#000000] transition-colors hover:text-[#075664]"
           >
             {t("breadcrumb.blogs")}
           </Link>
@@ -70,8 +70,8 @@ export function BlogDetailHero({ title, imageUrl }: BlogDetailHeroProps) {
           </h1>
 
           {/* Share Pill */}
-          <div className="inline-flex w-fit shrink-0 items-center gap-3 rounded-full border border-[#888888]/45 bg-white px-4 py-2 text-[13px] text-[#075664]">
-            <span className="text-[#888888]">{t("share.title")}:</span>
+          <div className="inline-flex w-fit shrink-0 items-center gap-3 rounded-[15px] border border-[#8ED5D6] bg-white px-4 py-2 text-[13px] text-[#075664]">
+            <span className="text-[#075664]">{t("share.title")}:</span>
 
             <button
               type="button"

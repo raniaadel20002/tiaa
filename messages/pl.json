@@ -1,599 +1,599 @@
 {
-    "NotFound":  {
-                     "title":  "404",
-                     "subtitle":  "Nie znaleziono strony",
-                     "description":  "Ups! Strona, której szukasz, nie istnieje, została usunięta lub jest tymczasowo niedostępna.",
-                     "backToHome":  "Wróć do strony głównej"
-                 },
-    "Header":  {
-                   "logoHome":  "Strona główna Logoipsum",
-                   "openCart":  "Otwórz koszyk",
-                   "openSavedTrips":  "Zapisane wycieczki",
-                   "openMenu":  "Otwórz menu",
-                   "closeMenu":  "Zamknij menu",
-                   "bookNow":  "Zarezerwuj teraz",
-                   "planMyTrip":  "Zaplanuj wycieczkę",
-                   "takeAction":  "Zarezerwuj",
-                   "menu":  "MENU"
-               },
-    "LocaleSwitcher":  {
-                           "label":  "Zmień język",
-                           "english":  "Angielski",
-                           "french":  "Francuski",
-                           "german":  "Niemiecki",
-                           "polish":  "Polski"
-                       },
-    "Navigation":  {
-                       "home":  "Strona główna",
-                       "trips":  "Wycieczki",
-                       "categories":  "Kategorie",
-                       "destinations":  "Destynacje",
-                       "blogs":  "Blog",
-                       "faq":  "FAQ",
-                       "contact":  "Kontakt",
-                       "gallery":  "Galeria",
-                       "about":  "O nas",
-                       "allDestinations":  "Wszystkie destynacje",
-                       "allCategories":  "Wszystkie kategorie"
-                   },
-    "Hero":  {
-                 "ariaLabel":  "Odkryj Magię Egiptu",
-                 "eyebrow":  "ODKRYJ EGIPT",
-                 "titlePart1":  "Odkryj",
-                 "titlePart2":  "Magię Egiptu",
-                 "titleHighlight":  "Magię Egiptu",
-                 "description":  "Niezapomniane podróże, zapierające dech w piersiach widoki i wspomnienia na całe życie.",
-                 "ctaExplore":  "Odkryj wycieczki",
-                 "ctaWhatsapp":  "Napisz na WhatsApp",
-                 "imageAlt":  "Balon na ogrzane powietrze nad piramidami w Egipcie o wschodzie słońca",
-                 "highlights":  {
-                                    "rating":  {
-                                                   "title":  "Najwyżej oceniane atrakcje",
-                                                   "description":  "Uwielbiane przez tysiące podróżników"
-                                               },
-                                    "price":  {
-                                                  "title":  "Najlepsze lokalne ceny",
-                                                  "description":  "Świetna wartość, bez ukrytych opłat"
-                                              },
-                                    "support":  {
-                                                    "title":  "Natychmiastowe wsparcie",
-                                                    "description":  "Szybkie, przyjazne i niezawodne"
-                                                }
-                                }
-             },
-    "Categories":  {
-                       "subtitle":  "KATEGORIE",
-                       "title":  "Odkrywaj Egipt po swojemu",
-                       "description":  "Od Nilu po Morze Czerwone — wybierz rodzaj podróży, który najlepiej do Ciebie pasuje.",
-                       "loading":  "Ładowanie kategorii...",
-                       "error":  "Nie udało się załadować kategorii",
-                       "goTo":  "Przejdź do {destination}",
-                       "exploreTrips":  "Odkryj",
-                       "titlePrefix":  "Odkrywaj Egipt",
-                       "titleHighlight":  "po swojemu",
-                       "scrollLeft":  "Przewiń w lewo",
-                       "scrollRight":  "Przewiń w prawo"
-                   },
-    "Tours":  {
-                  "eyebrow":  "NASZE NAJPOPULARNIEJSZE WYCIECZKI",
-                  "titlePrefix":  "Najpopularniejsze",
-                  "titleHighlight":  "wycieczki",
-                  "subtitle":  "Starannie wybrane wycieczki jednodniowe, rejsy na rafę i prywatne wyprawy z przewodnikiem oraz natychmiastową rezerwacją.",
-                  "title":  "Najpopularniejsze wycieczki",
-                  "allTrips":  "Wszystkie wycieczki",
-                  "featuredTrip":  "Wyróżniona wycieczka",
-                  "from":  "Od",
-                  "perPerson":  "za osobę",
-                  "viewMore":  "Zobacz więcej",
-                  "loadingFilters":  "Ładowanie filtrów...",
-                  "loadingTours":  "Ładowanie wycieczek...",
-                  "noTours":  "Brak dostępnych wycieczek w tej chwili.",
-                  "bookNow":  "Zarezerwuj teraz",
-                  "addToCart":  "Dodaj do koszyka",
-                  "saveTrip":  "Zapisz wycieczkę",
-                  "unsaveTrip":  "Usuń z zapisanych",
-                  "contactForPrice":  "Cena na zapytanie",
-                  "defaultDescription":  "Przeżyj niezapomnianą przygodę z wycieczkami z przewodnikiem w Hurghadzie."
-              },
-    "PopularDestinations":  {
-                                "eyebrow":  "Destynacje",
-                                "titlePrefix":  "Najlepsze kierunki na",
-                                "titleHighlight":  "Twoje kolejne wakacje",
-                                "subtitle":  "Odkryj najchętniej odwiedzane miejsca w Egipcie, od starożytnych świątyń nad Nilem po rafy koralowe Morza Czerwonego, i znajdź wycieczkę dla siebie.",
-                                "title":  "Najlepsze kierunki na Twoje kolejne wakacje",
-                                "viewMore":  "Zobacz więcej",
-                                "loading":  "Ładowanie popularnych destynacji...",
-                                "exploreTrips":  "Odkryj wycieczki"
-                            },
-    "HowItWorks":  {
-                       "eyebrow":  "ZAPLANUJ PODRÓŻ",
-                       "title":  "Jak to działa",
-                       "subtitle":  "Od znalezienia wycieczki po odkrywanie Egiptu — to tylko cztery kroki.",
-                       "steps":  {
-                                     "step1":  {
-                                                   "title":  "Odkryj wycieczki",
-                                                   "description":  "Przeglądaj wycieczki po Egipcie według kierunku lub aktywności i znajdź coś dla siebie."
-                                               },
-                                     "step2":  {
-                                                   "title":  "Wybierz termin",
-                                                   "description":  "Wybierz datę dopasowaną do Twoich planów i określ liczbę podróżnych."
-                                               },
-                                     "step3":  {
-                                                   "title":  "Zarezerwuj wycieczkę",
-                                                   "description":  "Sprawdź szczegóły wycieczki i dokończ rezerwację."
-                                               },
-                                     "step4":  {
-                                                   "title":  "Ciesz się Egiptem",
-                                                   "description":  "Udaj się na miejsce spotkania i przeżyj niezapomnianą przygodę w Egipcie."
-                                               }
-                                 }
-                   },
-    "Gallery":  {
-                    "eyebrow":  "EGIPT W OBIEKTYWIE",
-                    "titlePrefix":  "Galeria",
-                    "titleHighlight":  "Galeria",
-                    "subtitle":  "Od Nilu po Morze Czerwone — zobacz Egipt z innej perspektywy.",
-                    "title":  "Galeria",
-                    "viewMore":  "Zobacz więcej",
-                    "swipeHint":  "Przesuń, aby odkryć galerię",
-                    "loading":  "Ładowanie galerii..."
-                },
-    "Blogs":  {
-                  "eyebrow":  "NAJNOWSZE BLOGI",
-                  "titlePrefix":  "Wskazówki, przewodniki i",
-                  "titleHighlight":  "Inspiracja",
-                  "subtitle":  "Lokalne wskazówki i przewodniki turystyczne, które pomogą Ci zaplanować czas w Egipcie.",
-                  "title":  "Blog",
-                  "viewMore":  "Zobacz więcej",
-                  "readMore":  "Czytaj więcej",
-                  "error":  "Nie udało się załadować blogów. Spróbuj ponownie później.",
-                  "empty":  "Brak dostępnych artykułów w tej chwili.",
-                  "defaultDescription":  "Odkryj sprawdzone wskazówki i pomysły na podróż na swoją kolejną przygodę w Hurghadzie."
-              },
-    "FAQ":  {
-                "eyebrow":  "FAQ PODRÓŻNE",
-                "title":  "Często zadawane pytania",
-                "subtitle":  "Co warto wiedzieć przed rezerwacją i przygotowaniem się do wycieczki po Egipcie.",
-                "cardTitle":  "Masz jeszcze pytanie?",
-                "cardDescription":  "Zapytaj nasz zespół o wycieczkę lub uzyskaj pomoc przy rezerwacji.",
-                "cardCta":  "Skontaktuj się",
-                "viewAll":  "Zobacz wszystkie FAQ →",
-                "defaults":  {
-                                 "q1":  "Jakie rodzaje wycieczek i atrakcji oferujecie w Hurghadzie?",
-                                 "a1":  "Oferujemy szeroki wybór atrakcji w Hurghadzie, w tym nurkowanie, snorkeling, safari po pustyni, rejsy statkiem, wycieczki na wyspy i wiele innych ekscytujących aktywności.",
-                                 "q2":  "Czy muszę mieć doświadczenie w nurkowaniu, aby wziąć udział w wyprawie?",
-                                 "a2":  "Nie. Oferujemy nurkowanie zarówno dla początkujących, jak i doświadczonych nurków. Początkujący przechodzą profesjonalne szkolenie i odprawę bezpieczeństwa przed wejściem do wody.",
-                                 "q3":  "Co obejmują wycieczki safari na pustyni?",
-                                 "a3":  "W zależności od wybranego safari, wycieczka może obejmować transfery, aktywności na pustyni, wizytę w wiosce Beduinów, tradycyjny posiłek i pełną wrażeń przygodę. Dokładne świadczenia są podane przy każdej ofercie.",
-                                 "q4":  "Czy mogę zarezerwować prywatną wycieczkę?",
-                                 "a4":  "Tak. Organizujemy prywatne wycieczki dla osób indywidualnych, par, rodzin i grup. Skontaktuj się z nami, aby ustalić plan, godziny i szczegółowe wymagania.",
-                                 "q5":  "Jak mogę zarezerwować wycieczkę w Hurghadzie?",
-                                 "a5":  "Rezerwacja jest prosta. Wybierz wycieczkę i napisz do nas, podając preferowaną datę oraz liczbę uczestników. Szybko potwierdzimy dostępność i przekażemy wszystkie informacje.",
-                                 "q6":  "Czy mogę anulować lub zmienić rezerwację?",
-                                 "a6":  "Tak, możesz łatwo anulować lub zmienić termin. Większość wycieczek oferuje bezpłatną zmianę przy wcześniejszym zgłoszeniu. Skontaktuj się z naszym zespołem 24/7 przez WhatsApp."
-                             }
+    "NotFound": {
+        "title": "404",
+        "subtitle": "Nie znaleziono strony",
+        "description": "Ups! Strona, której szukasz, nie istnieje, została usunięta lub jest tymczasowo niedostępna.",
+        "backToHome": "Wróć do strony głównej"
+    },
+    "Header": {
+        "logoHome": "Strona główna Logoipsum",
+        "openCart": "Otwórz koszyk",
+        "openSavedTrips": "Zapisane wycieczki",
+        "openMenu": "Otwórz menu",
+        "closeMenu": "Zamknij menu",
+        "bookNow": "Zarezerwuj teraz",
+        "planMyTrip": "Zaplanuj wycieczkę",
+        "takeAction": "Zarezerwuj",
+        "menu": "MENU"
+    },
+    "LocaleSwitcher": {
+        "label": "Zmień język",
+        "english": "Angielski",
+        "french": "Francuski",
+        "german": "Niemiecki",
+        "polish": "Polski"
+    },
+    "Navigation": {
+        "home": "Strona główna",
+        "trips": "Wycieczki",
+        "categories": "Kategorie",
+        "destinations": "Destynacje",
+        "blogs": "Blog",
+        "faq": "FAQ",
+        "contact": "Kontakt",
+        "gallery": "Galeria",
+        "about": "O nas",
+        "allDestinations": "Wszystkie destynacje",
+        "allCategories": "Wszystkie kategorie"
+    },
+    "Hero": {
+        "ariaLabel": "Odkryj Magię Egiptu",
+        "eyebrow": "ODKRYJ EGIPT",
+        "titlePart1": "Odkryj",
+        "titlePart2": "Magię Egiptu",
+        "titleHighlight": "Magię Egiptu",
+        "description": "Niezapomniane podróże, zapierające dech w piersiach widoki i wspomnienia na całe życie.",
+        "ctaExplore": "Odkryj wycieczki",
+        "ctaWhatsapp": "Napisz na WhatsApp",
+        "imageAlt": "Balon na ogrzane powietrze nad piramidami w Egipcie o wschodzie słońca",
+        "highlights": {
+            "rating": {
+                "title": "Najwyżej oceniane atrakcje",
+                "description": "Uwielbiane przez tysiące podróżników"
             },
-    "Footer":  {
-                   "companyDescription":  "Twój zaufany partner podróży w Hurghadzie: safari na pustyni, rejsy morskie, nurkowanie z rurką i butlą oraz niezapomniane wycieczki po całym Egipcie.",
-                   "quickLinks":  "Szybkie linki",
-                   "tripCategories":  "Kategorie wycieczek",
-                   "contactUs":  "Skontaktuj się z nami",
-                   "address":  "Hurghada, Morze Czerwone, Egipt",
-                   "chatOnWhatsApp":  "Napisz na WhatsApp",
-                   "termsConditions":  "Regulamin",
-                   "tagline":  "Odkrywaj. Zwiedzaj. Poczuj Egipt.",
-                   "home":  "Strona główna",
-                   "tours":  "Wycieczki",
-                   "destinations":  "Destynacje",
-                   "blog":  "Blog",
-                   "faqShort":  "FAQ",
-                   "support":  "Wsparcie",
-                   "helpCenter":  "Centrum pomocy",
-                   "aboutUs":  "O nas",
-                   "legal":  "Informacje prawne",
-                   "privacyPolicy":  "Polityka prywatności",
-                   "socialMedia":  "Media społecznościowe",
-                   "socialAria":  "Odwiedź nas na {name}",
-                   "poweredBy":  "Obsługiwane przez",
-                   "allRightsReserved":  "Wszelkie prawa zastrzeżone.",
-                   "categories":  {
-                                      "desertSafari":  "Safari na pustyni",
-                                      "seaTrips":  "Wycieczki morskie",
-                                      "snorkeling":  "Snorkeling",
-                                      "scubaDiving":  "Nurkowanie",
-                                      "waterSports":  "Sporty wodne",
-                                      "historicalTours":  "Wycieczki historyczne"
-                                  }
-               },
-    "DestinationsPage":  {
-                             "hero":  {
-                                          "subtitle":  "Od turkusowych wód Hurghady po ponadczasowe cuda Kairu, Luksoru i Asuanu — odkryj swoją następną niezapomnianą podróż.",
-                                          "title":  "Odkryj najbardziej kultowe destynacje w Egipcie",
-                                          "imageAlt":  "Destynacje turystyczne w Egipcie"
-                                      },
-                             "breadcrumb":  {
-                                                "home":  "Strona główna",
-                                                "destinations":  "Destynacje"
-                                            },
-                             "card":  {
-                                          "trips":  "{count} wycieczki",
-                                          "tripsSingular":  "{count} wycieczka",
-                                          "destinationAlt":  "Destynacja {name}",
-                                          "exploreTours":  "Odkryj Wycieczki"
-                                      }
-                         },
-    "TripsPage":  {
-                      "hero":  {
-                                   "eyebrow":  "WYBRANE WYCIECZKI",
-                                   "subtitle":  "Starannie wybrane wycieczki po Egipcie stworzone dla przygody, kultury i niezapomnianych chwil.",
-                                   "title":  "Gdzie każda podróż staje się historią",
-                                   "imageAlt":  "Wycieczki w Egipcie"
-                               },
-                      "breadcrumb":  {
-                                         "home":  "Strona główna",
-                                         "ariaLabel":  "Nawigacja okruszkowa",
-                                         "explore":  "Wycieczki"
-                                     },
-                      "toolbar":  {
-                                      "tripsFound":  "Znaleziono {count} wycieczki",
-                                      "tripFound":  "Znaleziono {count} wycieczkę",
-                                      "filter":  "Filtruj",
-                                      "searchLabel":  "Szukaj",
-                                      "searchPlaceholder":  "Szukaj wycieczek...",
-                                      "clearSearch":  "Wyczyść"
-                                  },
-                      "sidebar":  {
-                                      "filterTitle":  "Filtruj",
-                                      "clearAll":  "Wyczyść wszystkie filtry",
-                                      "destination":  "Destynacja",
-                                      "anyDestination":  "Dowolna destynacja",
-                                      "priceRange":  "Przedział cenowy",
-                                      "setBudget":  "Określ budżet",
-                                      "minPrice":  "Cena min.",
-                                      "maxPrice":  "Cena maks.",
-                                      "apply":  "Zastosuj",
-                                      "min":  "Min",
-                                      "max":  "Maks",
-                                      "to":  "Do",
-                                      "tripsTypes":  "Rodzaj wycieczki",
-                                      "allTrips":  "Wszystkie rodzaje"
-                                  },
-                      "grid":  {
-                                   "error":  "Nie udało się załadować wycieczek. Spróbuj ponownie później.",
-                                   "noTripsTitle":  "Nie znaleziono wycieczek",
-                                   "noTripsDescription":  "Spróbuj dostosować filtry, aby zobaczyć więcej wyników."
-                               },
-                      "mobileFilters":  {
-                                            "title":  "Filtry",
-                                            "applyButton":  "Zastosuj filtry"
-                                        },
-                      "showMore":  {
-                                       "loading":  "Ładowanie...",
-                                       "button":  "Pokaż więcej"
-                                   }
-                  },
-    "GalleryPage":  {
-                        "hero":  {
-                                     "eyebrow":  "GALERIA ZDJĘĆ",
-                                     "subtitle":  "Wizualna kolekcja zachodów słońca, przygód i niezapomnianych uśmiechów z poprzednich wycieczek.",
-                                     "title":  "Chwile warte zapamiętania",
-                                     "imageAlt":  "Podróżniczka podziwiająca widoki z pocztówkami"
-                                 },
-                        "breadcrumb":  {
-                                           "home":  "Strona główna",
-                                           "gallery":  "Galeria"
-                                       },
-                        "states":  {
-                                       "loading":  "Ładowanie galerii...",
-                                       "error":  "Nie udało się załadować zdjęć galerii.",
-                                       "empty":  "Brak dostępnych zdjęć."
-                                   },
-                        "seeMore":  "Zobacz więcej"
+            "price": {
+                "title": "Najlepsze lokalne ceny",
+                "description": "Świetna wartość, bez ukrytych opłat"
+            },
+            "support": {
+                "title": "Natychmiastowe wsparcie",
+                "description": "Szybkie, przyjazne i niezawodne"
+            }
+        }
+    },
+    "Categories": {
+        "subtitle": "KATEGORIE",
+        "title": "Odkrywaj Egipt po swojemu",
+        "description": "Od Nilu po Morze Czerwone — wybierz rodzaj podróży, który najlepiej do Ciebie pasuje.",
+        "loading": "Ładowanie kategorii...",
+        "error": "Nie udało się załadować kategorii",
+        "goTo": "Przejdź do {destination}",
+        "exploreTrips": "Odkryj",
+        "titlePrefix": "Odkrywaj Egipt",
+        "titleHighlight": "po swojemu",
+        "scrollLeft": "Przewiń w lewo",
+        "scrollRight": "Przewiń w prawo"
+    },
+    "Tours": {
+        "eyebrow": "NASZE NAJPOPULARNIEJSZE WYCIECZKI",
+        "titlePrefix": "Najpopularniejsze",
+        "titleHighlight": "wycieczki",
+        "subtitle": "Starannie wybrane wycieczki jednodniowe, rejsy na rafę i prywatne wyprawy z przewodnikiem oraz natychmiastową rezerwacją.",
+        "title": "Najpopularniejsze wycieczki",
+        "allTrips": "Wszystkie wycieczki",
+        "featuredTrip": "Wyróżniona wycieczka",
+        "from": "Od",
+        "perPerson": "za osobę",
+        "viewMore": "Zobacz więcej",
+        "loadingFilters": "Ładowanie filtrów...",
+        "loadingTours": "Ładowanie wycieczek...",
+        "noTours": "Brak dostępnych wycieczek w tej chwili.",
+        "bookNow": "Zarezerwuj teraz",
+        "addToCart": "Dodaj do koszyka",
+        "saveTrip": "Zapisz wycieczkę",
+        "unsaveTrip": "Usuń z zapisanych",
+        "contactForPrice": "Cena na zapytanie",
+        "defaultDescription": "Przeżyj niezapomnianą przygodę z wycieczkami z przewodnikiem w Hurghadzie."
+    },
+    "PopularDestinations": {
+        "eyebrow": "Destynacje",
+        "titlePrefix": "Najlepsze kierunki na",
+        "titleHighlight": "Twoje kolejne wakacje",
+        "subtitle": "Odkryj najchętniej odwiedzane miejsca w Egipcie, od starożytnych świątyń nad Nilem po rafy koralowe Morza Czerwonego, i znajdź wycieczkę dla siebie.",
+        "title": "Najlepsze kierunki na Twoje kolejne wakacje",
+        "viewMore": "Zobacz więcej",
+        "loading": "Ładowanie popularnych destynacji...",
+        "exploreTrips": "Odkryj wycieczki"
+    },
+    "HowItWorks": {
+        "eyebrow": "ZAPLANUJ PODRÓŻ",
+        "title": "Jak to działa",
+        "subtitle": "Od znalezienia wycieczki po odkrywanie Egiptu — to tylko cztery kroki.",
+        "steps": {
+            "step1": {
+                "title": "Odkryj wycieczki",
+                "description": "Przeglądaj wycieczki po Egipcie według kierunku lub aktywności i znajdź coś dla siebie."
+            },
+            "step2": {
+                "title": "Wybierz termin",
+                "description": "Wybierz datę dopasowaną do Twoich planów i określ liczbę podróżnych."
+            },
+            "step3": {
+                "title": "Zarezerwuj wycieczkę",
+                "description": "Sprawdź szczegóły wycieczki i dokończ rezerwację."
+            },
+            "step4": {
+                "title": "Ciesz się Egiptem",
+                "description": "Udaj się na miejsce spotkania i przeżyj niezapomnianą przygodę w Egipcie."
+            }
+        }
+    },
+    "Gallery": {
+        "eyebrow": "EGIPT W OBIEKTYWIE",
+        "titlePrefix": "Galeria",
+        "titleHighlight": "Galeria",
+        "subtitle": "Od Nilu po Morze Czerwone — zobacz Egipt z innej perspektywy.",
+        "title": "Galeria",
+        "viewMore": "Zobacz więcej",
+        "swipeHint": "Przesuń, aby odkryć galerię",
+        "loading": "Ładowanie galerii..."
+    },
+    "Blogs": {
+        "eyebrow": "NAJNOWSZE BLOGI",
+        "titlePrefix": "Wskazówki, przewodniki i",
+        "titleHighlight": "Inspiracja",
+        "subtitle": "Lokalne wskazówki i przewodniki turystyczne, które pomogą Ci zaplanować czas w Egipcie.",
+        "title": "Blog",
+        "viewMore": "Zobacz więcej",
+        "readMore": "Czytaj więcej",
+        "error": "Nie udało się załadować blogów. Spróbuj ponownie później.",
+        "empty": "Brak dostępnych artykułów w tej chwili.",
+        "defaultDescription": "Odkryj sprawdzone wskazówki i pomysły na podróż na swoją kolejną przygodę w Hurghadzie."
+    },
+    "FAQ": {
+        "eyebrow": "FAQ PODRÓŻNE",
+        "title": "Często zadawane pytania",
+        "subtitle": "Co warto wiedzieć przed rezerwacją i przygotowaniem się do wycieczki po Egipcie.",
+        "cardTitle": "Masz jeszcze pytanie?",
+        "cardDescription": "Zapytaj nasz zespół o wycieczkę lub uzyskaj pomoc przy rezerwacji.",
+        "cardCta": "Skontaktuj się",
+        "viewAll": "Zobacz wszystkie FAQ →",
+        "defaults": {
+            "q1": "Jakie rodzaje wycieczek i atrakcji oferujecie w Hurghadzie?",
+            "a1": "Oferujemy szeroki wybór atrakcji w Hurghadzie, w tym nurkowanie, snorkeling, safari po pustyni, rejsy statkiem, wycieczki na wyspy i wiele innych ekscytujących aktywności.",
+            "q2": "Czy muszę mieć doświadczenie w nurkowaniu, aby wziąć udział w wyprawie?",
+            "a2": "Nie. Oferujemy nurkowanie zarówno dla początkujących, jak i doświadczonych nurków. Początkujący przechodzą profesjonalne szkolenie i odprawę bezpieczeństwa przed wejściem do wody.",
+            "q3": "Co obejmują wycieczki safari na pustyni?",
+            "a3": "W zależności od wybranego safari, wycieczka może obejmować transfery, aktywności na pustyni, wizytę w wiosce Beduinów, tradycyjny posiłek i pełną wrażeń przygodę. Dokładne świadczenia są podane przy każdej ofercie.",
+            "q4": "Czy mogę zarezerwować prywatną wycieczkę?",
+            "a4": "Tak. Organizujemy prywatne wycieczki dla osób indywidualnych, par, rodzin i grup. Skontaktuj się z nami, aby ustalić plan, godziny i szczegółowe wymagania.",
+            "q5": "Jak mogę zarezerwować wycieczkę w Hurghadzie?",
+            "a5": "Rezerwacja jest prosta. Wybierz wycieczkę i napisz do nas, podając preferowaną datę oraz liczbę uczestników. Szybko potwierdzimy dostępność i przekażemy wszystkie informacje.",
+            "q6": "Czy mogę anulować lub zmienić rezerwację?",
+            "a6": "Tak, możesz łatwo anulować lub zmienić termin. Większość wycieczek oferuje bezpłatną zmianę przy wcześniejszym zgłoszeniu. Skontaktuj się z naszym zespołem 24/7 przez WhatsApp."
+        }
+    },
+    "Footer": {
+        "companyDescription": "Twój zaufany partner podróży w Hurghadzie: safari na pustyni, rejsy morskie, nurkowanie z rurką i butlą oraz niezapomniane wycieczki po całym Egipcie.",
+        "quickLinks": "Szybkie linki",
+        "tripCategories": "Kategorie wycieczek",
+        "contactUs": "Skontaktuj się z nami",
+        "address": "Hurghada, Morze Czerwone, Egipt",
+        "chatOnWhatsApp": "Napisz na WhatsApp",
+        "termsConditions": "Regulamin",
+        "tagline": "Odkrywaj. Zwiedzaj. Poczuj Egipt.",
+        "home": "Strona główna",
+        "tours": "Wycieczki",
+        "destinations": "Destynacje",
+        "blog": "Blog",
+        "faqShort": "FAQ",
+        "support": "Wsparcie",
+        "helpCenter": "Centrum pomocy",
+        "aboutUs": "O nas",
+        "legal": "Informacje prawne",
+        "privacyPolicy": "Polityka prywatności",
+        "socialMedia": "Media społecznościowe",
+        "socialAria": "Odwiedź nas na {name}",
+        "poweredBy": "Obsługiwane przez",
+        "allRightsReserved": "Wszelkie prawa zastrzeżone.",
+        "categories": {
+            "desertSafari": "Safari na pustyni",
+            "seaTrips": "Wycieczki morskie",
+            "snorkeling": "Snorkeling",
+            "scubaDiving": "Nurkowanie",
+            "waterSports": "Sporty wodne",
+            "historicalTours": "Wycieczki historyczne"
+        }
+    },
+    "DestinationsPage": {
+        "hero": {
+            "subtitle": "Od turkusowych wód Hurghady po ponadczasowe cuda Kairu, Luksoru i Asuanu — odkryj swoją następną niezapomnianą podróż.",
+            "title": "Odkryj najbardziej kultowe destynacje w Egipcie",
+            "imageAlt": "Destynacje turystyczne w Egipcie"
+        },
+        "breadcrumb": {
+            "home": "Strona główna",
+            "destinations": "Destynacje"
+        },
+        "card": {
+            "trips": "{count} wycieczki",
+            "tripsSingular": "{count} wycieczka",
+            "destinationAlt": "Destynacja {name}",
+            "exploreTours": "Odkryj Wycieczki"
+        }
+    },
+    "TripsPage": {
+        "hero": {
+            "eyebrow": "WYBRANE WYCIECZKI",
+            "subtitle": "Starannie wybrane wycieczki po Egipcie stworzone dla przygody, kultury i niezapomnianych chwil.",
+            "title": "Gdzie każda podróż staje się historią",
+            "imageAlt": "Wycieczki w Egipcie"
+        },
+        "breadcrumb": {
+            "home": "Strona główna",
+            "ariaLabel": "Nawigacja okruszkowa",
+            "explore": "Wycieczki"
+        },
+        "toolbar": {
+            "tripsFound": "Znaleziono {count} wycieczki",
+            "tripFound": "Znaleziono {count} wycieczkę",
+            "filter": "Filtruj",
+            "searchLabel": "Szukaj",
+            "searchPlaceholder": "Szukaj wycieczek...",
+            "clearSearch": "Wyczyść"
+        },
+        "sidebar": {
+            "filterTitle": "Filtruj",
+            "clearAll": "Wyczyść wszystkie filtry",
+            "destination": "Destynacja",
+            "anyDestination": "Dowolna destynacja",
+            "priceRange": "Przedział cenowy",
+            "setBudget": "Określ budżet",
+            "minPrice": "Cena min.",
+            "maxPrice": "Cena maks.",
+            "apply": "Zastosuj",
+            "min": "Min",
+            "max": "Maks",
+            "to": "Do",
+            "tripsTypes": "Rodzaj wycieczki",
+            "allTrips": "Wszystkie rodzaje"
+        },
+        "grid": {
+            "error": "Nie udało się załadować wycieczek. Spróbuj ponownie później.",
+            "noTripsTitle": "Nie znaleziono wycieczek",
+            "noTripsDescription": "Spróbuj dostosować filtry, aby zobaczyć więcej wyników."
+        },
+        "mobileFilters": {
+            "title": "Filtry",
+            "applyButton": "Zastosuj filtry"
+        },
+        "showMore": {
+            "loading": "Ładowanie...",
+            "button": "Pokaż więcej"
+        }
+    },
+    "GalleryPage": {
+        "hero": {
+            "eyebrow": "GALERIA ZDJĘĆ",
+            "subtitle": "Wizualna kolekcja zachodów słońca, przygód i niezapomnianych uśmiechów z poprzednich wycieczek.",
+            "title": "Chwile warte zapamiętania",
+            "imageAlt": "Podróżniczka podziwiająca widoki z pocztówkami"
+        },
+        "breadcrumb": {
+            "home": "Strona główna",
+            "gallery": "Galeria"
+        },
+        "states": {
+            "loading": "Ładowanie galerii...",
+            "error": "Nie udało się załadować zdjęć galerii.",
+            "empty": "Brak dostępnych zdjęć."
+        },
+        "seeMore": "Zobacz więcej"
+    },
+    "BlogsPage": {
+        "hero": {
+            "eyebrow": "NASZ BLOG",
+            "subtitle": "Wskazówki, ukryte perełki i inspirujące historie, które pomogą Ci zaplanować kolejną przygodę w Egipcie.",
+            "title": "Twój przewodnik po Egipcie",
+            "imageAlt": "Podróżnicy w Egipcie o wschodzie słońca"
+        },
+        "breadcrumb": {
+            "home": "Strona główna",
+            "blogs": "Blog"
+        },
+        "search": {
+            "placeholder": "Szukaj artykułów, kierunków, wskazówek..."
+        },
+        "tags": {
+            "label": "Popularne tagi",
+            "all": "Wszystkie",
+            "sea": "Nurkowanie",
+            "safari": "Safari",
+            "history": "Historia",
+            "tips": "Porady"
+        },
+        "grid": {
+            "error": "Nie udało się załadować blogów. Spróbuj ponownie później.",
+            "empty": "W tej chwili brak dostępnych artykułów.",
+            "seeMore": "Zobacz więcej",
+            "viewMore": "Zobacz więcej artykułów"
+        }
+    },
+    "AboutPage": {
+        "hero": {
+            "subtitle": "O nas",
+            "title": "Tworzymy wyjątkowe podróże po Egipcie",
+            "description": "Jesteśmy zespołem lokalnych pasjonatów podróży, którzy zamieniają cuda Egiptu w niezapomniane wspomnienia.",
+            "imageAlt": "O Tiaa"
+        },
+        "breadcrumb": {
+            "home": "Strona główna",
+            "about": "O nas"
+        },
+        "intro": {
+            "eyebrow": "O nas",
+            "title": "Kim jesteśmy",
+            "description": "Łączymy najpopularniejsze atrakcje Hurghady w jednym miejscu."
+        },
+        "company": {
+            "title": "Kim jesteśmy",
+            "imageAlt": "Podróżnicy odkrywający Egipt i Morze Czerwone",
+            "description": {
+                "part1": "Jesteśmy zespołem instruktorów nurkowania i lokalnych organizatorów, dla których Morze Czerwone to dom. Każda wycieczka opiera się na bezpośredniej znajomości wód, szlaków pustynnych i zaufanych partnerów w całym Egipcie.",
+                "part2": "Zamiast traktować podróż jak zwykłą listę punktów, stawiamy na spokojne planowanie, uczciwe doradztwo, bezpieczeństwo na pustyni i przygotowanie kulturowe."
+            },
+            "tags": {
+                "operations": "Lokalne operacje nad Morzem Czerwonym",
+                "planning": "Bezpieczne planowanie",
+                "support": "Osobiste wsparcie gości"
+            },
+            "features": {
+                "exclusiveTrips": {
+                    "title": "Wyjątkowe wycieczki",
+                    "description": "Autorskie trasy nad Morzem Czerwonym, w Luksorze i na pustyni, dopasowane do Twojego tempa."
+                },
+                "professionalGuides": {
+                    "title": "Profesjonalni przewodnicy",
+                    "description": "Certyfikowani lokalni przewodnicy i instruktorzy, którzy osobiście znają każdą rafę, trasę i świątynię."
+                }
+            }
+        },
+        "mission": {
+            "title": "Nasza misja",
+            "imageAlt": "Podróżnik z mapą na tle gór",
+            "description": "Zapewniać bezpieczne, dobrze zorganizowane i przejrzyste podróże od pierwszego zapytania aż po powrót.",
+            "points": {
+                "safety": "Bezpieczeństwo na pierwszym miejscu dzięki certyfikowanym instruktorom, zadbanemu sprzętowi i jasnym instruktażom.",
+                "schedules": "Sprawna organizacja z punktualnymi odbiorami i bezpośrednią koordynacją na miejscu.",
+                "pricing": "Otwarta komunikacja świadczeń, opcji i cen bez żadnych niedomówień."
+            },
+            "footer": "Jasne standardy na każdej trasie lądowej i morskiej"
+        },
+        "vision": {
+            "title": "Nasza wizja",
+            "imageAlt": "Skrzydło samolotu ponad chmurami",
+            "lead": "Morze Czerwone i Egipt, w których tętniące życiem rafy, żywe dziedzictwo i troskliwa gościnność trwają razem.",
+            "description": "Dążymy do przyszłości, w której podróże wzmacniają szacunek dla delikatnych raf koralowych, krajobrazów pustynnych i lokalnych społeczności.",
+            "footer": "Długofalowa troska i odpowiedzialne odkrywanie"
+        },
+        "offers": {
+            "title": "Co oferujemy",
+            "subtitle": "Kluczowe filary obejmujące każdy element egipskiej podróży — od rejsów na rafę po pobyty i transfery.",
+            "items": {
+                "experiences": {
+                    "title": "Atrakcje i wycieczki",
+                    "description": "Snorkeling z przewodnikiem, safari na pustyni i wycieczki historyczne z myślą o komforcie i bezpieczeństwie."
+                },
+                "destinations": {
+                    "title": "Kierunki nad Morzem Czerwonym",
+                    "description": "Odkryj spokojne nadmorskie kurorty, rafy i słynne miejsca od Hurghady po Luksor."
+                },
+                "packages": {
+                    "title": "Indywidualne oferty i pakiety",
+                    "description": "Starannie połączone wycieczki dopasowane do Twojego stylu i wielkości grupy."
+                }
+            }
+        }
+    },
+    "ContactPage": {
+        "hero": {
+            "subtitle": "Kontakt",
+            "title": "Jesteśmy tu, aby pomóc Ci odkrywać",
+            "description": "Od indywidualnych planów podróży po szybkie pytania — napisz do nas i zacznijmy rozmowę.",
+            "imageAlt": "Kontakt z Tiaa"
+        },
+        "breadcrumb": {
+            "home": "Strona główna",
+            "contact": "Kontakt"
+        },
+        "form": {
+            "title": "W czym możemy pomóc?",
+            "description": "Wyślij wiadomość, a odpowiemy najszybciej jak to możliwe",
+            "fields": {
+                "name": {
+                    "label": "Imię i nazwisko *",
+                    "placeholder": "Wpisz imię i nazwisko"
+                },
+                "whatsapp": {
+                    "label": "Numer WhatsApp *",
+                    "placeholder": "Wpisz swój numer WhatsApp"
+                },
+                "message": {
+                    "label": "Wiadomość *",
+                    "placeholder": "Opisz swoje plany lub pytania..."
+                }
+            },
+            "submit": "Wyślij zapytanie",
+            "privacyNote": "Twoje dane są ściśle poufne i chronione zgodnie z naszą polityką prywatności."
+        },
+        "info": {
+            "eyebrow": "Bezpośredni kontakt",
+            "title": "Nasze dane kontaktowe",
+            "description": "Masz pytanie lub potrzebujesz więcej informacji o naszych wycieczkach? Wypełnij formularz, a odezwiemy się najszybciej jak to możliwe.",
+            "location": {
+                "label": "Nasze biura",
+                "value": "Hurghada, El Kawthar, Egipt"
+            },
+            "phone": {
+                "label": "Numery telefonów"
+            },
+            "whatsapp": {
+                "label": "WhatsApp"
+            },
+            "email": {
+                "label": "Adresy e-mail"
+            }
+        },
+        "map": {
+            "title": "Znajdź nas na mapie",
+            "description": "Odwiedź nas w Hurghadzie, aby skorzystać z bezpośredniej obsługi, rezerwacji lub pomocy.",
+            "location": "Hurghada, El Kawthar, Egipt",
+            "photoAlt": "Biuro Tiaa w Hurghadzie"
+        },
+        "social": {
+            "title": "Obserwuj nas",
+            "links": {
+                "facebook": "Facebook",
+                "instagram": "Instagram",
+                "tiktok": "TikTok",
+                "x": "X"
+            }
+        }
+    },
+    "CartPage": {
+        "header": {
+            "title": "Koszyk rezerwacji",
+            "description": "Sprawdź wybrane wycieczki przed płatnością"
+        },
+        "loading": {
+            "label": "Ładowanie koszyka"
+        },
+        "item": {
+            "remove": "Usuń",
+            "removeAria": "Usuń {name} z koszyka",
+            "travelers": "{count, plural, one {# podróżnik} other {# podróżników}}",
+            "perPerson": "za osobę"
+        },
+        "summary": {
+            "title": "Podsumowanie rezerwacji",
+            "empty": "Twój koszyk jest pusty.",
+            "package": "Pakiet",
+            "adult": "Dorosły",
+            "child": "Dziecko",
+            "total": "Łącznie",
+            "removeAria": "Usuń {name} z podsumowania rezerwacji",
+            "checkout": "Przejdź do kasy →"
+        },
+        "empty": {
+            "title": "Twój koszyk jest obecnie pusty",
+            "description": "Wygląda na to, że nie dodałeś jeszcze żadnych wycieczek. Odkryj nasze najnowsze oferty i zacznij planować kolejną przygodę!",
+            "button": "Odkryj wycieczki"
+        }
+    },
+    "CheckoutPage": {
+        "empty": {
+            "title": "Twój koszyk jest pusty",
+            "description": "Wróć i wybierz wycieczkę do zarezerwowania.",
+            "cta": "Odkryj wycieczki"
+        },
+        "form": {
+            "billing": {
+                "title": "Dane do faktury",
+                "fields": {
+                    "firstName": {
+                        "label": "Imię *",
+                        "placeholder": "Imię"
                     },
-    "BlogsPage":  {
-                      "hero":  {
-                                   "eyebrow":  "NASZ BLOG",
-                                   "subtitle":  "Wskazówki, ukryte perełki i inspirujące historie, które pomogą Ci zaplanować kolejną przygodę w Egipcie.",
-                                   "title":  "Twój przewodnik po Egipcie",
-                                   "imageAlt":  "Podróżnicy w Egipcie o wschodzie słońca"
-                               },
-                      "breadcrumb":  {
-                                         "home":  "Strona główna",
-                                         "blogs":  "Blog"
-                                     },
-                      "search":  {
-                                     "placeholder":  "Szukaj artykułów, kierunków, wskazówek..."
-                                 },
-                      "tags":  {
-                                   "label":  "Popularne tagi",
-                                   "all":  "Wszystkie",
-                                   "sea":  "Nurkowanie",
-                                   "safari":  "Safari",
-                                   "history":  "Historia",
-                                   "tips":  "Porady"
-                               },
-                      "grid":  {
-                                   "error":  "Nie udało się załadować blogów. Spróbuj ponownie później.",
-                                   "empty":  "W tej chwili brak dostępnych artykułów.",
-                                   "seeMore":  "Zobacz więcej",
-                                   "viewMore":  "Zobacz więcej artykułów"
-                               }
-                  },
-    "AboutPage":  {
-                      "hero":  {
-                                   "subtitle":  "O nas",
-                                   "title":  "Tworzymy wyjątkowe podróże po Egipcie",
-                                   "description":  "Jesteśmy zespołem lokalnych pasjonatów podróży, którzy zamieniają cuda Egiptu w niezapomniane wspomnienia.",
-                                   "imageAlt":  "O Zabargad"
-                               },
-                      "breadcrumb":  {
-                                         "home":  "Strona główna",
-                                         "about":  "O nas"
-                                     },
-                      "intro":  {
-                                    "eyebrow":  "O nas",
-                                    "title":  "Kim jesteśmy",
-                                    "description":  "Łączymy najpopularniejsze atrakcje Hurghady w jednym miejscu."
-                                },
-                      "company":  {
-                                      "title":  "Kim jesteśmy",
-                                      "imageAlt":  "Podróżnicy odkrywający Egipt i Morze Czerwone",
-                                      "description":  {
-                                                          "part1":  "Jesteśmy zespołem instruktorów nurkowania i lokalnych organizatorów, dla których Morze Czerwone to dom. Każda wycieczka opiera się na bezpośredniej znajomości wód, szlaków pustynnych i zaufanych partnerów w całym Egipcie.",
-                                                          "part2":  "Zamiast traktować podróż jak zwykłą listę punktów, stawiamy na spokojne planowanie, uczciwe doradztwo, bezpieczeństwo na pustyni i przygotowanie kulturowe."
-                                                      },
-                                      "tags":  {
-                                                   "operations":  "Lokalne operacje nad Morzem Czerwonym",
-                                                   "planning":  "Bezpieczne planowanie",
-                                                   "support":  "Osobiste wsparcie gości"
-                                               },
-                                      "features":  {
-                                                       "exclusiveTrips":  {
-                                                                              "title":  "Wyjątkowe wycieczki",
-                                                                              "description":  "Autorskie trasy nad Morzem Czerwonym, w Luksorze i na pustyni, dopasowane do Twojego tempa."
-                                                                          },
-                                                       "professionalGuides":  {
-                                                                                  "title":  "Profesjonalni przewodnicy",
-                                                                                  "description":  "Certyfikowani lokalni przewodnicy i instruktorzy, którzy osobiście znają każdą rafę, trasę i świątynię."
-                                                                              }
-                                                   }
-                                  },
-                      "mission":  {
-                                      "title":  "Nasza misja",
-                                      "imageAlt":  "Podróżnik z mapą na tle gór",
-                                      "description":  "Zapewniać bezpieczne, dobrze zorganizowane i przejrzyste podróże od pierwszego zapytania aż po powrót.",
-                                      "points":  {
-                                                     "safety":  "Bezpieczeństwo na pierwszym miejscu dzięki certyfikowanym instruktorom, zadbanemu sprzętowi i jasnym instruktażom.",
-                                                     "schedules":  "Sprawna organizacja z punktualnymi odbiorami i bezpośrednią koordynacją na miejscu.",
-                                                     "pricing":  "Otwarta komunikacja świadczeń, opcji i cen bez żadnych niedomówień."
-                                                 },
-                                      "footer":  "Jasne standardy na każdej trasie lądowej i morskiej"
-                                  },
-                      "vision":  {
-                                     "title":  "Nasza wizja",
-                                     "imageAlt":  "Skrzydło samolotu ponad chmurami",
-                                     "lead":  "Morze Czerwone i Egipt, w których tętniące życiem rafy, żywe dziedzictwo i troskliwa gościnność trwają razem.",
-                                     "description":  "Dążymy do przyszłości, w której podróże wzmacniają szacunek dla delikatnych raf koralowych, krajobrazów pustynnych i lokalnych społeczności.",
-                                     "footer":  "Długofalowa troska i odpowiedzialne odkrywanie"
-                                 },
-                      "offers":  {
-                                     "title":  "Co oferujemy",
-                                     "subtitle":  "Kluczowe filary obejmujące każdy element egipskiej podróży — od rejsów na rafę po pobyty i transfery.",
-                                     "items":  {
-                                                   "experiences":  {
-                                                                       "title":  "Atrakcje i wycieczki",
-                                                                       "description":  "Snorkeling z przewodnikiem, safari na pustyni i wycieczki historyczne z myślą o komforcie i bezpieczeństwie."
-                                                                   },
-                                                   "destinations":  {
-                                                                        "title":  "Kierunki nad Morzem Czerwonym",
-                                                                        "description":  "Odkryj spokojne nadmorskie kurorty, rafy i słynne miejsca od Hurghady po Luksor."
-                                                                    },
-                                                   "packages":  {
-                                                                    "title":  "Indywidualne oferty i pakiety",
-                                                                    "description":  "Starannie połączone wycieczki dopasowane do Twojego stylu i wielkości grupy."
-                                                                }
-                                               }
-                                 }
-                  },
-    "ContactPage":  {
-                        "hero":  {
-                                     "subtitle":  "Kontakt",
-                                     "title":  "Jesteśmy tu, aby pomóc Ci odkrywać",
-                                     "description":  "Od indywidualnych planów podróży po szybkie pytania — napisz do nas i zacznijmy rozmowę.",
-                                     "imageAlt":  "Kontakt z Zabargad"
-                                 },
-                        "breadcrumb":  {
-                                           "home":  "Strona główna",
-                                           "contact":  "Kontakt"
-                                       },
-                        "form":  {
-                                     "title":  "W czym możemy pomóc?",
-                                     "description":  "Wyślij wiadomość, a odpowiemy najszybciej jak to możliwe",
-                                     "fields":  {
-                                                    "name":  {
-                                                                 "label":  "Imię i nazwisko *",
-                                                                 "placeholder":  "Wpisz imię i nazwisko"
-                                                             },
-                                                    "whatsapp":  {
-                                                                     "label":  "Numer WhatsApp *",
-                                                                     "placeholder":  "Wpisz swój numer WhatsApp"
-                                                                 },
-                                                    "message":  {
-                                                                    "label":  "Wiadomość *",
-                                                                    "placeholder":  "Opisz swoje plany lub pytania..."
-                                                                }
-                                                },
-                                     "submit":  "Wyślij zapytanie",
-                                     "privacyNote":  "Twoje dane są ściśle poufne i chronione zgodnie z naszą polityką prywatności."
-                                 },
-                        "info":  {
-                                     "eyebrow":  "Bezpośredni kontakt",
-                                     "title":  "Nasze dane kontaktowe",
-                                     "description":  "Masz pytanie lub potrzebujesz więcej informacji o naszych wycieczkach? Wypełnij formularz, a odezwiemy się najszybciej jak to możliwe.",
-                                     "location":  {
-                                                      "label":  "Nasze biura",
-                                                      "value":  "Hurghada, El Kawthar, Egipt"
-                                                  },
-                                     "phone":  {
-                                                   "label":  "Numery telefonów"
-                                               },
-                                     "whatsapp":  {
-                                                      "label":  "WhatsApp"
-                                                  },
-                                     "email":  {
-                                                   "label":  "Adresy e-mail"
-                                               }
-                                 },
-                        "map":  {
-                                    "title":  "Znajdź nas na mapie",
-                                    "description":  "Odwiedź nas w Hurghadzie, aby skorzystać z bezpośredniej obsługi, rezerwacji lub pomocy.",
-                                    "location":  "Hurghada, El Kawthar, Egipt",
-                                    "photoAlt":  "Biuro Zabargad w Hurghadzie"
-                                },
-                        "social":  {
-                                       "title":  "Obserwuj nas",
-                                       "links":  {
-                                                     "facebook":  "Facebook",
-                                                     "instagram":  "Instagram",
-                                                     "tiktok":  "TikTok",
-                                                     "x":  "X"
-                                                 }
-                                   }
+                    "lastName": {
+                        "label": "Nazwisko *",
+                        "placeholder": "Nazwisko"
                     },
-    "CartPage":  {
-                     "header":  {
-                                    "title":  "Koszyk rezerwacji",
-                                    "description":  "Sprawdź wybrane wycieczki przed płatnością"
-                                },
-                     "loading":  {
-                                     "label":  "Ładowanie koszyka"
-                                 },
-                     "item":  {
-                                  "remove":  "Usuń",
-                                  "removeAria":  "Usuń {name} z koszyka",
-                                  "travelers":  "{count, plural, one {# podróżnik} other {# podróżników}}",
-                                  "perPerson":  "za osobę"
-                              },
-                     "summary":  {
-                                     "title":  "Podsumowanie rezerwacji",
-                                     "empty":  "Twój koszyk jest pusty.",
-                                     "package":  "Pakiet",
-                                     "adult":  "Dorosły",
-                                     "child":  "Dziecko",
-                                     "total":  "Łącznie",
-                                     "removeAria":  "Usuń {name} z podsumowania rezerwacji",
-                                     "checkout":  "Przejdź do kasy →"
-                                 },
-                     "empty":  {
-                                   "title":  "Twój koszyk jest obecnie pusty",
-                                   "description":  "Wygląda na to, że nie dodałeś jeszcze żadnych wycieczek. Odkryj nasze najnowsze oferty i zacznij planować kolejną przygodę!",
-                                   "button":  "Odkryj wycieczki"
-                               }
-                 },
-    "CheckoutPage":  {
-                         "empty":  {
-                                       "title":  "Twój koszyk jest pusty",
-                                       "description":  "Wróć i wybierz wycieczkę do zarezerwowania.",
-                                       "cta":  "Odkryj wycieczki"
-                                   },
-                         "form":  {
-                                      "billing":  {
-                                                      "title":  "Dane do faktury",
-                                                      "fields":  {
-                                                                     "firstName":  {
-                                                                                       "label":  "Imię *",
-                                                                                       "placeholder":  "Imię"
-                                                                                   },
-                                                                     "lastName":  {
-                                                                                      "label":  "Nazwisko *",
-                                                                                      "placeholder":  "Nazwisko"
-                                                                                  },
-                                                                     "nationality":  {
-                                                                                         "label":  "Narodowość *",
-                                                                                         "placeholder":  "Wybierz narodowość (np. PL, US, GB)"
-                                                                                     },
-                                                                     "email":  {
-                                                                                   "label":  "Adres e-mail *",
-                                                                                   "placeholder":  "Adres e-mail"
-                                                                               },
-                                                                     "phone":  {
-                                                                                   "label":  "Numer telefonu *",
-                                                                                   "placeholder":  "Numer telefonu"
-                                                                               },
-                                                                     "hotelName":  {
-                                                                                       "label":  "Nazwa hotelu (Opcjonalnie)",
-                                                                                       "placeholder":  "Nazwa hotelu"
-                                                                                   },
-                                                                     "roomNo":  {
-                                                                                    "label":  "Numer pokoju (Opcjonalnie)",
-                                                                                    "placeholder":  "Numer pokoju"
-                                                                                }
-                                                                 }
-                                                  },
-                                      "coupon":  {
-                                                     "title":  "Kupon",
-                                                     "placeholder":  "Wpisz numer kuponu",
-                                                     "apply":  "Zastosuj",
-                                                     "applying":  "Stosowanie...",
-                                                     "success":  "Kupon zastosowany! Zaoszczędziłeś {amount}",
-                                                     "invalid":  "Nieprawidłowy kod kuponu"
-                                                 },
-                                      "payment":  {
-                                                      "title":  "Metoda płatności",
-                                                      "bookNowPayLater":  "Zarezerwuj teraz, zapłać później"
-                                                  },
-                                      "submit":  {
-                                                     "confirm":  "Potwierdź rezerwację",
-                                                     "confirming":  "Potwierdzanie...",
-                                                     "error":  "Nie udało się potwierdzić rezerwacji. Spróbuj ponownie."
-                                                 },
-                                      "nationalityFallback":  "Nie podano"
-                                  },
-                         "summary":  {
-                                         "empty":  "Twój koszyk jest pusty.",
-                                         "title":  "Szczegóły wycieczki",
-                                         "travelerCount":  "Liczba podróżników:",
-                                         "package":  "Pakiet",
-                                         "travelers":  "Podróżnik(-cy):",
-                                         "adult":  "Dorosły",
-                                         "child":  "Dziecko",
-                                         "subtotal":  "Suma częściowa:",
-                                         "discount":  "Zniżka:",
-                                         "total":  "Łącznie:"
-                                     }
-                     },
-    "CheckoutSuccessPage":  {
-                                "imageAlt":  "Rezerwacja udana",
-                                "title":  "Rezerwacja utworzona pomyślnie!",
-                                "description":  "Dziękujemy za wybranie nas. Otrzymaliśmy Twoje dane rezerwacji i wkrótce się z Tobą skontaktujemy.",
-                                "backHome":  "Powrót do strony głównej"
-                            },
-    "BlogDetail":  {
-                       "breadcrumb":  {
-                                          "home":  "Strona główna",
-                                          "blogs":  "Blogi",
-                                          "details":  "Szczegóły bloga"
-                                      },
-                       "meta":  {
-                                    "minRead":  "min czytania",
-                                    "publishedOn":  "Opublikowano"
-                                },
-                       "toc":  {
-                                   "title":  "Spis treści",
-                                   "intro":  "Wprowadzenie"
-                               },
-                       "recent":  {
-                                      "title":  "Najnowsze artykuły"
-                                  },
-                       "share":  {
-                                     "shareArticle":  "Udostępnij ten artykuł:",
-                                     "copyLink":  "Kopiuj link",
-                                     "copied":  "Skopiowano!"
-                                 },
-                       "cta":  {
-                                   "title":  "Zaplanuj wycieczkę z lokalnymi przewodnikami",
-                                   "subtitle":  "Potrzebujesz pomocy w zaplanowaniu egipskiej przygody? Porozmawiaj z naszym zespołem.",
-                                   "whatsapp":  "Napisz na WhatsApp"
-                               }
-                   }
+                    "nationality": {
+                        "label": "Narodowość *",
+                        "placeholder": "Wybierz narodowość (np. PL, US, GB)"
+                    },
+                    "email": {
+                        "label": "Adres e-mail *",
+                        "placeholder": "Adres e-mail"
+                    },
+                    "phone": {
+                        "label": "Numer telefonu *",
+                        "placeholder": "Numer telefonu"
+                    },
+                    "hotelName": {
+                        "label": "Nazwa hotelu (Opcjonalnie)",
+                        "placeholder": "Nazwa hotelu"
+                    },
+                    "roomNo": {
+                        "label": "Numer pokoju (Opcjonalnie)",
+                        "placeholder": "Numer pokoju"
+                    }
+                }
+            },
+            "coupon": {
+                "title": "Kupon",
+                "placeholder": "Wpisz numer kuponu",
+                "apply": "Zastosuj",
+                "applying": "Stosowanie...",
+                "success": "Kupon zastosowany! Zaoszczędziłeś {amount}",
+                "invalid": "Nieprawidłowy kod kuponu"
+            },
+            "payment": {
+                "title": "Metoda płatności",
+                "bookNowPayLater": "Zarezerwuj teraz, zapłać później"
+            },
+            "submit": {
+                "confirm": "Potwierdź rezerwację",
+                "confirming": "Potwierdzanie...",
+                "error": "Nie udało się potwierdzić rezerwacji. Spróbuj ponownie."
+            },
+            "nationalityFallback": "Nie podano"
+        },
+        "summary": {
+            "empty": "Twój koszyk jest pusty.",
+            "title": "Szczegóły wycieczki",
+            "travelerCount": "Liczba podróżników:",
+            "package": "Pakiet",
+            "travelers": "Podróżnik(-cy):",
+            "adult": "Dorosły",
+            "child": "Dziecko",
+            "subtotal": "Suma częściowa:",
+            "discount": "Zniżka:",
+            "total": "Łącznie:"
+        }
+    },
+    "CheckoutSuccessPage": {
+        "imageAlt": "Rezerwacja udana",
+        "title": "Rezerwacja utworzona pomyślnie!",
+        "description": "Dziękujemy za wybranie nas. Otrzymaliśmy Twoje dane rezerwacji i wkrótce się z Tobą skontaktujemy.",
+        "backHome": "Powrót do strony głównej"
+    },
+    "BlogDetail": {
+        "breadcrumb": {
+            "home": "Strona główna",
+            "blogs": "Blogi",
+            "details": "Szczegóły bloga"
+        },
+        "meta": {
+            "minRead": "min czytania",
+            "publishedOn": "Opublikowano"
+        },
+        "toc": {
+            "title": "Spis treści",
+            "intro": "Wprowadzenie"
+        },
+        "recent": {
+            "title": "Najnowsze artykuły"
+        },
+        "share": {
+            "shareArticle": "Udostępnij ten artykuł:",
+            "copyLink": "Kopiuj link",
+            "copied": "Skopiowano!"
+        },
+        "cta": {
+            "title": "Zaplanuj wycieczkę z lokalnymi przewodnikami",
+            "subtitle": "Potrzebujesz pomocy w zaplanowaniu egipskiej przygody? Porozmawiaj z naszym zespołem.",
+            "whatsapp": "Napisz na WhatsApp"
+        }
+    }
 }

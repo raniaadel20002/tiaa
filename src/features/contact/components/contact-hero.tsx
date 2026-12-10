@@ -19,17 +19,6 @@ export function ContactHero() {
         className="object-cover object-center"
       />
 
-      {/* Soft left-to-right wash for legible dark teal typography */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#F6F7F3] via-[#F6F7F3]/85 to-[#F6F7F3]/10"
-      />
-      {/* Subtle bottom blend into page background */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#F6F7F3] to-transparent"
-      />
-
       <div className="relative z-10 mx-auto w-full max-w-[1392px] px-[18px] py-16 sm:px-[30px] sm:py-20 lg:px-12">
         <motion.div
           initial={shouldReduceMotion ? false : { opacity: 0, y: 18 }}
@@ -39,7 +28,7 @@ export function ContactHero() {
         >
           <div className="inline-flex items-center gap-3">
             <span className="h-[2px] w-7 bg-[#F2B632]" aria-hidden="true" />
-            <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#075664] sm:text-sm">
+            <span className="text-xs font-bold uppercase  text-[#075664] sm:text-sm">
               {t("subtitle")}
             </span>
             <span className="h-[2px] w-7 bg-[#F2B632]" aria-hidden="true" />

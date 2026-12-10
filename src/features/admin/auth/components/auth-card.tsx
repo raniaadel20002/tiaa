@@ -19,8 +19,8 @@ export function AuthCard({
       <div className="relative hidden overflow-hidden lg:flex lg:flex-col lg:justify-between p-12 xl:p-16 text-white min-h-screen">
         {/* Real Hero Image */}
         <Image
-          src="/Hero/orangebay.webp"
-          alt="Zabargad Red Sea Experience"
+          src="/Home/hero/Hero.png"
+          alt="Tiaa Red Sea Experience"
           fill
           priority
           sizes="55vw"
@@ -28,7 +28,7 @@ export function AuthCard({
         />
 
         {/* Gradient Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#063438]/95 via-[#063e42]/65 to-[#063e42]/40" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#063438]/95 via-[#063e42]/5\45 to-[#063e42]/20" />
 
         {/* Top: Logo & Badge */}
         <div className="relative z-10 flex items-center justify-between">
@@ -38,7 +38,7 @@ export function AuthCard({
           >
             <Image
               src="/logo.png"
-              alt="Zabargad Tours"
+              alt="Tiaa Tours"
               width={817}
               height={909}
               priority
@@ -55,7 +55,7 @@ export function AuthCard({
 
         {/* Bottom Content: Headline, Text & Trust Chips */}
         <div className="relative z-10 max-w-[540px]">
-          <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-[#efa153]/20 px-3.5 py-1 text-xs font-bold text-[#efa153] border border-[#efa153]/35 backdrop-blur-md">
+          <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-[#efa153]/20 px-3.5 py-1 text-xs font-bold text-[#F2B632] border border-[#efa153]/35 backdrop-blur-md">
             <Sparkles size={13} />
             <span>Management Portal</span>
           </div>
@@ -89,7 +89,7 @@ export function AuthCard({
       {/* ─── Right Side: Auth Form Card ─── */}
       <div className="flex min-h-screen flex-col items-center justify-center bg-[#fdfcf9] p-6 sm:p-10 lg:p-12">
         <div className="w-full max-w-[440px]">
-          
+
           {/* Mobile Logo (only shown on small screens when left banner is hidden) */}
           <div className="mb-8 flex items-center justify-center lg:hidden">
             <Link
@@ -98,7 +98,7 @@ export function AuthCard({
             >
               <Image
                 src="/logo.png"
-                alt="Zabargad Tours"
+                alt="Tiaa Tours"
                 width={817}
                 height={909}
                 priority

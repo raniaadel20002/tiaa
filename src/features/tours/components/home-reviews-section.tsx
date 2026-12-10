@@ -104,7 +104,7 @@ export function HomeReviewsSection() {
 
             <p className="mt-[15px] max-w-[580px] text-[17px] leading-[1.6] text-[#607476]">
               Read verified feedback from guests who explored Hurghada and Egypt
-              with Zabargad, or share your own experience.
+              with Tiaa, or share your own experience.
             </p>
           </div>
 
@@ -142,10 +142,10 @@ export function HomeReviewsSection() {
                 "Verified Guest";
               const formattedDate = review.createdAt
                 ? new Date(review.createdAt).toLocaleDateString("en-US", {
-                    month: "short",
-                    day: "numeric",
-                    year: "numeric",
-                  })
+                  month: "short",
+                  day: "numeric",
+                  year: "numeric",
+                })
                 : null;
 
               return (
@@ -236,7 +236,7 @@ export function HomeReviewsSection() {
                 Leave a review
               </h3>
               <p className="mt-1 text-sm text-[#607476]">
-                Tell future travellers about your experience with Zabargad.
+                Tell future travellers about your experience with Tiaa.
               </p>
             </div>
 
@@ -348,7 +348,7 @@ export function HomeReviewsSection() {
                   required
                   value={comment}
                   onChange={(e) => setComment(e.target.value)}
-                  placeholder="Share what you enjoyed most with Zabargad..."
+                  placeholder="Share what you enjoyed most with Tiaa..."
                   className="w-full rounded-xl border border-[#dfe9e6] bg-[#fdfcf9] p-3.5 text-sm text-[#123739] focus:border-[#075c61] focus:bg-white focus:outline-none"
                 />
               </div>

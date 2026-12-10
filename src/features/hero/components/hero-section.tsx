@@ -30,14 +30,14 @@ export function HeroSection() {
 
       {/* Hero Copy Container */}
       <div className="relative z-10 mx-auto w-full max-w-[1392px] px-5 sm:px-8 lg:px-12 pt-[124px] sm:pt-[138px] pb-6 lg:pt-[180px] xl:pt-[180px] lg:pb-[240px]">
-        <RevealOnView direction="left" className="max-w-[540px]">
+        <RevealOnView direction="left">
           {/* Eyebrow */}
-          <div className="flex items-center gap-3 text-[13px] sm:text-[14px] font-bold uppercase tracking-[0.06em] text-[#075664]">
+          <div className="flex items-center gap-3  text-[15.95px] sm:text-[15.95px] lg:text-[18.95px] xl:text-[23.25px] font-bold uppercase tracking-[0.06em] text-[#075664]">
             <span
               aria-hidden="true"
               className="h-[2px] w-8 sm:w-11 rounded-full bg-[#F2B632]"
             />
-            <span>{t("eyebrow")}</span>
+            <span className="font-sans font-bold">{t("eyebrow")}</span>
             <span
               aria-hidden="true"
               className="h-[2px] w-8 sm:w-11 rounded-full bg-[#F2B632]"
@@ -45,14 +45,14 @@ export function HeroSection() {
           </div>
 
           {/* Main Heading */}
-          <h1 className="font-heading mt-4 text-[38px] sm:text-[48px] lg:text-[62px] xl:text-[68px] font-bold leading-[1.09] tracking-[-0.02em] text-[#075664]">
+          <h1 className="font-heading mt-4 text-[35.07px] sm:text-[44.07px] lg:text-[74.07px] xl:text-[84.07px] font-bold leading-[1.09] tracking-[-0.02em] text-[#075664]">
             {t("titlePart1")}
             <br />
             {t("titlePart2")}
           </h1>
 
           {/* Subtitle */}
-          <p className="mt-4 sm:mt-5 max-w-[460px] text-[16px] sm:text-[17px] lg:text-[19px] leading-[1.55] text-[#075664]">
+          <p className="font-sans font-medium mt-4 sm:mt-5 max-w-[480px] text-[13px] sm:text-[17.5px] lg:text-[23.25px] leading-[1.55] text-[#075664]">
             {t("description")}
           </p>
 
@@ -60,7 +60,7 @@ export function HeroSection() {
           <div className="mt-6 sm:mt-8">
             <Link
               href="/trips"
-              className="inline-flex items-center justify-center gap-3 rounded-full bg-[#F2B632] px-7 py-3.5 sm:px-8 sm:py-4 text-[15px] sm:text-[16px] font-bold text-[#075664] transition-all hover:bg-[#e5a825] hover:-translate-y-0.5 active:scale-98"
+              className=" font-sans inline-flex items-center justify-center gap-3 rounded-full bg-[#F2B632] px-7 py-3.5 sm:px-8 sm:py-4 text-[13px] sm:text-[15.5px] font-bold text-[#075664] transition-all hover:bg-[#e5a825] hover:-translate-y-0.5 active:scale-98"
             >
               <span>{t("ctaExplore")}</span>
               <ArrowRight size={18} strokeWidth={2.2} aria-hidden="true" />

@@ -83,106 +83,101 @@ export function PopularDestinationsSection() {
   }
 
   return (
-    <section
-      id="destinations"
-      className="overflow-x-clip bg-[#F6F7F3] py-[56px] sm:py-[72px] lg:py-[96px]"
-    >
-      <div className=" w-full max-w-[1480px]">
-        <div className="flex flex-col gap-8 lg:flex-row lg:items-center lg:gap-12">
-          {/* Left Copy Column */}
-          <div className="px-5 sm:px-8 lg:px-0 lg:w-[360px] xl:w-[385px] shrink-0">
-            {/* Eyebrow with Golden Line on Right */}
-            <div className="flex items-center gap-3 text-[13px] sm:text-[14px] font-medium text-[#075664]">
-              <span>{t("eyebrow")}</span>
-              <span
-                aria-hidden="true"
-                className="h-[2px] w-10 rounded-full bg-[#F2B632]"
-              />
-            </div>
+  <section
+    id="destinations"
+    className="overflow-x-clip bg-[#F6F7F3] py-[56px] sm:py-[72px] lg:py-[96px]"
+  >
+    <div className="w-full">
+      <div className="grid grid-cols-1 lg:grid-cols-[minmax(360px,30vw)_minmax(0,1fr)] lg:gap-12">
 
-            {/* Heading */}
-            <h2 className="font-heading mt-3 text-[32px] sm:text-[38px] lg:text-[42px] font-bold leading-[1.15] tracking-[-0.02em] text-[#075664]">
-              {t("title")}
-            </h2>
-
-            {/* Description */}
-            <p className="mt-4 text-[15px] sm:text-[16px] leading-[1.55] text-[#000000]">
-              {t("subtitle")}
-            </p>
-
-            {/* Desktop Decorative Route Doodle */}
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/Home/Destinations/doodle.svg"
-              alt=""
-              aria-hidden="true"
-              className="pointer-events-none mt-8 hidden lg:block w-[165px] h-auto select-none"
-            />
+        {/* Left Text Column */}
+        <div className="px-5 sm:px-8 lg:pl-[7vw] lg:pr-0 shrink-0">
+          <div className="font-sans flex items-center gap-3 text-[14px] sm:text-[14px] font-medium text-[#075664]">
+            <span>{t("eyebrow")}</span>
+            <span className="h-[2px] w-10 rounded-full bg-[#F2B632]" />
           </div>
 
-          {/* Right Framer Motion Drag Destination Cards */}
-          <div
-            ref={containerRef}
-            className="w-full lg:w-auto lg:flex-1 min-w-0 overflow-hidden"
-          >
-            {isLoading ? (
-              <div className="flex gap-5 lg:gap-6 overflow-hidden px-5 sm:px-8 lg:px-0 ">
-                {[0, 1, 2, 3].map((i) => (
-                  <div
-                    key={i}
-                    className="h-[270px] w-[190px] sm:h-[310px] sm:w-[220px] lg:h-[350px] lg:w-[250px] shrink-0 animate-pulse rounded-tl-[72px] sm:rounded-tl-[84px] lg:rounded-tl-[96px] rounded-br-[72px] sm:rounded-br-[84px] lg:rounded-br-[96px] bg-[#dfe9e6]"
-                  />
-                ))}
-              </div>
-            ) : (
-              <motion.div
-                ref={trackRef}
-                style={{ x: isOverflowing ? x : 0 }}
-                drag={isOverflowing ? "x" : false}
-                dragConstraints={{ left: -maxDrag, right: 0 }}
-                dragElastic={0.08}
-                dragTransition={{
-                  bounceStiffness: 350,
-                  bounceDamping: 32,
-                  power: 0.28,
-                  timeConstant: 240,
-                }}
-                onDragStart={() => {
-                  isDraggingRef.current = true;
-                }}
-                onDragEnd={() => {
-                  window.setTimeout(() => {
-                    isDraggingRef.current = false;
-                  }, 50);
-                }}
-                onClickCapture={handleClickCapture}
-                className={`flex gap-5 lg:gap-6 px-5 sm:px-8 lg:px-0 ${
-                  isOverflowing
-                    ? "w-max justify-start cursor-grab active:cursor-grabbing select-none touch-pan-y"
-                    : "w-full justify-center"
-                }`}
-              >
-                {destinations?.map((destination) => (
-                  <div key={destination.id} className="shrink-0">
-                    <DestinationCard destination={destination} variant="home" />
-                  </div>
-                ))}
-              </motion.div>
-            )}
-          </div>
-        </div>
+          <h2 className="font-heading mt-3 text-[28px] sm:text-[38px] lg:text-[40px] font-bold leading-[1.15] tracking-[-0.02em] text-[#075664]">
+            {t("title")}
+          </h2>
 
-        {/* Mobile Decorative Route Doodle Below Cards */}
-        <div className="mt-6 flex justify-center lg:hidden">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <p className="mt-4 text-[15px] sm:text-[16px] leading-[1.55] text-black">
+            {t("subtitle")}
+          </p>
+
           <img
             src="/Home/Destinations/doodle.svg"
             alt=""
             aria-hidden="true"
-            className="pointer-events-none w-[145px] h-auto select-none"
+            className="pointer-events-none mt-8 hidden lg:block w-[165px] h-auto select-none"
           />
         </div>
+
+        {/* Cards - Independent Container */}
+        <div
+          ref={containerRef}
+          className="mt-8 lg:mt-0 w-full min-w-0 overflow-hidden"
+        >
+          {isLoading ? (
+            <div className="flex gap-5 lg:gap-6 overflow-hidden px-5 sm:px-8 lg:px-0">
+              {[0, 1, 2, 3].map((i) => (
+                <div
+                  key={i}
+                  className="h-[270px] w-[190px] sm:h-[310px] sm:w-[220px] lg:h-[350px] lg:w-[250px] shrink-0 animate-pulse rounded-tl-[72px] sm:rounded-tl-[84px] lg:rounded-tl-[96px] rounded-br-[72px] sm:rounded-br-[84px] lg:rounded-br-[96px] bg-[#dfe9e6]"
+                />
+              ))}
+            </div>
+          ) : (
+            <motion.div
+              ref={trackRef}
+              style={{ x: isOverflowing ? x : 0 }}
+              drag={isOverflowing ? "x" : false}
+              dragConstraints={{ left: -maxDrag, right: 0 }}
+              dragElastic={0.08}
+              dragTransition={{
+                bounceStiffness: 350,
+                bounceDamping: 32,
+                power: 0.28,
+                timeConstant: 240,
+              }}
+              onDragStart={() => {
+                isDraggingRef.current = true;
+              }}
+              onDragEnd={() => {
+                window.setTimeout(() => {
+                  isDraggingRef.current = false;
+                }, 50);
+              }}
+              onClickCapture={handleClickCapture}
+              className={`flex gap-5 lg:gap-6 px-5 sm:px-8 lg:px-0 ${
+                isOverflowing
+                  ? "w-max justify-start cursor-grab active:cursor-grabbing select-none touch-pan-y"
+                  : "w-full justify-center"
+              }`}
+            >
+              {destinations?.map((destination) => (
+                <div key={destination.id} className="shrink-0">
+                  <DestinationCard
+                    destination={destination}
+                    variant="home"
+                  />
+                </div>
+              ))}
+            </motion.div>
+          )}
+        </div>
       </div>
-    </section>
-  );
+
+      {/* Mobile Doodle */}
+      <div className="mt-6 flex justify-center lg:hidden">
+        <img
+          src="/Home/Destinations/doodle.svg"
+          alt=""
+          aria-hidden="true"
+          className="pointer-events-none w-[145px] h-auto select-none"
+        />
+      </div>
+    </div>
+  </section>
+);
 }

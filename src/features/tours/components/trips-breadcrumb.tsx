@@ -15,16 +15,16 @@ export function TripsBreadcrumb() {
     >
       <Link
         href="/"
-        className="text-[#888888] transition-colors hover:text-[#075664]"
+        className="text-[#000000] transition-colors hover:text-[#075664]"
       >
         {t("home")}
       </Link>
-      <ChevronRight
-        size={14}
-        strokeWidth={2}
-        className="text-[#888888]"
-        aria-hidden="true"
-      />
+          <ChevronRight
+            size={14}
+            strokeWidth={2}
+            className="text-[#000000]"
+            aria-hidden="true"
+          />
       <span className="font-semibold text-[#075664]">{t("explore")}</span>
     </nav>
   );

@@ -34,7 +34,7 @@ export function ContactForm() {
     e.preventDefault();
 
     const whatsappMessage = t("whatsappMessage", {
-      brand: brandName || "Zabargad",
+      brand: brandName || "Tiaa",
       name: formData.name,
       whatsapp: formData.whatsapp,
       message: formData.message,
@@ -83,7 +83,7 @@ export function ContactForm() {
                 setFormData({ ...formData, name: e.target.value })
               }
               placeholder={t("fields.name.placeholder")}
-              className="h-12 w-full rounded-[14px] border border-[#dce6e4] bg-[#F6F7F3] px-4 text-sm font-medium text-[#075664] outline-none transition placeholder:text-[#8fa09f] focus:border-[#087D89] focus:bg-white focus:ring-2 focus:ring-[#8ED5D6]/50"
+              className="h-12 w-full rounded-[14px] border border-[#8ED5D6] bg-[#F6F7F3] px-4 text-sm font-medium text-[#075664] outline-none transition placeholder:text-[#8fa09f] focus:border-[#087D89] focus:bg-white focus:ring-2 focus:ring-[#8ED5D6]/50"
               required
             />
           </div>
@@ -104,7 +104,7 @@ export function ContactForm() {
                 setFormData({ ...formData, whatsapp: e.target.value })
               }
               placeholder={t("fields.whatsapp.placeholder")}
-              className="h-12 w-full rounded-[14px] border border-[#dce6e4] bg-[#F6F7F3] px-4 text-sm font-medium text-[#075664] outline-none transition placeholder:text-[#8fa09f] focus:border-[#087D89] focus:bg-white focus:ring-2 focus:ring-[#8ED5D6]/50"
+              className="h-12 w-full rounded-[14px] border border-[#8ED5D6] bg-[#F6F7F3] px-4 text-sm font-medium text-[#075664] outline-none transition placeholder:text-[#8fa09f] focus:border-[#087D89] focus:bg-white focus:ring-2 focus:ring-[#8ED5D6]/50"
               required
             />
           </div>
@@ -126,7 +126,7 @@ export function ContactForm() {
             }
             placeholder={t("fields.message.placeholder")}
             rows={5}
-            className="w-full resize-none rounded-[14px] border border-[#dce6e4] bg-[#F6F7F3] px-4 py-3.5 text-sm font-medium text-[#075664] outline-none transition placeholder:text-[#8fa09f] focus:border-[#087D89] focus:bg-white focus:ring-2 focus:ring-[#8ED5D6]/50"
+            className="w-full resize-none rounded-[14px] border border-[#8ED5D6] bg-[#F6F7F3] px-4 py-3.5 text-sm font-medium text-[#075664] outline-none transition placeholder:text-[#8fa09f] focus:border-[#087D89] focus:bg-white focus:ring-2 focus:ring-[#8ED5D6]/50"
             required
           />
         </div>

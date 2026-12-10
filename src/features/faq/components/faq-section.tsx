@@ -120,13 +120,13 @@ export function FaqSection() {
               {t("cardTitle")}
             </h3>
 
-            <p className="mt-2 text-[14px] sm:text-[15px] leading-[1.5] text-white/90">
+            <p className="mt-2 text-[14px] sm:text-[15px] leading-[1.5] text-white">
               {t("cardDescription")}
             </p>
 
             <Link
               href="/contact-us"
-              className="mt-5 inline-flex items-center justify-center gap-2 rounded-full bg-[#F2B632] px-6 py-3 text-[14px] font-bold text-[#075664] transition-colors hover:bg-[#e5a825]"
+              className="mt-5 inline-flex items-center justify-center gap-2 rounded-full bg-[#F2B632] px-6 py-3 text-[14px] font-regular text-[#000000] transition-colors hover:bg-[#e5a825]"
             >
               <span>{t("cardCta")}</span>
               <ArrowRight size={15} strokeWidth={2.2} aria-hidden="true" />

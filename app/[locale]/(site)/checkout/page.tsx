@@ -52,26 +52,26 @@ export default function CheckoutPage() {
         <div className="flex items-center justify-center gap-1.5 text-[13px] sm:text-[14px]">
           <Link
             href="/"
-            className="text-[#888888] transition-colors hover:text-[#075664]"
+            className="text-[#000000] transition-colors hover:text-[#075664]"
           >
             {cartT("home")}
           </Link>
           <ChevronRight
             size={14}
             strokeWidth={2}
-            className="text-[#888888]"
+            className="text-[#000000]"
             aria-hidden="true"
           />
           <Link
             href="/cart"
-            className="text-[#888888] transition-colors hover:text-[#075664]"
+            className="text-[#000000] transition-colors hover:text-[#075664]"
           >
             Cart
           </Link>
           <ChevronRight
             size={14}
             strokeWidth={2}
-            className="text-[#888888]"
+            className="text-[#000000]"
             aria-hidden="true"
           />
           <span className="font-semibold text-[#075664]">Checkout</span>

@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Camera } from "lucide-react";
+import { motion } from "framer-motion";
 import { useTranslations } from "next-intl";
 
 import { AppImage } from "@/src/shared/components/app-image";
@@ -45,9 +46,32 @@ export function HomeGallerySection() {
   const t = useTranslations("Gallery");
   const [activeIndex, setActiveIndex] = useState(0);
   const [modalIndex, setModalIndex] = useState<number | null>(null);
+  const [maxDrag, setMaxDrag] = useState(0);
+  const mobileViewportRef = useRef<HTMLDivElement>(null);
+  const mobileTrackRef = useRef<HTMLDivElement>(null);
+  const isDraggingRef = useRef(false);
 
   const images = galleryImages ?? [];
   const total = images.length;
+
+  useEffect(() => {
+    const viewport = mobileViewportRef.current;
+    const track = mobileTrackRef.current;
+    if (!viewport || !track) return;
+
+    const updateBounds = () => {
+      const nextMaxDrag = Math.max(0, track.scrollWidth - viewport.clientWidth);
+      setMaxDrag(nextMaxDrag);
+    };
+
+    updateBounds();
+
+    const observer = new ResizeObserver(updateBounds);
+    observer.observe(viewport);
+    observer.observe(track);
+
+    return () => observer.disconnect();
+  }, [total, isLoading]);
 
   useEffect(() => {
     if (modalIndex === null || total === 0) return;
@@ -221,47 +245,55 @@ export function HomeGallerySection() {
               </button>
             </div>
 
-            {/* Mobile & Tablet Centered Polaroid Card (No Scrolling) */}
-            <div className="mt-10 px-5 sm:px-8 lg:hidden">
-              <div className="mx-auto flex max-w-[420px] flex-col items-center">
-                <button
-                  type="button"
-                  onClick={() => setModalIndex(safeIndex)}
-                  aria-label={t("viewFullImage")}
-                  className="w-full border border-[#075664] bg-white p-3 pb-6 shadow-[0_10px_24px_rgba(7,86,100,0.1)] cursor-pointer"
+            {/* Mobile & Tablet Horizontally Draggable Polaroid Track */}
+            <div className="mt-10 lg:hidden">
+              <div
+                ref={mobileViewportRef}
+                className="w-full overflow-hidden px-5 sm:px-8"
+              >
+                <motion.div
+                  ref={mobileTrackRef}
+                  drag={maxDrag > 0 ? "x" : false}
+                  dragConstraints={{ left: -maxDrag, right: 0 }}
+                  dragElastic={0.08}
+                  onDragStart={() => {
+                    isDraggingRef.current = true;
+                  }}
+                  onDragEnd={() => {
+                    window.setTimeout(() => {
+                      isDraggingRef.current = false;
+                    }, 80);
+                  }}
+                  className={`flex w-max items-stretch gap-4 select-none ${
+                    maxDrag > 0
+                      ? "cursor-grab active:cursor-grabbing"
+                      : "mx-auto"
+                  }`}
                 >
-                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#dfe9e6]">
-                    <AppImage
-                      src={images[safeIndex].imageUrl}
-                      alt={t("photoAlt", { id: images[safeIndex].id })}
-                      fill
-                      sizes="(max-width: 640px) 90vw, 420px"
-                      priority
-                      className="object-cover"
-                    />
-                  </div>
-                </button>
-
-                {total > 1 && (
-                  <div className="mt-5 flex items-center justify-center gap-4">
+                  {images.map((image, idx) => (
                     <button
+                      key={image.id}
                       type="button"
-                      onClick={() => stepGallery(-1)}
-                      aria-label={t("previousPhotograph")}
-                      className="grid size-10 place-items-center rounded-full border border-[#075664] bg-transparent text-[#075664] transition-colors hover:bg-[#075664] hover:text-white cursor-pointer"
+                      onClick={() => {
+                        if (isDraggingRef.current) return;
+                        setModalIndex(idx);
+                      }}
+                      aria-label={t("viewFullImage")}
+                      className="w-[min(calc(100vw-40px),420px)] sm:w-[420px] shrink-0 border border-[#075664] bg-white p-3 pb-6 shadow-[0_10px_24px_rgba(7,86,100,0.1)] cursor-pointer"
                     >
-                      <ArrowLeft size={18} strokeWidth={1.8} />
+                      <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#dfe9e6]">
+                        <AppImage
+                          src={image.imageUrl}
+                          alt={t("photoAlt", { id: image.id })}
+                          fill
+                          sizes="(max-width: 640px) 90vw, 420px"
+                          priority={idx === 0}
+                          className="pointer-events-none object-cover"
+                        />
+                      </div>
                     </button>
-                    <button
-                      type="button"
-                      onClick={() => stepGallery(1)}
-                      aria-label={t("nextPhotograph")}
-                      className="grid size-10 place-items-center rounded-full border border-[#075664] bg-transparent text-[#075664] transition-colors hover:bg-[#075664] hover:text-white cursor-pointer"
-                    >
-                      <ArrowRight size={18} strokeWidth={1.8} />
-                    </button>
-                  </div>
-                )}
+                  ))}
+                </motion.div>
               </div>
             </div>
 

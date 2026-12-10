@@ -201,7 +201,7 @@ export function ContactInfo() {
                 </span>
 
                 <div className="min-w-0 flex-1">
-                  <span className="block text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#888888]">
+                  <span className="block text-[11px] font-extrabold uppercase tracking-[0.14em] text-[#087D89]">
                     {group.label}
                   </span>
 
@@ -214,7 +214,7 @@ export function ContactInfo() {
                           href={entry.href}
                           target={opensNewTab ? "_blank" : undefined}
                           rel={opensNewTab ? "noopener noreferrer" : undefined}
-                          className="break-words text-sm font-bold leading-snug text-[#075664] transition-colors hover:text-[#087D89] sm:text-[15px]"
+                          className="break-words text-sm font-semibold leading-snug text-[#075664] transition-colors hover:text-[#087D89] sm:text-[15px]"
                         >
                           {entry.value}
                         </a>

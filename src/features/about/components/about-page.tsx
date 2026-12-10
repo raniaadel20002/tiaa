@@ -72,17 +72,6 @@ export function AboutPage() {
           sizes="100vw"
           className="object-cover object-right"
         />
-
-        {/* Soft left wash for dark teal heading readability */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#F6F7F3] via-[#F6F7F3]/85 to-[#F6F7F3]/10"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#F6F7F3] to-transparent"
-        />
-
         <div className="relative z-10 mx-auto w-full max-w-[1392px] px-[18px] py-16 sm:px-[30px] sm:py-20 lg:px-12">
           <motion.div
             variants={heroContainerVariants}
@@ -95,7 +84,7 @@ export function AboutPage() {
               className="inline-flex items-center gap-3"
             >
               <span className="h-[2px] w-7 bg-[#F2B632]" aria-hidden="true" />
-              <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#075664] sm:text-sm">
+              <span className="text-xs font-bold uppercase  text-[#075664] sm:text-sm">
                 {t("hero.subtitle")}
               </span>
               <span className="h-[2px] w-7 bg-[#F2B632]" aria-hidden="true" />
@@ -222,15 +211,17 @@ export function AboutPage() {
           viewport={{ once: true, margin: "-60px" }}
           className="mt-10 grid grid-cols-1 items-center gap-6 lg:mt-14 lg:grid-cols-2 lg:gap-10"
         >
-          <div className="relative aspect-[1.15/1] w-full overflow-hidden rounded-tl-[220px] rounded-tr-[220px] rounded-bl-[220px] rounded-br-[24px] bg-[#dceceb] shadow-[0_14px_36px_rgba(7,86,100,0.08)]">
+
+          <div className="relative aspect-[1.15/1] w-full lg:max-w-[540px] overflow-hidden rounded-tl-[50%] rounded-tr-[50%] rounded-bl-[50%] rounded-br-[24px]">
             <Image
               src="/AboutUs/img-mission.png"
               alt={t("mission.imageAlt")}
               fill
-              sizes="(max-width: 1024px) 100vw, 620px"
+              sizes="(max-width: 1004px) 100vw, 620px"
               className="object-cover"
             />
           </div>
+
 
           <div className="rounded-[24px] bg-[#075664] p-7 text-white shadow-[0_14px_36px_rgba(7,86,100,0.16)] sm:p-10">
             <div className="flex items-center justify-between gap-4">
@@ -278,7 +269,7 @@ export function AboutPage() {
           viewport={{ once: true, margin: "-60px" }}
           className="mt-10 grid grid-cols-1 items-center gap-6 lg:mt-14 lg:grid-cols-2 lg:gap-10"
         >
-          <div className="order-2 rounded-[24px] border border-[#e6edea] bg-white p-7 shadow-[0_14px_36px_rgba(7,86,100,0.06)] sm:p-10 lg:order-1">
+          <div className="order-2 rounded-[24px] border border-[#e6edea] bg-white p-7 sm:p-10 lg:order-1">
             <div className="flex items-center justify-between gap-4">
               <h2 className="font-heading text-2xl font-extrabold tracking-tight text-[#075664] sm:text-3xl">
                 {t("vision.title")}
@@ -307,12 +298,12 @@ export function AboutPage() {
             </div>
           </div>
 
-          <div className="relative order-1 aspect-[1.15/1] w-full overflow-hidden rounded-tl-[220px] rounded-tr-[220px] rounded-br-[220px] rounded-bl-[24px] bg-[#dceceb] shadow-[0_14px_36px_rgba(7,86,100,0.08)] lg:order-2">
+          <div className="relative order-1 aspect-[1.12/1] w-full lg:ml-auto lg:max-w-[480px] overflow-hidden rounded-tl-[50%] rounded-tr-[50%] rounded-br-[50%] rounded-bl-[24px] bg-[#dceceb] lg:order-2">
             <Image
               src="/AboutUs/photo-1582967788606-a171c1080cb0 1.png"
               alt={t("vision.imageAlt")}
               fill
-              sizes="(max-width: 1024px) 100vw, 620px"
+              sizes="(max-width: 1024px) 100vw, 480px"
               className="object-cover"
             />
           </div>

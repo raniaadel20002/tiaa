@@ -35,12 +35,6 @@ export function BlogsHero() {
         sizes="100vw"
       />
 
-      {/* Subtle left readability fade */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#F6F7F3]/85 via-[#F6F7F3]/35 to-transparent sm:from-[#F6F7F3]/50 sm:via-transparent"
-      />
-
       <div className="relative z-10 mx-auto flex h-full w-full max-w-[1392px] flex-col justify-center px-5 sm:px-8 lg:px-12">
         <motion.div
           variants={containerVariants}

@@ -12,7 +12,7 @@ function BlogsSkeleton() {
       {Array.from({ length: 3 }).map((_, i) => (
         <div
           key={i}
-          className="h-[370px] sm:h-[395px] lg:h-[410px] animate-pulse rounded-[22px] bg-white/15"
+          className="h-[370px] sm:h-[395px] lg:h-[410px] animate-pulse rounded-[22px] bg-white"
         />
       ))}
     </div>
@@ -31,7 +31,7 @@ export function BlogsSection() {
   return (
     <section
       id="blog"
-      className="bg-[#075664] py-[56px] sm:py-[72px] lg:py-[96px]"
+      className="bg-[#087D89] py-[56px] sm:py-[72px] lg:py-[96px]"
     >
       <div className="mx-auto w-full max-w-[1392px] px-5 sm:px-8 lg:px-12">
         {/* Centered Header */}
@@ -40,7 +40,7 @@ export function BlogsSection() {
             {t("title")}
           </h2>
 
-          <p className="mx-auto mt-3 text-[15px] sm:text-[17px] leading-[1.5] text-white/90">
+          <p className="mx-auto mt-3 text-[15px] sm:text-[17px] leading-[1.5] text-white">
             {t("subtitle")}
           </p>
         </div>
@@ -51,10 +51,10 @@ export function BlogsSection() {
 
           {!isLoading && error && (
             <div
-              className="rounded-[22px] border border-white/20 bg-white/10 py-14 text-center"
+              className="rounded-[22px] border border-white bg-white py-14 text-center"
               role="alert"
             >
-              <p className="text-base text-white/90">{t("error")}</p>
+              <p className="text-base text-white">{t("error")}</p>
             </div>
           )}
 
@@ -85,7 +85,7 @@ export function BlogsSection() {
         <div className="mt-10 sm:mt-12 flex justify-center">
           <Link
             href="/blogs"
-            className="inline-flex items-center justify-center rounded-full border border-white/80 bg-[#063E42]/40 px-12 sm:px-14 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-white hover:text-[#075664]"
+            className="inline-flex items-center justify-center rounded-full border border-white px-12 sm:px-14 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-white hover:text-[#087D89]"
           >
             {t("viewMore")}
           </Link>

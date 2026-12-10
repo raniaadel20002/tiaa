@@ -22,7 +22,7 @@ export function TripHeader({
       <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar text-[13px] sm:text-[14px]">
         <Link
           href="/trips"
-          className="shrink-0 text-[#888888] transition-colors hover:text-[#075664]"
+          className="shrink-0 text-[#000000] transition-colors hover:text-[#075664]"
         >
           {t("tours")}
         </Link>
@@ -36,7 +36,7 @@ export function TripHeader({
 
         <Link
           href={`/trips?destination=${encodeURIComponent(destinationName.toLowerCase())}`}
-          className="shrink-0 whitespace-nowrap text-[#888888] transition-colors hover:text-[#075664]"
+          className="shrink-0 whitespace-nowrap text-[#000000] transition-colors hover:text-[#075664]"
         >
           {destinationName}
         </Link>

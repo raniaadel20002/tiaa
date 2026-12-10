@@ -59,15 +59,15 @@ export function TripTitle({
     trip.availableDays.length === 7
       ? quickT("daily")
       : trip.availableDays
-          .map((day) => {
-            const dayIndex = WEEKDAY_INDEX[day.trim().toLocaleLowerCase()];
-            return dayIndex === undefined
-              ? day
-              : new Intl.DateTimeFormat(locale, { weekday: "short" }).format(
-                  new Date(Date.UTC(2024, 0, 7 + dayIndex)),
-                );
-          })
-          .join(", ");
+        .map((day) => {
+          const dayIndex = WEEKDAY_INDEX[day.trim().toLocaleLowerCase()];
+          return dayIndex === undefined
+            ? day
+            : new Intl.DateTimeFormat(locale, { weekday: "short" }).format(
+              new Date(Date.UTC(2024, 0, 7 + dayIndex)),
+            );
+        })
+        .join(", ");
 
   return (
     <div className="flex flex-col">
@@ -104,9 +104,8 @@ export function TripTitle({
 
       {/* Quick Specs Boxes */}
       <div
-        className={`mt-6 grid grid-cols-2 gap-3.5 ${
-          trip.timeFrom ? "sm:grid-cols-4" : "sm:grid-cols-3"
-        }`}
+        className={`mt-6 grid grid-cols-2 gap-3.5 ${trip.timeFrom ? "sm:grid-cols-4" : "sm:grid-cols-3"
+          }`}
       >
         <div className="flex flex-col items-center justify-center rounded-[14px] bg-[#F6F7F3] px-3 py-4 text-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -116,7 +115,7 @@ export function TripTitle({
             aria-hidden="true"
             className="mb-2 size-4"
           />
-          <span className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[#888888]">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[#075664]">
             {quickT("duration")}
           </span>
           <span className="mt-1 text-[13px] sm:text-[14px] font-bold text-[#075664]">
@@ -136,7 +135,7 @@ export function TripTitle({
             aria-hidden="true"
             className="mb-2 size-4"
           />
-          <span className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[#888888]">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[#075664]">
             {quickT("availability")}
           </span>
           <span className="mt-1 text-[13px] sm:text-[14px] font-bold text-[#075664]">
@@ -152,7 +151,7 @@ export function TripTitle({
             aria-hidden="true"
             className="mb-2 size-4"
           />
-          <span className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[#888888]">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[#075664]">
             {quickT("tourType")}
           </span>
           <span className="mt-1 text-[13px] sm:text-[14px] font-bold text-[#075664]">
@@ -163,7 +162,7 @@ export function TripTitle({
         {trip.timeFrom && (
           <div className="flex flex-col items-center justify-center rounded-[14px] bg-[#F6F7F3] px-3 py-4 text-center">
             <Clock size={16} className="mb-2 text-[#087D89]" aria-hidden="true" />
-            <span className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[#888888]">
+            <span className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[#075664]">
               {quickT("departure")}
             </span>
             <span className="mt-1 text-[13px] sm:text-[14px] font-bold text-[#075664]">

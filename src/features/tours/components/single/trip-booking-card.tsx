@@ -47,10 +47,10 @@ export function TripBookingCard({ trip }: TripBookingCardProps) {
 
   const formattedSelectedDate = selectedDate
     ? selectedDate.toLocaleDateString(locale, {
-        day: "numeric",
-        month: "short",
-        year: "numeric",
-      })
+      day: "numeric",
+      month: "short",
+      year: "numeric",
+    })
     : modalT("selectDatePlaceholder");
 
   const handleProceedToCheckout = () => {
@@ -85,7 +85,7 @@ export function TripBookingCard({ trip }: TripBookingCardProps) {
 
       {/* Date Selector */}
       <div className="relative mt-4" ref={datePickerRef}>
-        <span className="block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#888888]">
+        <span className="block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#075664]">
           {t("selectYourDates")}
         </span>
 
@@ -95,11 +95,10 @@ export function TripBookingCard({ trip }: TripBookingCardProps) {
             setIsDateOpen((prev) => !prev);
             setDateError(false);
           }}
-          className={`mt-2 flex h-[44px] w-full items-center justify-between rounded-[12px] border bg-[#F6F7F3] px-3.5 text-[14px] font-medium transition-colors cursor-pointer ${
-            dateError
-              ? "border-rose-500 text-rose-600"
-              : "border-[#dfe9e6] text-[#075664] hover:border-[#087D89]"
-          }`}
+          className={`mt-2 flex h-[44px] w-full items-center justify-between rounded-[12px] border bg-[#F6F7F3] px-3.5 text-[14px] font-medium transition-colors cursor-pointer ${dateError
+            ? "border-rose-500 text-rose-600"
+            : "border-[#dfe9e6] text-[#075664] hover:border-[#087D89]"
+            }`}
         >
           <span className="truncate">{formattedSelectedDate}</span>
           <Calendar size={16} className="shrink-0 text-[#075664]" />
@@ -126,7 +125,7 @@ export function TripBookingCard({ trip }: TripBookingCardProps) {
       </div>
 
       {/* Travelers Steppers */}
-      <div className="mt-4 flex flex-col gap-3 border-t border-[#dfe9e6] pt-4">
+      <div className="mt-4 flex flex-col gap-3 border-b border-[#dfe9e6] pb-4">
         {/* Adults */}
         <div className="flex items-center justify-between gap-2">
           <div className="text-[14px]">
@@ -142,7 +141,7 @@ export function TripBookingCard({ trip }: TripBookingCardProps) {
               onClick={() => setAdultCount((c) => Math.max(1, c - 1))}
               aria-label={t("decreaseAdults")}
               disabled={adultCount <= 1}
-              className="grid size-7 place-items-center rounded-full border border-[#888888]/70 text-[#075664] transition-colors hover:border-[#075664] disabled:opacity-40 cursor-pointer"
+              className="grid size-7 place-items-center rounded-[10px] border border-[#075664] text-[#075664] transition-colors hover:border-[#075664] disabled:opacity-40 cursor-pointer"
             >
               <Minus size={13} strokeWidth={2.2} />
             </button>
@@ -177,7 +176,7 @@ export function TripBookingCard({ trip }: TripBookingCardProps) {
               onClick={() => setChildCount((c) => Math.max(0, c - 1))}
               aria-label={t("decreaseChildren")}
               disabled={childCount <= 0}
-              className="grid size-7 place-items-center rounded-full border border-[#888888]/70 text-[#075664] transition-colors hover:border-[#075664] disabled:opacity-40 cursor-pointer"
+              className="grid size-7 place-items-center rounded-[10px] border border-[#075664] text-[#075664] transition-colors hover:border-[#075664] disabled:opacity-40 cursor-pointer"
             >
               <Minus size={13} strokeWidth={2.2} />
             </button>

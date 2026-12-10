@@ -32,11 +32,11 @@ export function CategoryCard({
       </div>
 
       {/* Title & Action Link Below Image */}
-      <h3 className="font-heading mt-4 text-[18px] sm:text-[19px] lg:text-[20px] font-bold leading-[1.25] text-[#075664] line-clamp-1">
+      <h3 className="font-heading mt-4 text-[16px] sm:text-[19px] lg:text-[19px] font-semibold leading-[1.25] text-[#075664] line-clamp-1">
         {tripType.name.trim()}
       </h3>
 
-      <span className="mt-1.5 inline-flex items-center justify-center gap-1.5 text-[14px] font-medium text-[#087D89] transition-colors group-hover:text-[#075664]">
+      <span className="mt-1.5 inline-flex items-center justify-center gap-1.5 text-[14px] font-semibold text-[#087D89] transition-colors group-hover:text-[#075664]">
         <span>{subtitle}</span>
         <ArrowRight
           size={14}

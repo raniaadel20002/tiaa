@@ -375,6 +375,7 @@
                                            "fromPerPerson":  "Ab {price} / Person",
                                            "contactUs":  "Kontaktieren Sie uns",
                                            "selectDepartureDate":  "Abreisedatum auswählen",
+                                          "selectDatePlaceholder":  "Datum auswählen",
                                            "selectTravelers":  "Anzahl der Reisenden auswählen",
                                            "maxGuests":  "Maximal {count} Gäste",
                                            "adults":  "Erwachsene",
@@ -412,7 +413,7 @@
                      "single":  {
                                     "metadata":  {
                                                      "fallbackTitle":  "Ausflug in Hurghada",
-                                                     "fallbackDescription":  "Entdecken Sie Touren und Ausflüge ab Hurghada mit Zabargad.",
+                                                     "fallbackDescription":  "Entdecken Sie Touren und Ausflüge ab Hurghada mit Tiaa.",
                                                      "notFoundTitle":  "Tour nicht gefunden",
                                                      "notFoundDescription":  "Diese Tour konnte nicht gefunden werden."
                                                  },
@@ -621,13 +622,13 @@
                   },
     "AboutPage":  {
                       "metadata":  {
-                                       "title":  "Über Zabargad",
-                                       "description":  "Erfahre mehr über Zabargad und unsere Touren und Ausflüge ab Hurghada am Roten Meer und in Ägypten."
+                                       "title":  "Über Tiaa",
+                                       "description":  "Erfahre mehr über Tiaa und unsere Touren und Ausflüge ab Hurghada am Roten Meer und in Ägypten."
                                    },
                       "hero":  {
                                    "subtitle":  "Über uns",
                                    "title":  "Unvergessliche Reisen durch Ägypten gestalten",
-                                   "imageAlt":  "Über Zabargad",
+                                   "imageAlt":  "Über Tiaa",
                                    "description":  "Wir sind ein Team aus lokalen Reisebegeisterten, das Ägyptens Wunder in echte, unvergessliche Erlebnisse verwandelt."
                                },
                       "breadcrumb":  {
@@ -706,13 +707,13 @@
     "ContactPage":  {
                         "metadata":  {
                                          "title":  "Kontakt",
-                                         "description":  "Kontaktiere Zabargad, um eine Wüstensafari, einen Ausflug ans Rote Meer, eine Tauchtour oder einen Tagesausflug ab Hurghada zu planen."
+                                         "description":  "Kontaktiere Tiaa, um eine Wüstensafari, einen Ausflug ans Rote Meer, eine Tauchtour oder einen Tagesausflug ab Hurghada zu planen."
                                      },
                         "hero":  {
                                      "subtitle":  "Kontakt",
                                      "title":  "Wir helfen dir gerne beim Entdecken",
                                      "description":  "Von individuellen Reiserouten bis zu schnellen Fragen – schreib uns eine Nachricht und lass uns ins Gespräch kommen.",
-                                     "imageAlt":  "Zabargad kontaktieren"
+                                     "imageAlt":  "Tiaa kontaktieren"
                                  },
                         "breadcrumb":  {
                                            "home":  "Startseite",
@@ -762,7 +763,7 @@
                                     "title":  "Finde uns auf der Karte",
                                     "description":  "Besuche uns in Hurghada für persönliche Beratung, Buchungen oder weitere Hilfe.",
                                     "location":  "Hurghada, El Kawthar, Ägypten",
-                                    "photoAlt":  "Zabargad Büro in Hurghada"
+                                    "photoAlt":  "Tiaa Büro in Hurghada"
                                 },
                         "social":  {
                                        "title":  "Folge uns",

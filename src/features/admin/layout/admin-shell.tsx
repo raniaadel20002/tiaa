@@ -226,14 +226,14 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
         <header className="sticky top-0 z-30 flex h-16 items-center justify-between border-b border-black/5 bg-white px-4 sm:px-6 lg:hidden">
           <Link href="/" aria-label="Go to website" className="flex items-center gap-2.5">
             <Image
-              src="/logo-emblem.png"
-              alt="Zabargad Tours"
+              src="/logo.png"
+              alt="Tiaa Tours"
               width={38}
               height={38}
               unoptimized
               className="size-[38px] object-contain"
             />
-            <span className="font-heading text-base font-extrabold tracking-tight text-[#123739]">Zabargad</span>
+            <span className="font-heading text-base font-extrabold tracking-tight text-[#123739]">Tiaa</span>
           </Link>
           <button
             aria-label={isMobileOpen ? "Close admin menu" : "Open admin menu"}
@@ -286,14 +286,14 @@ function AdminSidebar({
       <div>
         <Link href="/" aria-label="Go to website" className="flex items-center gap-2.5">
           <Image
-            src="/logo-emblem.png"
-            alt="Zabargad Tours"
+            src="/logo.png"
+            alt="Tiaa Tours"
             width={44}
             height={44}
             unoptimized
             className="size-[44px] object-contain"
           />
-          <span className="font-heading text-lg font-extrabold tracking-tight text-[#123739]">Zabargad</span>
+          <span className="font-heading text-lg font-extrabold tracking-tight text-[#123739]">Tiaa</span>
         </Link>
         <p className="mt-6 text-xs font-bold uppercase tracking-[0.16em] text-[var(--color-ocean)]">Admin panel</p>
         <p className="mt-2 text-sm text-[var(--color-deep-ocean)]">
@@ -308,11 +308,10 @@ function AdminSidebar({
 
           return (
             <Link
-              className={`flex h-11 items-center gap-3 rounded-lg px-3 text-sm font-semibold transition ${
-                isActive
+              className={`flex h-11 items-center gap-3 rounded-lg px-3 text-sm font-semibold transition ${isActive
                   ? "bg-[var(--color-ocean)] text-white shadow-sm shadow-orange-500/20"
                   : "text-[var(--color-muted)] hover:bg-orange-50/60 hover:text-[var(--color-ocean)]"
-              }`}
+                }`}
               href={item.href}
               key={item.href}
               onClick={onNavigate}

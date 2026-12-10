@@ -168,7 +168,7 @@ export function TripDetailsPage({ slug, initialTrip }: TripDetailsPageProps) {
 
                 <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
                   <div className="flex flex-col items-center justify-center rounded-[16px] bg-[#F6F7F3] px-4 py-5 text-center">
-                    <span className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[#888888]">
+                    <span className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[#075664]">
                       {singleT("pricing.adult")}
                     </span>
                     <strong className="font-heading mt-1.5 text-[24px] font-bold text-[#075664]">
@@ -176,13 +176,13 @@ export function TripDetailsPage({ slug, initialTrip }: TripDetailsPageProps) {
                         ? singleT("bookingCard.contactUs")
                         : formatPrice(trip.adultPrice, trip.currencyName)}
                     </strong>
-                    <span className="mt-1 text-[12px] text-[#888888]">
+                    <span className="mt-1 text-[12px] text-[#075664]">
                       {singleT("pricing.adultAge")}
                     </span>
                   </div>
 
                   <div className="flex flex-col items-center justify-center rounded-[16px] bg-[#F6F7F3] px-4 py-5 text-center">
-                    <span className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[#888888]">
+                    <span className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[#075664]">
                       {singleT("pricing.child")}
                     </span>
                     <strong className="font-heading mt-1.5 text-[24px] font-bold text-[#075664]">
@@ -190,19 +190,19 @@ export function TripDetailsPage({ slug, initialTrip }: TripDetailsPageProps) {
                         ? singleT("pricing.free")
                         : formatPrice(trip.childPrice, trip.currencyName)}
                     </strong>
-                    <span className="mt-1 text-[12px] text-[#888888]">
+                    <span className="mt-1 text-[12px] text-[#075664]">
                       {singleT("pricing.childAge")}
                     </span>
                   </div>
 
                   <div className="flex flex-col items-center justify-center rounded-[16px] bg-[#F6F7F3] px-4 py-5 text-center">
-                    <span className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[#888888]">
+                    <span className="text-[11px] font-semibold uppercase tracking-[0.06em] text-[#075664]">
                       {singleT("pricing.infant")}
                     </span>
                     <strong className="font-heading mt-1.5 text-[24px] font-bold text-[#075664]">
                       {singleT("pricing.free")}
                     </strong>
-                    <span className="mt-1 text-[12px] text-[#888888]">
+                    <span className="mt-1 text-[12px] text-[#075664]">
                       {singleT("pricing.infantAge")}
                     </span>
                   </div>

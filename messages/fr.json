@@ -375,6 +375,7 @@
                                            "fromPerPerson":  "À partir de {price} / personne",
                                            "contactUs":  "Nous contacter",
                                            "selectDepartureDate":  "Choisissez une date de départ",
+                                          "selectDatePlaceholder":  "Sélectionner une date",
                                            "selectTravelers":  "Choisissez le nombre de voyageurs",
                                            "maxGuests":  "Maximum : {count} voyageurs",
                                            "adults":  "Adultes",
@@ -412,7 +413,7 @@
                      "single":  {
                                     "metadata":  {
                                                      "fallbackTitle":  "Excursion à Hurghada",
-                                                     "fallbackDescription":  "Découvrez les excursions au départ d’Hurghada avec Zabargad.",
+                                                     "fallbackDescription":  "Découvrez les excursions au départ d’Hurghada avec Tiaa.",
                                                      "notFoundTitle":  "Excursion introuvable",
                                                      "notFoundDescription":  "Cette excursion est introuvable."
                                                  },
@@ -621,13 +622,13 @@
                   },
     "AboutPage":  {
                       "metadata":  {
-                                       "title":  "À propos de Zabargad",
-                                       "description":  "Découvrez Zabargad et nos excursions au départ d’Hurghada, en mer Rouge et à travers l’Égypte."
+                                       "title":  "À propos de Tiaa",
+                                       "description":  "Découvrez Tiaa et nos excursions au départ d’Hurghada, en mer Rouge et à travers l’Égypte."
                                    },
                       "hero":  {
                                    "subtitle":  "À propos",
                                    "title":  "Créer des voyages authentiques en Égypte",
-                                   "imageAlt":  "À propos de Zabargad",
+                                   "imageAlt":  "À propos de Tiaa",
                                    "description":  "Nous sommes une équipe de passionnés locaux dédiée à transformer les merveilles de l’Égypte en souvenirs inoubliables."
                                },
                       "breadcrumb":  {
@@ -706,13 +707,13 @@
     "ContactPage":  {
                         "metadata":  {
                                          "title":  "Contactez-nous",
-                                         "description":  "Contactez Zabargad pour organiser un safari dans le désert, une excursion en mer Rouge, une sortie plongée ou une excursion à la journée au départ d’Hurghada."
+                                         "description":  "Contactez Tiaa pour organiser un safari dans le désert, une excursion en mer Rouge, une sortie plongée ou une excursion à la journée au départ d’Hurghada."
                                      },
                         "hero":  {
                                      "subtitle":  "Contactez-nous",
                                      "title":  "Nous sommes là pour vous aider à explorer",
                                      "description":  "Des itinéraires sur mesure aux demandes rapides, envoyez-nous un message et commençons la conversation.",
-                                     "imageAlt":  "Contacter Zabargad"
+                                     "imageAlt":  "Contacter Tiaa"
                                  },
                         "breadcrumb":  {
                                            "home":  "Accueil",
@@ -762,7 +763,7 @@
                                     "title":  "Trouvez-nous sur la carte",
                                     "description":  "Rendez-nous visite à Hurghada pour un accueil personnalisé, une réservation ou toute assistance.",
                                     "location":  "Hurghada, El Kawthar, Égypte",
-                                    "photoAlt":  "Agence Zabargad à Hurghada"
+                                    "photoAlt":  "Agence Tiaa à Hurghada"
                                 },
                         "social":  {
                                        "title":  "Suivez-nous",

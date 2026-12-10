@@ -76,7 +76,7 @@ export function Footer() {
                 width={160}
                 height={64}
                 unoptimized
-                className="h-[54px] sm:h-[62px] w-auto object-contain"
+                className="h-[75px] sm:h-[92px] w-auto object-contain"
               />
             </Link>
 

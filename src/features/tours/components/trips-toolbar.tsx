@@ -100,10 +100,10 @@ export function TripsToolbar({
 
   const hasActiveFilters = Boolean(
     filters.destinationId ||
-      filters.minPrice !== undefined ||
-      filters.maxPrice !== undefined ||
-      filters.typeId ||
-      searchItem,
+    filters.minPrice !== undefined ||
+    filters.maxPrice !== undefined ||
+    filters.typeId ||
+    searchItem,
   );
 
   return (
@@ -113,7 +113,7 @@ export function TripsToolbar({
         <div className="flex flex-col gap-2">
           <label
             htmlFor="trips-filter-type"
-            className="flex items-center gap-1.5 text-[13px] font-semibold text-[#075664]"
+            className="flex items-center gap-1.5 text-[13px] font-bold text-[#075664]"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -135,7 +135,7 @@ export function TripsToolbar({
                   typeId: e.target.value ? Number(e.target.value) : undefined,
                 }))
               }
-              className="h-[44px] w-full appearance-none rounded-full border border-[#888888]/60 bg-white pl-4 pr-10 text-[14px] text-[#075664] outline-none transition-colors focus:border-[#075664] cursor-pointer"
+              className="h-[44px] w-full appearance-none rounded-[12px] border border-[#8ED5D6] bg-white pl-4 pr-10 text-[14px] text-[#000000] outline-none transition-colors focus:border-[#075664] cursor-pointer"
             >
               <option value="">{sidebarT("allTrips")}</option>
               {tripTypes?.map((type) => (
@@ -155,7 +155,7 @@ export function TripsToolbar({
         <div className="flex flex-col gap-2">
           <label
             htmlFor="trips-filter-destination"
-            className="flex items-center gap-1.5 text-[13px] font-semibold text-[#075664]"
+            className="flex items-center gap-1.5 text-[13px] font-bold text-[#075664]"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -179,7 +179,7 @@ export function TripsToolbar({
                     : undefined,
                 }))
               }
-              className="h-[44px] w-full appearance-none rounded-full border border-[#888888]/60 bg-white pl-4 pr-10 text-[14px] text-[#075664] outline-none transition-colors focus:border-[#075664] cursor-pointer"
+              className="h-[44px] w-full appearance-none rounded-[12px] border border-[#8ED5D6] bg-white pl-4 pr-10 text-[14px] text-[#000000] outline-none transition-colors focus:border-[#075664] cursor-pointer"
             >
               <option value="">{sidebarT("anyDestination")}</option>
               {destinations?.map((dest) => (
@@ -197,7 +197,7 @@ export function TripsToolbar({
 
         {/* 3. Price Range (Popover Dropdown) */}
         <div className="relative flex flex-col gap-2" ref={budgetRef}>
-          <span className="flex items-center gap-1.5 text-[13px] font-semibold text-[#075664]">
+          <span className="flex items-center gap-1.5 text-[13px] font-bold text-[#075664]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/Trips/svg%20(2).svg"
@@ -212,9 +212,8 @@ export function TripsToolbar({
             type="button"
             aria-expanded={isBudgetOpen}
             onClick={openBudgetPopover}
-            className={`flex h-[44px] w-full items-center justify-between rounded-full border bg-white px-4 text-[14px] text-[#075664] outline-none transition-colors cursor-pointer ${
-              isBudgetOpen ? "border-[#075664]" : "border-[#888888]/60"
-            }`}
+            className={`flex h-[44px] w-full items-center justify-between rounded-[12px] border bg-white px-4 text-[14px] text-[#000000] outline-none transition-colors cursor-pointer ${isBudgetOpen ? "border-[#075664]" : "border-[#8ED5D6]"
+              }`}
           >
             <span className="truncate">{budgetLabel}</span>
             {isBudgetOpen ? (
@@ -295,7 +294,7 @@ export function TripsToolbar({
         <div className="flex flex-col gap-2">
           <label
             htmlFor="trips-filter-search"
-            className="flex items-center gap-1.5 text-[13px] font-semibold text-[#075664]"
+            className="flex items-center gap-1.5 text-[13px] font-bold text-[#075664]"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -314,14 +313,14 @@ export function TripsToolbar({
               placeholder={toolbarT("searchPlaceholder")}
               value={searchItem}
               onChange={(e) => setSearchItem(e.target.value)}
-              className="h-[44px] w-full rounded-full border border-[#888888]/60 bg-white pl-4 pr-9 text-[14px] text-[#075664] outline-none transition-colors placeholder:text-[#888888] focus:border-[#075664]"
+              className="h-[44px] w-full rounded-[12px] border border-[#8ED5D6] bg-white pl-4 pr-9 text-[14px] text-[#000000] outline-none transition-colors placeholder:text-[#000000] focus:border-[#075664]"
             />
             {searchItem && (
               <button
                 type="button"
                 onClick={() => setSearchItem("")}
                 aria-label={toolbarT("clearSearch")}
-                className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full p-0.5 text-[#888888] hover:text-[#075664] cursor-pointer"
+                className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full p-0.5 text-[#000000] hover:text-[#075664] cursor-pointer"
               >
                 <X size={14} />
               </button>
@@ -336,7 +335,7 @@ export function TripsToolbar({
           type="button"
           onClick={onClearFilters}
           disabled={!hasActiveFilters}
-          className="text-[13px] font-semibold text-[#075664] transition-colors hover:text-[#087D89] disabled:opacity-40 disabled:pointer-events-none cursor-pointer"
+          className="text-[13px] font-bold text-[#087D89] transition-colors hover:text-[#087D89] disabled:opacity-40 disabled:pointer-events-none cursor-pointer"
         >
           {sidebarT("clearAll")}
         </button>
