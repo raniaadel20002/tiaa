@@ -3,6 +3,9 @@ import { cache } from "react";
 import siteSettingsCatalog from "@/site-settings.keys.json";
 import { getApiUrl } from "@/src/shared/config/api";
 
+const PAGE_SIZE = 100;
+const MAX_PAGES = 20;
+
 export type PublicSiteSettingsResult =
   | { status: "available"; settings: Readonly<Record<string, string>> }
   | { status: "unavailable"; settings: null; error: string };
@@ -45,25 +48,50 @@ async function fetchSettingsEndpoint(path: string) {
 async function requestPublicSiteSettings() {
   let { response, body } = await fetchSettingsEndpoint("/api/Settings/GetPublic");
 
-  // Fallback to GetAll when GetPublic is not yet deployed (404)
+  const entries: unknown[] = [];
+
   if (response.status === 404) {
-    ({ response, body } = await fetchSettingsEndpoint(
-      "/api/Settings/GetAll?PageNumber=1&PageSize=100",
-    ));
-  }
+    for (let pageNumber = 1; pageNumber <= MAX_PAGES; pageNumber += 1) {
+      ({ response, body } = await fetchSettingsEndpoint(
+        `/api/Settings/GetAll?PageNumber=${pageNumber}&PageSize=${PAGE_SIZE}`,
+      ));
 
-  if (!response.ok) {
-    throw new Error(
-      getErrorMessage(body, "Unable to load public site settings."),
-    );
-  }
+      if (!response.ok) {
+        throw new Error(
+          getErrorMessage(body, "Unable to load public site settings."),
+        );
+      }
 
-  if (
-    !isRecord(body) ||
-    body.success !== true ||
-    !Array.isArray(body.data)
-  ) {
-    throw new Error("Public settings response has an invalid shape.");
+      if (
+        !isRecord(body) ||
+        body.success !== true ||
+        !Array.isArray(body.data)
+      ) {
+        throw new Error("Public settings response has an invalid shape.");
+      }
+
+      entries.push(...body.data);
+
+      if (body.data.length < PAGE_SIZE) {
+        break;
+      }
+    }
+  } else {
+    if (!response.ok) {
+      throw new Error(
+        getErrorMessage(body, "Unable to load public site settings."),
+      );
+    }
+
+    if (
+      !isRecord(body) ||
+      body.success !== true ||
+      !Array.isArray(body.data)
+    ) {
+      throw new Error("Public settings response has an invalid shape.");
+    }
+
+    entries.push(...body.data);
   }
 
   const allowedKeys = new Set(
@@ -71,7 +99,7 @@ async function requestPublicSiteSettings() {
   );
   const settings: Record<string, string> = {};
 
-  for (const setting of body.data) {
+  for (const setting of entries) {
     if (
       !isRecord(setting) ||
       typeof setting.key !== "string" ||

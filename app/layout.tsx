@@ -8,33 +8,45 @@ import { SITE } from "@/src/shared/config/site-config";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Hurghada Tours & Red Sea Excursions",
-    template: "%s",
+    default: `${SITE.name} | Hurghada Tours, Desert Safaris & Red Sea Excursions`,
+    template: `%s | ${SITE.name}`,
   },
   description:
-    "Book desert safaris, Red Sea island trips, snorkeling, diving, and excursions from Hurghada with a local Egypt tour operator.",
+    "Discover Hurghada and the Red Sea with Tiaa Egypt. Book desert safaris, island boat trips, snorkeling, diving, and guided day tours across Egypt.",
   keywords: [
+    "Tiaa Egypt",
     "Hurghada tours",
     "Hurghada excursions",
     "desert safari Hurghada",
     "Red Sea boat trips",
-    "Orange Bay tours",
-    "Egypt day trips",
+    "snorkeling Hurghada",
+    "scuba diving Red Sea",
+    "Luxor day trips from Hurghada",
+    "Egypt tours",
   ],
   openGraph: {
     type: "website",
     url: SITE.url,
+    siteName: SITE.name,
     locale: "en_US",
+    title: `${SITE.name} | Hurghada Tours, Desert Safaris & Red Sea Excursions`,
+    description:
+      "Discover Hurghada and the Red Sea with Tiaa Egypt. Book desert safaris, island boat trips, snorkeling, diving, and guided day tours across Egypt.",
     images: [
       {
-        url: "/Hero/orangebay.webp",
-        alt: "Red Sea island excursion from Hurghada",
+        url: "/Home/hero/Hero.png",
+        width: 1200,
+        height: 630,
+        alt: "Tiaa Egypt — Hurghada Tours & Red Sea Excursions",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/Hero/orangebay.webp"],
+    title: `${SITE.name} | Hurghada Tours, Desert Safaris & Red Sea Excursions`,
+    description:
+      "Discover Hurghada and the Red Sea with Tiaa Egypt. Book desert safaris, island boat trips, snorkeling, diving, and guided day tours across Egypt.",
+    images: ["/Home/hero/Hero.png"],
   },
   robots: {
     index: true,
@@ -53,7 +65,7 @@ export const metadata: Metadata = {
       { url: "/icon.png", sizes: "512x512", type: "image/png" },
     ],
     apple: [
-      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+      { url: "/apple-icon.png", sizes: "180x180", type: "image/png" },
     ],
   },
 };

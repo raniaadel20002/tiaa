@@ -18,7 +18,7 @@ import { useDestinationsQuery } from "@/src/features/categories/api/get-destinat
 import { useSiteSetting } from "@/src/shared/components/site-settings-provider";
 import { Link, usePathname } from "@/src/i18n/navigation";
 
-const emptySubscribe = () => () => {};
+const emptySubscribe = () => () => { };
 // Resilient default destinations in case API is offline or loading
 const DEFAULT_DESTINATIONS = [
   { id: 2, name: "Hurghada" },
@@ -150,7 +150,7 @@ export function Header() {
           aria-label={brandName ?? headerT("logoHome")}
         >
           <Image
-            src="/Home/hero/logo.png"
+            src="/logo.svg"
             alt={brandName ?? "Tiaa Egypt"}
             width={140}
             height={56}
@@ -180,19 +180,17 @@ export function Header() {
                         prev === item.menuType ? null : (item.menuType ?? null),
                       )
                     }
-                    className={`group relative flex cursor-pointer items-center gap-1 whitespace-nowrap py-2 text-[14px] transition-colors xl:text-[15px] ${
-                      isActive || isMenuOpen
-                        ? "font-bold text-[#F2B632]"
-                        : "font-medium text-[#075664] hover:text-[#087D89]"
-                    }`}
+                    className={`group relative flex cursor-pointer items-center gap-1 whitespace-nowrap py-2 text-[14px] transition-colors xl:text-[15px] ${isActive || isMenuOpen
+                      ? "font-bold text-[#F2B632]"
+                      : "font-medium text-[#075664] hover:text-[#087D89]"
+                      }`}
                   >
                     <span>{navT(item.labelKey)}</span>
                     <ChevronDown
                       size={14}
                       strokeWidth={2.2}
-                      className={`transition-transform duration-200 ${
-                        isMenuOpen ? "rotate-180" : ""
-                      }`}
+                      className={`transition-transform duration-200 ${isMenuOpen ? "rotate-180" : ""
+                        }`}
                     />
                     {isActive && (
                       <span
@@ -212,15 +210,6 @@ export function Header() {
                         transition={{ duration: 0.16, ease: "easeOut" }}
                         className="absolute left-0 top-full z-50 mt-2 w-64 overflow-hidden rounded-2xl border border-[#dfe9e6] bg-white p-2 shadow-[0_12px_36px_rgba(6,62,66,0.12)]"
                       >
-                        <Link
-                          href="/experiences"
-                          className="flex items-center justify-between rounded-xl bg-[#f0f6f3] px-3.5 py-2.5 text-sm font-bold text-[#075664] transition-colors hover:bg-[#e1eeea]"
-                          onClick={() => setActiveDropdown(null)}
-                        >
-                          <span>{navT("allDestinations")}</span>
-                          <span className="text-base leading-none">&rarr;</span>
-                        </Link>
-                        <div className="my-1.5 h-px bg-[#edf1ef]" />
                         <div className="flex flex-col gap-0.5" role="menu">
                           {displayDestinations.map((dest) => (
                             <Link
@@ -250,11 +239,10 @@ export function Header() {
               <Link
                 key={item.label}
                 href={item.href}
-                className={`relative flex items-center whitespace-nowrap py-2 text-[14px] transition-colors xl:text-[15px] ${
-                  isActive
-                    ? "font-bold text-[#F2B632]"
-                    : "font-medium text-[#075664] hover:text-[#087D89]"
-                }`}
+                className={`relative flex items-center whitespace-nowrap py-2 text-[14px] transition-colors xl:text-[15px] ${isActive
+                  ? "font-bold text-[#F2B632]"
+                  : "font-medium text-[#075664] hover:text-[#087D89]"
+                  }`}
               >
                 <span>{navT(item.labelKey)}</span>
                 {isActive && (
@@ -333,19 +321,17 @@ export function Header() {
                           setMobileDestinationsOpen((prev) => !prev)
                         }
                         aria-expanded={mobileDestinationsOpen}
-                        className={`flex min-h-[44px] w-full items-center justify-between rounded-xl px-3.5 py-2.5 text-left text-[15px] transition-colors ${
-                          isActive || mobileDestinationsOpen
-                            ? "bg-[#f0f6f3] font-bold text-[#075664]"
-                            : "font-medium text-[#075664] hover:bg-[#f6f7f3]"
-                        }`}
+                        className={`flex min-h-[44px] w-full items-center justify-between rounded-xl px-3.5 py-2.5 text-left text-[15px] transition-colors ${isActive || mobileDestinationsOpen
+                          ? "bg-[#f0f6f3] font-bold text-[#075664]"
+                          : "font-medium text-[#075664] hover:bg-[#f6f7f3]"
+                          }`}
                       >
                         <span>{navT(item.labelKey)}</span>
                         <ChevronDown
                           size={16}
                           strokeWidth={2.2}
-                          className={`transition-transform duration-200 ${
-                            mobileDestinationsOpen ? "rotate-180" : ""
-                          }`}
+                          className={`transition-transform duration-200 ${mobileDestinationsOpen ? "rotate-180" : ""
+                            }`}
                         />
                       </button>
 
@@ -359,14 +345,6 @@ export function Header() {
                             className="overflow-hidden pl-3 pt-1"
                           >
                             <div className="flex flex-col gap-1 border-l-2 border-[#8ED5D6] pl-3">
-                              <Link
-                                href="/experiences"
-                                onClick={closeMobileMenu}
-                                className="flex min-h-[40px] items-center justify-between rounded-xl bg-[#f0f6f3] px-3 py-2 text-sm font-bold text-[#075664]"
-                              >
-                                <span>{navT("allDestinations")}</span>
-                                <span aria-hidden="true">&rarr;</span>
-                              </Link>
                               {displayDestinations.map((dest) => (
                                 <Link
                                   key={dest.id}
@@ -394,11 +372,10 @@ export function Header() {
                     key={item.label}
                     href={item.href}
                     onClick={closeMobileMenu}
-                    className={`flex min-h-[44px] items-center justify-between rounded-xl px-3.5 py-2.5 text-[15px] transition-colors ${
-                      isActive
-                        ? "bg-[#F2B632]/15 font-bold text-[#075664]"
-                        : "font-medium text-[#075664] hover:bg-[#f6f7f3]"
-                    }`}
+                    className={`flex min-h-[44px] items-center justify-between rounded-xl px-3.5 py-2.5 text-[15px] transition-colors ${isActive
+                      ? "bg-[#F2B632]/15 font-bold text-[#075664]"
+                      : "font-medium text-[#075664] hover:bg-[#f6f7f3]"
+                      }`}
                   >
                     <span>{navT(item.labelKey)}</span>
                     {isActive && (

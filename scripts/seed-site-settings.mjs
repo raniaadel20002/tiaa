@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 
-const API_BASE_URL = "https://zabargeee.runasp.net/";
+const API_BASE_URL = "https://tia.runasp.net/";
 const PAGE_SIZE = 100;
 const MAX_PAGES = 100;
 const CATALOG_PATH = fileURLToPath(

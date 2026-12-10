@@ -4,18 +4,13 @@ import {
   getSiteSocialLinks,
   type SiteSettings,
 } from "@/src/shared/config/site-settings";
-import { loadPublicSiteSettings } from "@/src/shared/api/get-public-site-settings";
 
 export function LocalBusinessJsonLd({
   settings,
 }: {
   settings: SiteSettings | null;
 }) {
-  const name = getSiteSetting(settings, "site.brand.name");
-
-  if (!name) {
-    return null;
-  }
+  const name = SITE.name;
 
   const tagline = getSiteSetting(settings, "site.brand.tagline");
   const streetAddress = getSiteSetting(
@@ -57,9 +52,9 @@ export function LocalBusinessJsonLd({
     name,
     ...(tagline ? { alternateName: `${name} - ${tagline}` } : {}),
     description:
-      "Tours and excursions from Hurghada, including desert safaris, Red Sea island trips, diving, and cultural tours.",
+      "Tiaa Egypt — curated Hurghada tours, desert safaris, Red Sea island trips, snorkeling, diving, and cultural excursions across Egypt.",
     url: SITE.url,
-    image: new URL("/Hero/orangebay.webp", SITE.url).toString(),
+    image: new URL("/Home/hero/Hero.png", SITE.url).toString(),
     ...(socialLinks.length > 0 ? { sameAs: socialLinks } : {}),
     ...(telephone ? { telephone } : {}),
     ...(email ? { email } : {}),
@@ -102,7 +97,7 @@ export function LocalBusinessJsonLd({
   );
 }
 
-export async function TouristTripJsonLd({
+export function TouristTripJsonLd({
   name,
   description,
   price,
@@ -117,11 +112,6 @@ export async function TouristTripJsonLd({
   imageUrl?: string;
   url: string;
 }) {
-  const result = await loadPublicSiteSettings();
-  const providerName =
-    result.status === "available"
-      ? getSiteSetting(result.settings, "site.brand.name")
-      : null;
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "TouristTrip",
@@ -131,7 +121,7 @@ export async function TouristTripJsonLd({
     image: imageUrl,
     provider: {
       "@type": "TravelAgency",
-      ...(providerName ? { name: providerName } : {}),
+      name: SITE.name,
       url: SITE.url,
     },
     offers: price
@@ -143,6 +133,44 @@ export async function TouristTripJsonLd({
           url,
         }
       : undefined,
+  };
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+      }}
+    />
+  );
+}
+
+export function BlogPostingJsonLd({
+  headline,
+  description,
+  imageUrl,
+  url,
+  datePublished,
+}: {
+  headline: string;
+  description: string;
+  imageUrl?: string;
+  url: string;
+  datePublished?: string;
+}) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline,
+    description: description.replace(/<[^>]+>/g, "").slice(0, 250),
+    url,
+    ...(imageUrl ? { image: imageUrl } : {}),
+    ...(datePublished ? { datePublished } : {}),
+    publisher: {
+      "@type": "Organization",
+      name: SITE.name,
+      url: SITE.url,
+    },
   };
 
   return (

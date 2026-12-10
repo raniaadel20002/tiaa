@@ -1,12 +1,23 @@
+import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 import { FaqPage } from "@/src/features/faq/components/faq-page";
 import { createPageMetadata } from "@/src/shared/seo/metadata";
 
-export const metadata = createPageMetadata({
-  title: "Frequently Asked Questions",
-  description:
-    "Find answers about booking tours, payments, cancellations, pickups, and trips from Hurghada.",
-  path: "/faq",
-});
+interface PageProps {
+  params: Promise<{ locale: string }>;
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "FAQ" });
+
+  return createPageMetadata({
+    title: t("title"),
+    description: t("subtitle"),
+    path: "/faq",
+    locale,
+  });
+}
 
 export default function Page() {
   return <FaqPage />;

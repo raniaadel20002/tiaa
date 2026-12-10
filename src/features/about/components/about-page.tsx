@@ -63,28 +63,36 @@ export function AboutPage() {
   return (
     <div className="min-h-screen bg-[#F6F7F3] text-[#075664]">
       {/* ─── 1. Hero Section ─── */}
-      <section className="relative flex min-h-[340px] w-full items-center overflow-hidden bg-[#F6F7F3] sm:min-h-[400px] lg:min-h-[440px]">
+      <section className="relative flex min-h-[460px] w-full items-start overflow-hidden bg-[#F6F7F3] sm:min-h-[540px] lg:min-h-[440px] xl:min-h-[460px] lg:items-center">
+        <Image
+          src="/AboutUs/responsive.png"
+          alt={t("hero.imageAlt")}
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-bottom lg:hidden"
+        />
         <Image
           src="/AboutUs/hero.png"
           alt={t("hero.imageAlt")}
           fill
           priority
           sizes="100vw"
-          className="object-cover object-right"
+          className="hidden object-cover object-[center_85%] lg:block"
         />
-        <div className="relative z-10 mx-auto w-full max-w-[1392px] px-[18px] py-16 sm:px-[30px] sm:py-20 lg:px-12">
+        <div className="relative z-10 mx-auto w-full max-w-[1392px] px-[18px] pt-12 pb-52 sm:px-[30px] sm:pt-14 sm:pb-64 lg:px-12 lg:py-20">
           <motion.div
             variants={heroContainerVariants}
             initial={shouldReduceMotion ? false : "hidden"}
             animate="show"
-            className="max-w-2xl"
+            className="mx-auto max-w-2xl text-center lg:mx-0 lg:text-left"
           >
             <motion.div
               variants={heroItemVariants}
-              className="inline-flex items-center gap-3"
+              className="inline-flex items-center justify-center gap-3 lg:justify-start"
             >
               <span className="h-[2px] w-7 bg-[#F2B632]" aria-hidden="true" />
-              <span className="text-xs font-bold uppercase  text-[#075664] sm:text-sm">
+              <span className="text-xs font-bold uppercase text-[#075664] sm:text-sm">
                 {t("hero.subtitle")}
               </span>
               <span className="h-[2px] w-7 bg-[#F2B632]" aria-hidden="true" />
@@ -99,7 +107,7 @@ export function AboutPage() {
 
             <motion.p
               variants={heroItemVariants}
-              className="mt-4 max-w-xl text-sm font-medium leading-relaxed text-[#075664]/85 sm:text-base lg:text-[17px]"
+              className="mx-auto mt-4 max-w-xl text-sm font-medium leading-relaxed text-[#075664]/85 sm:text-base lg:mx-0 lg:text-[17px]"
             >
               {t("hero.description")}
             </motion.p>

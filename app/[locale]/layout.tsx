@@ -8,7 +8,7 @@ import { routing } from "@/src/i18n/routing";
 import { LocalBusinessJsonLd } from "@/src/components/json-ld";
 import { SiteSettingsProvider } from "@/src/shared/components/site-settings-provider";
 import { loadPublicSiteSettings } from "@/src/shared/api/get-public-site-settings";
-import { getSiteSetting } from "@/src/shared/config/site-settings";
+import { SITE } from "@/src/shared/config/site-config";
 
 export const dynamic = "force-dynamic";
 
@@ -17,25 +17,15 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata(): Promise<Metadata> {
-  const result = await loadPublicSiteSettings();
-  const brandName =
-    result.status === "available"
-      ? getSiteSetting(result.settings, "site.brand.name")
-      : null;
-
   return {
     title: {
-      default: brandName ?? "Hurghada Tours & Red Sea Excursions",
-      template: brandName ? `%s | ${brandName}` : "%s",
+      default: `${SITE.name} | Hurghada Tours & Red Sea Excursions`,
+      template: `%s | ${SITE.name}`,
     },
-    ...(brandName
-      ? {
-          authors: [{ name: brandName }],
-          creator: brandName,
-          publisher: brandName,
-          openGraph: { siteName: brandName },
-        }
-      : {}),
+    authors: [{ name: SITE.name }],
+    creator: SITE.name,
+    publisher: SITE.name,
+    openGraph: { siteName: SITE.name },
   };
 }
 

@@ -51,10 +51,10 @@ export function BlogsSection() {
 
           {!isLoading && error && (
             <div
-              className="rounded-[22px] border border-white bg-white py-14 text-center"
+              className="rounded-[22px] border border-white/20 bg-white/10 py-14 text-center"
               role="alert"
             >
-              <p className="text-base text-white">{t("error")}</p>
+              <p className="text-base text-white/90">{t("error")}</p>
             </div>
           )}
 

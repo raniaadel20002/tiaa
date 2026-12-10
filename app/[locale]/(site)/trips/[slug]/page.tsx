@@ -8,8 +8,7 @@ import { normalizeTrip } from "@/src/features/tours/utils/normalize-trip";
 import { extractIdFromSlug } from "@/src/features/tours/utils/slugify";
 import { getApiUrl, getLanguageHeaders } from "@/src/shared/config/api";
 import { TouristTripJsonLd } from "@/src/components/json-ld";
-import { SITE } from "@/src/shared/config/site-config";
-import { createPageMetadata } from "@/src/shared/seo/metadata";
+import { createPageMetadata, getLocalizedUrl } from "@/src/shared/seo/metadata";
 
 const getServerTrip = cache(async (id: number, locale: string): Promise<Trip | null> => {
   try {
@@ -43,6 +42,7 @@ export async function generateMetadata({
       title: t("notFoundTitle"),
       description: t("notFoundDescription"),
       path: `/trips/${slug}`,
+      locale,
       noIndex: true,
     });
   }
@@ -53,6 +53,7 @@ export async function generateMetadata({
       title: t("fallbackTitle"),
       description: t("fallbackDescription"),
       path: `/trips/${slug}`,
+      locale,
       noIndex: true,
     });
   }
@@ -71,6 +72,7 @@ export async function generateMetadata({
     description:
       description || t("fallbackDescription"),
     path: `/trips/${slug}`,
+    locale,
     image: trip.images?.[0]?.imageUrl || undefined,
   });
 }
@@ -94,7 +96,7 @@ export default async function Page({
           price={tripData.adultPrice}
           currency={tripData.currencyName || "EUR"}
           imageUrl={tripData.images?.[0]?.imageUrl}
-          url={new URL(`/trips/${slug}`, SITE.url).toString()}
+          url={getLocalizedUrl(`/trips/${slug}`, locale)}
         />
       ) : null}
       <TripDetailsPage slug={slug} initialTrip={tripData} />

@@ -116,9 +116,7 @@ export function CategoriesSection() {
     );
   }
 
-  if (error || count === 0) {
-    return null;
-  }
+  const hasNoData = Boolean(error) || count === 0;
 
   return (
     <section
@@ -158,57 +156,67 @@ export function CategoriesSection() {
           </p>
         </div>
 
-        {/* 5-Column Desktop Grid / Framer Motion Drag Carousel */}
-        <div
-          ref={containerRef}
-          className="mt-10 sm:mt-12 lg:mt-14 w-full min-w-0 overflow-hidden lg:px-12"
-        >
-          <motion.div
-            ref={trackRef}
-            style={{ x: isOverflowing ? x : 0 }}
-            drag={isOverflowing ? "x" : false}
-            dragConstraints={{ left: -maxDrag, right: 0 }}
-            dragElastic={0.08}
-            dragTransition={{
-              bounceStiffness: 350,
-              bounceDamping: 32,
-              power: 0.28,
-              timeConstant: 240,
-            }}
-            onDragStart={() => {
-              isDraggingRef.current = true;
-            }}
-            onDragEnd={() => {
-              window.setTimeout(() => {
-                isDraggingRef.current = false;
-              }, 50);
-            }}
-            onClickCapture={handleClickCapture}
-            className={`flex gap-5 px-5 sm:px-8 lg:px-0 ${
-              isOverflowing
-                ? "w-max justify-start cursor-grab active:cursor-grabbing select-none touch-pan-y"
-                : "w-full justify-center"
-            } ${
-              count === 5
-                ? "lg:grid lg:w-full lg:grid-cols-5 lg:gap-7 xl:gap-8 lg:cursor-auto"
-                : "lg:gap-7 xl:gap-8"
-            }`}
+        {/* Empty State or 5-Column Desktop Grid / Framer Motion Drag Carousel */}
+        {hasNoData ? (
+          <div className="mx-auto mt-10 sm:mt-12 max-w-[540px] px-5 sm:px-8 lg:px-12">
+            <div className="rounded-[20px] border border-[#dfe9e6] bg-white px-6 py-10 text-center">
+              <p className="text-sm sm:text-base font-medium text-[#607476]">
+                {t("empty")}
+              </p>
+            </div>
+          </div>
+        ) : (
+          <div
+            ref={containerRef}
+            className="mt-10 sm:mt-12 lg:mt-14 w-full min-w-0 overflow-hidden lg:px-12"
           >
-            {categories.map((tripType) => (
-              <div
-                key={tripType.id}
-                className={`w-[196px] sm:w-[224px] shrink-0 ${
-                  count === 5 ? "lg:w-auto" : "lg:w-[224px] xl:w-[236px]"
-                }`}
-              >
-                <CategoryCard
-                  tripType={tripType}
-                  subtitle={t("exploreTrips")}
-                />
-              </div>
-            ))}
-          </motion.div>
-        </div>
+            <motion.div
+              ref={trackRef}
+              style={{ x: isOverflowing ? x : 0 }}
+              drag={isOverflowing ? "x" : false}
+              dragConstraints={{ left: -maxDrag, right: 0 }}
+              dragElastic={0.08}
+              dragTransition={{
+                bounceStiffness: 350,
+                bounceDamping: 32,
+                power: 0.28,
+                timeConstant: 240,
+              }}
+              onDragStart={() => {
+                isDraggingRef.current = true;
+              }}
+              onDragEnd={() => {
+                window.setTimeout(() => {
+                  isDraggingRef.current = false;
+                }, 50);
+              }}
+              onClickCapture={handleClickCapture}
+              className={`flex gap-5 px-5 sm:px-8 lg:px-0 ${
+                isOverflowing
+                  ? "w-max justify-start cursor-grab active:cursor-grabbing select-none touch-pan-y"
+                  : "w-full justify-center"
+              } ${
+                count === 5
+                  ? "lg:grid lg:w-full lg:grid-cols-5 lg:gap-7 xl:gap-8 lg:cursor-auto"
+                  : "lg:gap-7 xl:gap-8"
+              }`}
+            >
+              {categories.map((tripType) => (
+                <div
+                  key={tripType.id}
+                  className={`w-[196px] sm:w-[224px] shrink-0 ${
+                    count === 5 ? "lg:w-auto" : "lg:w-[224px] xl:w-[236px]"
+                  }`}
+                >
+                  <CategoryCard
+                    tripType={tripType}
+                    subtitle={t("exploreTrips")}
+                  />
+                </div>
+              ))}
+            </motion.div>
+          </div>
+        )}
       </div>
     </section>
   );

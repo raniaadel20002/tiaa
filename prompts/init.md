@@ -6,7 +6,7 @@ you will find them in the following
 C:\Users\VIP\Desktop\work\tourism-website-sec\photos\header.png
 C:\Users\VIP\Desktop\work\tourism-website-sec\photos\footer.png
 we will be uisng the following logo
-C:\Users\VIP\Desktop\work\tourism-website-sec\public\Logo.png
+C:\Users\VIP\Desktop\work\tourism-website-sec\public\logo.svg
 
 also you should be deleeting all the unused files 
 

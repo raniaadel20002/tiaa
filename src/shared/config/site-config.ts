@@ -1,3 +1,4 @@
 export const SITE = {
-  url: "https://zabaragedae.com",
+  name: "Tiaa Egypt",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://tiaaegypt.com",
 };

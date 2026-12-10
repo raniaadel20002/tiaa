@@ -37,7 +37,7 @@ export function AuthCard({
             className="inline-flex items-center justify-center rounded-2xl border border-white/80 bg-white p-2 shadow-lg transition-opacity hover:opacity-90"
           >
             <Image
-              src="/logo.png"
+              src="/logo.svg"
               alt="Tiaa Tours"
               width={817}
               height={909}
@@ -97,7 +97,7 @@ export function AuthCard({
               className="inline-flex items-center justify-center rounded-2xl border border-[#e1e9e5] bg-white p-2 shadow-sm"
             >
               <Image
-                src="/logo.png"
+                src="/logo.svg"
                 alt="Tiaa Tours"
                 width={817}
                 height={909}

@@ -1,7 +1,8 @@
 import { getApiLanguage, type AppLocale } from "@/src/i18n/locales";
 
-export const API_BASE_URL = "https://zabargeee.runasp.net/";
-//
+// export const API_BASE_URL = "https://zabargeee.runasp.net/";
+export const API_BASE_URL = "https://tia.runasp.net/";
+
 export function getApiUrl(path = "") {
   const baseUrl = API_BASE_URL.endsWith("/")
     ? API_BASE_URL

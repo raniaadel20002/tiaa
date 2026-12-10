@@ -24,7 +24,7 @@
 
 import readline from "node:readline";
 
-const API_BASE_URL = "https://zabargeee.runasp.net";
+const API_BASE_URL = "https://tia.runasp.net";
 
 // Command line argument parser
 const args = process.argv.slice(2);

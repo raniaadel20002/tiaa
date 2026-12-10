@@ -23,7 +23,7 @@ export function Footer() {
   const quickLinks = [
     { label: t("home"), href: "/" },
     { label: t("tours"), href: "/trips" },
-    { label: t("destinations"), href: "/experiences" },
+    { label: t("destinations"), href: "/#destinations" },
     { label: t("blog"), href: "/blogs" },
     { label: t("faqShort"), href: "/faq" },
   ];
@@ -35,8 +35,8 @@ export function Footer() {
   ];
 
   const legalLinks = [
-    { label: t("privacyPolicy"), href: "/about" },
-    { label: t("termsConditions"), href: "/about" },
+    { label: t("privacyPolicy"), href: "/" },
+    { label: t("termsConditions"), href: "/" },
   ];
 
   return (
@@ -71,7 +71,7 @@ export function Footer() {
               aria-label={brandName}
             >
               <Image
-                src="/Home/hero/logo.png"
+                src="/logo.svg"
                 alt={brandName}
                 width={160}
                 height={64}

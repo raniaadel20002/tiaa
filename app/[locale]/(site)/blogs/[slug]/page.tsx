@@ -6,7 +6,8 @@ import { fetchBlogs } from "@/src/features/blogs/api/get-blogs";
 import { extractIdFromSlug } from "@/src/features/tours/utils/slugify";
 import type { AppLocale } from "@/src/i18n/locales";
 import type { Blog } from "@/src/features/admin/blogs/types";
-import { createPageMetadata } from "@/src/shared/seo/metadata";
+import { BlogPostingJsonLd } from "@/src/components/json-ld";
+import { createPageMetadata, getLocalizedUrl } from "@/src/shared/seo/metadata";
 
 interface PageProps {
   params: Promise<{
@@ -34,6 +35,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title: blog.title,
       description: description || "Travel guides and stories from Hurghada and Egypt.",
       path: `/blogs/${slug}`,
+      locale,
+      type: "article",
       image: blog.imageUrl || undefined,
     });
   } catch {
@@ -41,6 +44,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title: "Egypt Travel Blog",
       description: "Travel guides and stories from Hurghada and Egypt.",
       path: `/blogs/${(await params).slug}`,
+      locale: (await params).locale,
       noIndex: true,
     });
   }
@@ -74,10 +78,18 @@ export default async function Page({ params }: PageProps) {
   }
 
   return (
-    <BlogDetailPage
-      slug={slug}
-      initialBlog={blog}
-      initialRecentBlogs={recentBlogs}
-    />
+    <>
+      <BlogPostingJsonLd
+        headline={blog.title}
+        description={blog.content}
+        imageUrl={blog.imageUrl || undefined}
+        url={getLocalizedUrl(`/blogs/${slug}`, locale)}
+      />
+      <BlogDetailPage
+        slug={slug}
+        initialBlog={blog}
+        initialRecentBlogs={recentBlogs}
+      />
+    </>
   );
 }

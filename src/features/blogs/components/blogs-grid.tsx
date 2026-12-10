@@ -127,32 +127,6 @@ export function BlogsGrid() {
         )}
       </div>
 
-      {/* Popular Tags */}
-      <div className="mt-4 mb-8 flex flex-wrap items-center gap-2.5">
-        <span className="mr-1 text-[13px] font-semibold text-[#075664]">
-          {t("tags.label")}
-        </span>
-        {tagOptions.map((tag) => {
-          const isActive = selectedTag === tag.key;
-          return (
-            <button
-              key={tag.key}
-              type="button"
-              onClick={() => {
-                setSelectedTag(tag.key);
-                setVisibleCount(INITIAL_PAGE_SIZE);
-              }}
-              className={`rounded-full border px-4 py-1.5 text-[13px] font-medium transition-colors cursor-pointer ${
-                isActive
-                  ? "border-[#075664] bg-[#075664] text-white"
-                  : "border-[#075664]/40 bg-white text-[#075664] hover:border-[#075664]"
-              }`}
-            >
-              {tag.label}
-            </button>
-          );
-        })}
-      </div>
 
       {/* Blog Cards Grid */}
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-7">

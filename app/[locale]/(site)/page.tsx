@@ -1,3 +1,6 @@
+import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
+
 import { CategoriesSection } from "@/src/features/categories/components/categories-section";
 import { FaqSection } from "@/src/features/faq/components/faq-section";
 import { HeroSection } from "@/src/features/hero/components/hero-section";
@@ -10,12 +13,29 @@ import { HomeReviewsSection } from "@/src/features/tours/components/home-reviews
 import { createPageMetadata } from "@/src/shared/seo/metadata";
 import { RevealOnView } from "@/src/components/reveal-on-view";
 
-export const metadata = createPageMetadata({
-  title: "Hurghada Tours, Desert Safaris & Red Sea Trips",
-  description:
-    "Book desert safaris, Red Sea island trips, snorkeling, diving, and excursions from Hurghada with a local Egypt tour operator.",
-  path: "/",
-});
+interface PageProps {
+  params: Promise<{ locale: string }>;
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { locale } = await params;
+  const t = await getTranslations({ locale, namespace: "Hero" });
+
+  return createPageMetadata({
+    title: `${t("titlePart1")} ${t("titlePart2")}`,
+    description: t("description"),
+    path: "/",
+    locale,
+    keywords: [
+      "Tiaa Egypt",
+      "Hurghada tours",
+      "Red Sea trips",
+      "desert safari Hurghada",
+      "snorkeling Hurghada",
+      "Egypt excursions",
+    ],
+  });
+}
 
 export default function Home() {
   return (

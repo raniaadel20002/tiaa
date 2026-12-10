@@ -5,15 +5,15 @@ const path = require('path');
 function createIco(pngBuffers, sizes) {
   const count = pngBuffers.length;
   const headerSize = 6 + 16 * count;
-  
+
   let currentOffset = headerSize;
   const entries = [];
-  
+
   for (let i = 0; i < count; i++) {
     const size = sizes[i];
     const buf = pngBuffers[i];
     const entry = Buffer.alloc(16);
-    
+
     entry.writeUInt8(size >= 256 ? 0 : size, 0); // width
     entry.writeUInt8(size >= 256 ? 0 : size, 1); // height
     entry.writeUInt8(0, 2); // color palette count
@@ -22,24 +22,24 @@ function createIco(pngBuffers, sizes) {
     entry.writeUInt16LE(32, 6); // bits per pixel
     entry.writeUInt32LE(buf.length, 8); // size
     entry.writeUInt32LE(currentOffset, 12); // offset
-    
+
     entries.push(entry);
     currentOffset += buf.length;
   }
-  
+
   const header = Buffer.alloc(6);
   header.writeUInt16LE(0, 0); // reserved
   header.writeUInt16LE(1, 2); // type 1 = ICO
   header.writeUInt16LE(count, 4); // count
-  
+
   return Buffer.concat([header, ...entries, ...pngBuffers]);
 }
 
 async function main() {
-  const logoPath = path.resolve('public/Logo.png');
+  const logoPath = path.resolve('public/logo.svg');
   console.log('Extracting emblem from:', logoPath);
 
-  // Extract emblem (left side of Logo.png up to x=885)
+  // Extract emblem (left side of logo.svg up to x=885)
   const emblemRaw = await sharp(logoPath)
     .extract({ left: 0, top: 0, width: 885, height: 724 })
     .png()

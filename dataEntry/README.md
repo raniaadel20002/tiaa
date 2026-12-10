@@ -2,7 +2,7 @@
 
 This folder holds every trip from the live site (https://safarihurghada.net/), collected
 into a clean, import-ready structure so it can later be added to the Safari Hurghada
-backend. The new backend (`https://zabargeee.runasp.net/api/Trips`) is
+backend. The new backend (`https://tia.runasp.net/api/Trips`) is
 currently empty, so this is the staging area for that content.
 
 - Source of truth: the public **WooCommerce Store API**

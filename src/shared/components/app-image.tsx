@@ -27,7 +27,7 @@ export function LogoPlaceholder({
   logoClassName?: string;
 }) {
   const isWhite = variant === "white";
-  const logoSrc = "/logo.png";
+  const logoSrc = "/logo.svg";
 
   const containerClasses = [
     fill ? "absolute inset-0" : "relative inline-flex",
@@ -103,7 +103,7 @@ function AppImageWithFallback({
   const isUnoptimizedExternal =
     typeof src === "string" &&
     /^https?:\/\//i.test(src) &&
-    !src.includes("zabargeee.runasp.net");
+    !src.includes("tia.runasp.net");
 
   return (
     <Image

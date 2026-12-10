@@ -78,9 +78,7 @@ export function PopularDestinationsSection() {
     }
   };
 
-  if (error || (!isLoading && count === 0)) {
-    return null;
-  }
+  const hasNoData = Boolean(error) || (!isLoading && count === 0);
 
   return (
   <section
@@ -126,6 +124,14 @@ export function PopularDestinationsSection() {
                   className="h-[270px] w-[190px] sm:h-[310px] sm:w-[220px] lg:h-[350px] lg:w-[250px] shrink-0 animate-pulse rounded-tl-[72px] sm:rounded-tl-[84px] lg:rounded-tl-[96px] rounded-br-[72px] sm:rounded-br-[84px] lg:rounded-br-[96px] bg-[#dfe9e6]"
                 />
               ))}
+            </div>
+          ) : hasNoData ? (
+            <div className="px-5 sm:px-8 lg:px-0 lg:pr-12">
+              <div className="rounded-[20px] border border-[#dfe9e6] bg-white px-6 py-12 text-center">
+                <p className="text-sm sm:text-base font-medium text-[#607476]">
+                  {t("empty")}
+                </p>
+              </div>
             </div>
           ) : (
             <motion.div
