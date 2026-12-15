@@ -37,7 +37,8 @@
     "contact": "Contact Us",
     "gallery": "Gallery",
     "about": "About Us",
-    "allCategories": "All Categories"
+    "allCategories": "All Categories",
+    "transfer": "Transfer"
   },
   "Hero": {
     "ariaLabel": "Discover the Magic of Egypt",
@@ -957,5 +958,118 @@
     "title": "Stories from our travellers.",
     "shareButton": "Share your story",
     "subtitle": "Real feedback from verified customers who experienced Red Sea Trails adventures."
+  },
+  "TransferPage": {
+    "metadata": {
+      "title": "Private & Commercial Transfers in Egypt",
+      "description": "Book airport pickups, hotel transfers, and private point-to-point rides in Hurghada, Cairo, Luxor, and Marsa Alam with Tiaa Egypt."
+    },
+    "breadcrumb": {
+      "ariaLabel": "Breadcrumb",
+      "home": "Home",
+      "transfer": "Transfers"
+    },
+    "hero": {
+      "eyebrow": "RED SEA & NILE TRANSFER DESK",
+      "title": "Private & Commercial Transfer Inquiry",
+      "description": "Arrange airport pickups, hotel transfers, and point-to-point rides to Hurghada, Cairo, Luxor and Marsa Alam, domestic Egypt transfers, or private chauffeur services with tailored vehicle and luggage arrangements.",
+      "imageAlt": "Private airport and hotel transfer service in Egypt"
+    },
+    "step1": {
+      "title": "Booking Form",
+      "subtitle": "Select your pickup point, destination, passengers and journey type.",
+      "fromLabel": "From *",
+      "fromPlaceholder": "Select pickup location",
+      "toLabel": "To *",
+      "toPlaceholder": "Select drop-off location",
+      "swap": "Swap",
+      "adultsLabel": "Adults *",
+      "childrenLabel": "Children *",
+      "tripTypeLabel": "Trip type *",
+      "roundTrip": "Round trip",
+      "oneWay": "One-way"
+    },
+    "step2": {
+      "title": "Available Fleet & Matched Vehicle",
+      "subtitle": "The optimal vehicle for your passenger count is auto-selected based on live route pricing.",
+      "emptyPrompt": "Select your pickup and drop-off locations above to match a vehicle and see live pricing.",
+      "loading": "Matching best vehicle for your group...",
+      "badge": "AUTO-MATCHED FOR YOUR GROUP",
+      "passengers": "{from} – {to} passengers",
+      "priceRoundTrip": "PRICE · ROUND TRIP",
+      "priceOneWay": "PRICE · ONE-WAY",
+      "perVehicle": "per vehicle (all-inclusive)"
+    },
+    "step3": {
+      "title": "Trip Schedule",
+      "subtitle": "Provide your scheduled landing or hotel pickup time.",
+      "dateLabel": "Pickup date *",
+      "timeLabel": "Pickup time *",
+      "extraHoursTitle": "Additional Waiting / Excursion Hours",
+      "extraHoursHint": "Add hours for supermarket stops, sightseeing, or extended standby.",
+      "noExtraHours": "No extra hours",
+      "hoursCount": "{count, plural, one {# hour} other {# hours}}"
+    },
+    "step4": {
+      "title": "Customer Information",
+      "subtitle": "Your chauffeur will hold a name board at arrivals with this name.",
+      "nameLabel": "Full name *",
+      "namePlaceholder": "Your full name",
+      "phoneLabel": "Phone / WhatsApp *",
+      "phonePlaceholder": "+49 171 000 0000",
+      "emailLabel": "Email address *",
+      "emailPlaceholder": "you@example.com",
+      "methodLabel": "Preferred contact method *",
+      "methodWhatsapp": "WhatsApp",
+      "methodEmail": "Email",
+      "methodPhone": "Phone Call",
+      "countryLabel": "Country *",
+      "countryPlaceholder": "Select country",
+      "luggageLabel": "Luggage count"
+    },
+    "step5": {
+      "title": "Notes & Special Requests",
+      "optional": "Optional",
+      "subtitle": "Anything our team should know before your pickup.",
+      "placeholder": "Flight number, child safety seat request, hotel name or special assistance..."
+    },
+    "trust": {
+      "onTimeTitle": "On-time, every time",
+      "onTimeDesc": "Drivers track your flight live.",
+      "licensedTitle": "Licensed & insured",
+      "licensedDesc": "Professional, vetted drivers.",
+      "meetTitle": "Meet & greet",
+      "meetDesc": "Name board at arrivals, help with bags."
+    },
+    "summary": {
+      "eyebrow": "BOOKING SUMMARY",
+      "title": "Your Transfer",
+      "vehicle": "Vehicle",
+      "route": "Route",
+      "tripType": "Trip type",
+      "pickup": "Pickup",
+      "travelers": "Travelers",
+      "travelersValue": "{adults} Adults · {children} Children · {luggage} Bags",
+      "fareRoundTrip": "Round-trip fare",
+      "fareOneWay": "One-way fare",
+      "outboundPrice": "Outbound price",
+      "returnPrice": "Return price",
+      "discount": "Discount ({percent}%)",
+      "waitingTime": "Waiting time ({hours}h)",
+      "free": "Free",
+      "total": "Total price",
+      "taxesNote": "Fixed rate · all taxes included",
+      "submit": "Confirm Transfer Reservation",
+      "selectRouteCta": "Select Route to Continue",
+      "selectRoutePrompt": "Select pickup & destination",
+      "customQuote": "Custom Quote",
+      "requestQuote": "Request Transfer Quote",
+      "submitting": "Submitting...",
+      "footerNote": "Pay your driver or online · Free cancellation up to 24h",
+      "missingRoute": "Please select pickup and drop-off locations.",
+      "missingCountry": "Please select your country.",
+      "successTitle": "Transfer reservation confirmed!",
+      "successDesc": "Reference ID: {id}. Our team will contact you shortly to confirm pickup details."
+    }
   }
 }

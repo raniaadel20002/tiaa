@@ -42,7 +42,7 @@ export function ContactHero() {
             <span className="h-[2px] w-7 bg-[#F2B632]" aria-hidden="true" />
           </div>
 
-          <h1 className="font-heading mt-4 text-3xl font-extrabold leading-[1.12] tracking-tight text-[#075664] sm:text-4xl lg:text-[48px]">
+          <h1 className="font-heading mt-4 text-2xl font-bold leading-[1.12] tracking-tight text-[#075664] sm:text-4xl lg:text-[48px]sm:text-4xl lg:text-[48px]">
             {t("title")}
           </h1>
 

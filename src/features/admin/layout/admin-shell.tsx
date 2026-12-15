@@ -2,6 +2,7 @@
 
 import {
   CalendarCheck,
+  Car,
   LayoutDashboard,
   Loader2,
   LogOut,
@@ -12,6 +13,8 @@ import {
   Menu,
   Newspaper,
   MessageSquareText,
+  PanelLeftClose,
+  PanelLeftOpen,
   Tags,
   Route,
   Settings,
@@ -28,6 +31,10 @@ import { ensureAdminSession } from "@/src/features/admin/auth/api";
 import { getUserFromSession } from "@/src/features/admin/auth/storage";
 import { useLogoutMutation } from "@/src/features/admin/auth/hooks";
 import type { AuthSession } from "@/src/features/admin/auth/types";
+import {
+  TransferAdminNav,
+  transferAdminRouteSet,
+} from "@/src/features/admin/transfers/transfer-admin-nav";
 
 const authRoutes = new Set([
   "/admin/login",
@@ -70,6 +77,11 @@ const navItems = [
     href: "/admin/bookings",
     label: "Bookings",
     icon: CalendarCheck,
+  },
+  {
+    href: "/admin/transfer-bookings",
+    label: "Transfers",
+    icon: Car,
   },
   {
     href: "/admin/reviews",
@@ -117,6 +129,7 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
     session: AuthSession | null;
   } | null>(null);
   const [isMobileOpen, setIsMobileOpen] = useState(false);
+  const [isDesktopCollapsed, setIsDesktopCollapsed] = useState(false);
 
   const isAuthRoute = useMemo(() => authRoutes.has(pathname), [pathname]);
   const isCheckingCurrentRoute = sessionState?.pathname !== pathname;
@@ -187,18 +200,21 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
   }
 
   return (
-    <div className="flex min-h-screen flex-1 bg-[#FAFAFA]">
-      <aside className="hidden w-[280px] shrink-0 border-r border-black/5 bg-white px-5 py-6 lg:flex lg:flex-col">
-        <AdminSidebar
-          isLoggingOut={logoutMutation.isPending}
-          onNavigate={() => setIsMobileOpen(false)}
-          onLogout={handleLogout}
-          pathname={pathname}
-          role={session?.role}
-          userName={getUserFromSession(session).name}
-          userEmail={getUserFromSession(session).email}
-        />
-      </aside>
+    <div className="h-screen h-dvh w-full overflow-hidden bg-[#F7F8FC]">
+      {!isDesktopCollapsed ? (
+        <aside className="hidden lg:fixed lg:inset-y-0 lg:left-0 lg:z-30 lg:flex lg:w-[280px] lg:flex-col lg:border-r lg:border-black/5 lg:bg-white lg:px-5 lg:py-6">
+          <AdminSidebar
+            isLoggingOut={logoutMutation.isPending}
+            onCollapseDesktop={() => setIsDesktopCollapsed(true)}
+            onNavigate={() => setIsMobileOpen(false)}
+            onLogout={handleLogout}
+            pathname={pathname}
+            role={session?.role}
+            userName={getUserFromSession(session).name}
+            userEmail={getUserFromSession(session).email}
+          />
+        </aside>
+      ) : null}
 
       {isMobileOpen ? (
         <div className="fixed inset-0 z-50 lg:hidden">
@@ -222,8 +238,12 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
         </div>
       ) : null}
 
-      <div className="flex min-w-0 flex-1 flex-col">
-        <header className="sticky top-0 z-30 flex h-16 items-center justify-between border-b border-black/5 bg-white px-4 sm:px-6 lg:hidden">
+      <div
+        className={`flex h-full min-w-0 flex-1 flex-col overflow-hidden ${
+          !isDesktopCollapsed ? "lg:pl-[280px]" : ""
+        }`}
+      >
+        <header className="flex h-16 shrink-0 items-center justify-between border-b border-black/5 bg-white px-4 sm:px-6 lg:hidden">
           <Link href="/" aria-label="Go to website" className="flex items-center gap-2.5">
             <Image
               src="/logo.svg"
@@ -244,7 +264,24 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
           </button>
         </header>
 
-        <main className="flex-1 px-4 py-6 sm:px-6 lg:px-10 lg:py-10">
+        {isDesktopCollapsed ? (
+          <div className="hidden shrink-0 items-center border-b border-black/5 bg-white px-6 py-2.5 lg:flex">
+            <button
+              type="button"
+              onClick={() => setIsDesktopCollapsed(false)}
+              aria-label="Show sidebar"
+              className="inline-flex items-center gap-2 rounded-lg border border-black/10 px-3 py-1.5 text-xs font-bold text-[var(--color-deep-ocean)] transition hover:border-[var(--color-ocean)] hover:text-[var(--color-ocean)]"
+            >
+              <PanelLeftOpen size={16} />
+              <span>Show Sidebar</span>
+            </button>
+          </div>
+        ) : null}
+
+        <main className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-6 sm:px-6 lg:px-10 lg:py-8">
+          {transferAdminRouteSet.has(pathname) ? (
+            <TransferAdminNav pathname={pathname} />
+          ) : null}
           {children}
         </main>
       </div>
@@ -265,6 +302,7 @@ function AdminSessionLoader() {
 
 function AdminSidebar({
   isLoggingOut,
+  onCollapseDesktop,
   onNavigate,
   onLogout,
   pathname,
@@ -273,6 +311,7 @@ function AdminSidebar({
   userEmail,
 }: {
   isLoggingOut: boolean;
+  onCollapseDesktop?: () => void;
   onNavigate: () => void;
   onLogout: () => void;
   pathname: string;
@@ -282,31 +321,47 @@ function AdminSidebar({
 }) {
   return (
     <>
-      <div>
-        <Link href="/" aria-label="Go to website" className="flex items-center gap-2">
-          <Image
-            src="/logo.svg"
-            alt="Tiaa Tours"
-            width={44}
-            height={44}
-            unoptimized
-            className="size-[94px] object-contain"
-          />
-        </Link>
-        <p className="mt-6 text-xs font-bold uppercase tracking-[0.16em] text-[var(--color-ocean)]">Admin panel</p>
-        <p className="mt-2 text-sm text-[var(--color-deep-ocean)]">
+      <div className="shrink-0">
+        <div className="flex items-start justify-between gap-2">
+          <Link href="/" aria-label="Go to website" className="flex items-center gap-2">
+            <Image
+              src="/logo.svg"
+              alt="Tiaa Tours"
+              width={44}
+              height={44}
+              unoptimized
+              className="size-[64px] object-contain"
+            />
+          </Link>
+          {onCollapseDesktop ? (
+            <button
+              type="button"
+              onClick={onCollapseDesktop}
+              aria-label="Collapse sidebar"
+              title="Collapse sidebar"
+              className="hidden size-8 shrink-0 place-items-center rounded-lg border border-black/10 text-[var(--color-muted)] transition hover:border-[var(--color-ocean)] hover:text-[var(--color-ocean)] lg:grid"
+            >
+              <PanelLeftClose size={16} />
+            </button>
+          ) : null}
+        </div>
+        <p className="mt-4 text-xs font-bold uppercase tracking-[0.16em] text-[var(--color-ocean)]">Admin panel</p>
+        <p className="mt-1 truncate text-sm text-[var(--color-deep-ocean)]">
           {userName ?? userEmail ?? role ?? "Admin"}
         </p>
       </div>
 
-      <nav className="mt-8 flex flex-1 flex-col gap-2" aria-label="Admin">
+      <nav className="mt-6 flex min-h-0 flex-1 flex-col gap-1.5 overflow-y-auto overscroll-contain pr-1" aria-label="Admin">
         {navItems.map((item) => {
           const Icon = item.icon;
-          const isActive = pathname === item.href;
+          const isActive =
+            item.href === "/admin/transfer-bookings"
+              ? transferAdminRouteSet.has(pathname)
+              : pathname === item.href;
 
           return (
             <Link
-              className={`flex h-11 items-center gap-3 rounded-lg px-3 text-sm font-semibold transition ${isActive
+              className={`flex h-10 shrink-0 items-center gap-3 rounded-lg px-3 text-sm font-semibold transition ${isActive
                 ? "bg-[var(--color-ocean)] text-white shadow-sm shadow-orange-500/20"
                 : "text-[var(--color-muted)] hover:bg-orange-50/60 hover:text-[var(--color-ocean)]"
                 }`}
@@ -314,15 +369,15 @@ function AdminSidebar({
               key={item.href}
               onClick={onNavigate}
             >
-              <Icon size={19} />
-              <span>{item.label}</span>
+              <Icon size={18} />
+              <span className="truncate">{item.label}</span>
             </Link>
           );
         })}
       </nav>
 
       <button
-        className="mt-6 flex h-11 items-center justify-center gap-2 rounded-lg border border-black/10 px-3 text-sm font-bold text-[var(--color-deep-ocean)] transition hover:border-[var(--color-ocean)] hover:text-[var(--color-ocean)] disabled:cursor-not-allowed disabled:opacity-70"
+        className="mt-4 flex h-11 shrink-0 items-center justify-center gap-2 rounded-lg border border-black/10 px-3 text-sm font-bold text-[var(--color-deep-ocean)] transition hover:border-[var(--color-ocean)] hover:text-[var(--color-ocean)] disabled:cursor-not-allowed disabled:opacity-70"
         disabled={isLoggingOut}
         onClick={onLogout}
         type="button"

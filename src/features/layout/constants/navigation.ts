@@ -17,6 +17,7 @@ export const navItems: readonly NavItem[] = [
   },
   { label: "All tours", labelKey: "trips", href: "/trips" },
   { label: "Gallery", labelKey: "gallery", href: "/gallery" },
+  { label: "Transfer", labelKey: "transfer", href: "/transfer" },
   { label: "Travel guide", labelKey: "blogs", href: "/blogs" },
   { label: "About Us", labelKey: "about", href: "/about" },
   { label: "Contact Us", labelKey: "contact", href: "/contact-us" },

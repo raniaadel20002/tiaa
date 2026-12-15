@@ -5,6 +5,7 @@ import { X } from "lucide-react";
 
 type AdminDrawerFrameProps = {
   children: ReactNode;
+  closeOnBackdropClick?: boolean;
   eyebrow: string;
   onClose: () => void;
   title: string;
@@ -15,6 +16,7 @@ type AdminDrawerFrameProps = {
 
 export function AdminDrawerFrame({
   children,
+  closeOnBackdropClick = true,
   eyebrow,
   onClose,
   title,
@@ -36,7 +38,7 @@ export function AdminDrawerFrame({
     <div
       className="fixed inset-0 z-50 flex justify-end bg-black/40 backdrop-blur-[1px]"
       onClick={(event) => {
-        if (event.target === event.currentTarget) {
+        if (closeOnBackdropClick && event.target === event.currentTarget) {
           onClose();
         }
       }}

@@ -37,7 +37,8 @@
     "contact": "Kontakt",
     "gallery": "Galerie",
     "about": "Über uns",
-    "allCategories": "Alle Kategorien"
+    "allCategories": "Alle Kategorien",
+    "transfer": "Transfer"
   },
   "Hero": {
     "ariaLabel": "Entdecken Sie die Magie Ägyptens",
@@ -981,5 +982,118 @@
     "title": "Geschichten unserer Reisenden.",
     "shareButton": "Erzähl von deinem Erlebnis",
     "subtitle": "Echte Rückmeldungen von Gästen zu ihren Erlebnissen am Roten Meer."
+  },
+  "TransferPage": {
+    "metadata": {
+      "title": "Private & geschäftliche Transfers in Ägypten",
+      "description": "Buchen Sie Flughafentransfers, Hoteltransfers und private Fahrten in Hurghada, Kairo, Luxor und Marsa Alam mit Tiaa Egypt."
+    },
+    "breadcrumb": {
+      "ariaLabel": "Brotkrumennavigation",
+      "home": "Startseite",
+      "transfer": "Transfers"
+    },
+    "hero": {
+      "eyebrow": "ROTES MEER & NIL TRANSFER-DESK",
+      "title": "Private & gewerbliche Transferanfrage",
+      "description": "Organisieren Sie Flughafentransfers, Hoteltransfers und Punkt-zu-Punkt-Fahrten nach Hurghada, Kairo, Luxor und Marsa Alam mit passendem Fahrzeug und Gepäckservice.",
+      "imageAlt": "Privater Flughafen- und Hoteltransfer in Ägypten"
+    },
+    "step1": {
+      "title": "Buchungsformular",
+      "subtitle": "Wählen Sie Abholort, Ziel, Passagiere und Fahrtart.",
+      "fromLabel": "Von *",
+      "fromPlaceholder": "Abholort wählen",
+      "toLabel": "Nach *",
+      "toPlaceholder": "Zielort wählen",
+      "swap": "Tauschen",
+      "adultsLabel": "Erwachsene *",
+      "childrenLabel": "Kinder *",
+      "tripTypeLabel": "Fahrtart *",
+      "roundTrip": "Hin- & Rückfahrt",
+      "oneWay": "Einfache Fahrt"
+    },
+    "step2": {
+      "title": "Verfügbare Flotte & passendes Fahrzeug",
+      "subtitle": "Das optimale Fahrzeug für Ihre Gruppengröße wird automatisch anhand aktueller Routenpreise gewählt.",
+      "emptyPrompt": "Wählen Sie Abhol- und Zielort, um das passende Fahrzeug und den Live-Preis zu sehen.",
+      "loading": "Passendes Fahrzeug wird gesucht...",
+      "badge": "AUTOMATISCH PASSEND",
+      "passengers": "{from} – {to} Passagiere",
+      "priceRoundTrip": "PREIS · HIN & RÜCK",
+      "priceOneWay": "PREIS · EINFACH",
+      "perVehicle": "pro Fahrzeug (alles inklusive)"
+    },
+    "step3": {
+      "title": "Fahrtzeitplan",
+      "subtitle": "Geben Sie Ihre geplante Ankunfts- oder Hotelabholzeit an.",
+      "dateLabel": "Abholdatum *",
+      "timeLabel": "Abholzeit *",
+      "extraHoursTitle": "Zusätzliche Warte- / Ausflugsstunden",
+      "extraHoursHint": "Stunden für Einkaufsstopps, Sightseeing oder längere Wartezeit hinzufügen.",
+      "noExtraHours": "Keine Extrastunden",
+      "hoursCount": "{count, plural, one {# Stunde} other {# Stunden}}"
+    },
+    "step4": {
+      "title": "Kundendaten",
+      "subtitle": "Ihr Fahrer wartet mit diesem Namen auf einem Schild bei der Ankunft.",
+      "nameLabel": "Vollständiger Name *",
+      "namePlaceholder": "Ihr vollständiger Name",
+      "phoneLabel": "Telefon / WhatsApp *",
+      "phonePlaceholder": "+49 171 000 0000",
+      "emailLabel": "E-Mail-Adresse *",
+      "emailPlaceholder": "sie@beispiel.de",
+      "methodLabel": "Bevorzugter Kontaktweg *",
+      "methodWhatsapp": "WhatsApp",
+      "methodEmail": "E-Mail",
+      "methodPhone": "Telefonanruf",
+      "countryLabel": "Land *",
+      "countryPlaceholder": "Land wählen",
+      "luggageLabel": "Gepäckstücke"
+    },
+    "step5": {
+      "title": "Notizen & Sonderwünsche",
+      "optional": "Optional",
+      "subtitle": "Alles, was unser Team vor Ihrer Abholung wissen sollte.",
+      "placeholder": "Flugnummer, Kindersitz, Hotelname oder besondere Unterstützung..."
+    },
+    "trust": {
+      "onTimeTitle": "Immer pünktlich",
+      "onTimeDesc": "Fahrer verfolgen Ihren Flug live.",
+      "licensedTitle": "Lizenziert & versichert",
+      "licensedDesc": "Professionelle, geprüfte Fahrer.",
+      "meetTitle": "Meet & Greet",
+      "meetDesc": "Namensschild bei Ankunft, Hilfe beim Gepäck."
+    },
+    "summary": {
+      "eyebrow": "BUCHUNGSÜBERSICHT",
+      "title": "Ihr Transfer",
+      "vehicle": "Fahrzeug",
+      "route": "Route",
+      "tripType": "Fahrtart",
+      "pickup": "Abholung",
+      "travelers": "Reisende",
+      "travelersValue": "{adults} Erwachsene · {children} Kinder · {luggage} Gepäckstücke",
+      "fareRoundTrip": "Hin- & Rückfahrt",
+      "fareOneWay": "Einfache Fahrt",
+      "outboundPrice": "Hinfahrt",
+      "returnPrice": "Rückfahrt",
+      "discount": "Rabatt ({percent}%)",
+      "waitingTime": "Wartezeit ({hours}h)",
+      "free": "Kostenlos",
+      "total": "Gesamtpreis",
+      "taxesNote": "Festpreis · alle Steuern inklusive",
+      "submit": "Transferbuchung bestätigen",
+      "selectRouteCta": "Route auswählen",
+      "selectRoutePrompt": "Abhol- & Zielort wählen",
+      "customQuote": "Individuelles Angebot",
+      "requestQuote": "Transferangebot anfordern",
+      "submitting": "Wird gesendet...",
+      "footerNote": "Zahlung beim Fahrer oder online · Kostenlose Stornierung bis 24h",
+      "missingRoute": "Bitte wählen Sie Abhol- und Zielort.",
+      "missingCountry": "Bitte wählen Sie Ihr Land.",
+      "successTitle": "Transferbuchung bestätigt!",
+      "successDesc": "Buchungsnummer: {id}. Unser Team meldet sich in Kürze."
+    }
   }
 }

@@ -100,7 +100,7 @@ export function AboutPage() {
 
             <motion.h1
               variants={heroItemVariants}
-              className="font-heading mt-4 text-3xl font-extrabold leading-[1.12] tracking-tight text-[#075664] sm:text-4xl lg:text-[48px]"
+              className="font-heading mt-4 text-2xl font-bold leading-[1.12] tracking-tight text-[#075664] sm:text-4xl lg:text-[48px]sm:text-4xl lg:text-[48px]"
             >
               {t("hero.title")}
             </motion.h1>

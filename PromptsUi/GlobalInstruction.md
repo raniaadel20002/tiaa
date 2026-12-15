@@ -23,7 +23,7 @@ Redesign the entire existing website based on the provided Figma designs.
 ### Design System
 - Headings: `Sora`
 - Body: `DM Sans`
-- Colors: `#F6F7F3`, `#000000`,`#FFFFFF`, `#888888` ,`#075664`, `#087D89`, `#8ED5D6` , `#75B9BA`, `#F2B632`
+- Colors: `#F6F7F3`, `#000000`,`#FFFFFF`, `#888888` ,`#075664`, `#087D89`, `#8ED5D6` , `#75B9BA`, `#F2B632` , `#034651`
 
 ### Execution
 - Work independently across all designed pages and sections without waiting for approval between them.
